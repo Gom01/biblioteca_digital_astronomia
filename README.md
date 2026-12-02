@@ -60,10 +60,11 @@ biblioteca_digital_astronomia/
 │   ├── extract/                # One file per source (raw API responses)
 │   │   ├── youtube.py          # YouTube (@NASA channel)
 │   │   ├── nasa_science.py     # NASA Science
-│   │   └── apod.py             # APOD (planned)
+│   │   └── apod.py             # APOD (science.nasa.gov, no API key needed)
 │   ├── transform/              # One file per source (raw → intermediate → final)
 │   │   ├── youtube.py
-│   │   └── nasa_science.py
+│   │   ├── nasa_science.py
+│   │   └── apod.py             # Keeps only the images (no videos)
 │   └── load/
 │       └── omeka.py            # Sends items to Omeka S (planned)
 ├── data/

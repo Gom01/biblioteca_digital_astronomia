@@ -1,5 +1,7 @@
+from extract.apod import extract_apod
 from extract.nasa_science import extract_nasa_science
 from extract.youtube import extract_youtube
+from transform.apod import transform_apod_intermediate
 from transform.nasa_science import transform_nasa_science_intermediate
 from transform.youtube import transform_youtube_final, transform_youtube_intermediate
 
@@ -8,6 +10,8 @@ YOUTUBE_INTERMEDIATE = "data/intermediate/youtube.json"
 YOUTUBE_FINAL = "data/final/youtube.json"
 NASA_SCIENCE_RAW = "data/raw/nasa_science.json"
 NASA_SCIENCE_INTERMEDIATE = "data/intermediate/nasa_science.json"
+APOD_RAW = "data/raw/apod.json"
+APOD_INTERMEDIATE = "data/intermediate/apod.json"
 
 if __name__ == "__main__":
     print("Starting extraction...")
@@ -18,6 +22,8 @@ if __name__ == "__main__":
         print(f"  YouTube skipped ({error}), using existing {YOUTUBE_RAW}")
     raw_articles = extract_nasa_science(100, NASA_SCIENCE_RAW)
     print(f"  {len(raw_articles)} articles saved to {NASA_SCIENCE_RAW}")
+    raw_apod = extract_apod(100, APOD_RAW)
+    print(f"  {len(raw_apod)} APOD posts saved to {APOD_RAW}")
 
     print("Starting transformation...")
     videos = transform_youtube_intermediate(YOUTUBE_RAW, YOUTUBE_INTERMEDIATE)
@@ -28,3 +34,5 @@ if __name__ == "__main__":
         NASA_SCIENCE_RAW, NASA_SCIENCE_INTERMEDIATE
     )
     print(f"  {len(articles)} articles saved to {NASA_SCIENCE_INTERMEDIATE}")
+    apod_images = transform_apod_intermediate(APOD_RAW, APOD_INTERMEDIATE)
+    print(f"  {len(apod_images)} APOD images saved to {APOD_INTERMEDIATE}")
