@@ -59,10 +59,11 @@ def to_final(video: dict, uat_terms: dict[str, dict]) -> dict:
         "class": video["class"],
         "title": video["title"],
         "description": video["description"],
+        "content": "",
         "date": video["date_created"] or video["date_issued"],
         "creator": video["creator"],
         "rights": video["rights"],
-        "language": video["language"],
+        "language": video["language"].split("-")[0],  # "en-US" -> "en"
         "subjects": find_uat_subjects(video["title"], video["description"], uat_terms),
         "source": video["source"],
         "media": video["media"],

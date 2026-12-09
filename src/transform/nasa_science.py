@@ -9,8 +9,13 @@ RIGHTS = "Credit: NASA"
 
 
 def is_real_article(article: dict) -> bool:
-    """Return True if the post is a real outreach article and not an event schedule/agenda."""
+    """Return True if the post is a real astronomy article (not Earth science or a schedule)."""
     if article.get("read_time", 0) <= 1:
+        return False
+
+    # Earth Observatory articles are about the Earth (floods, storms...), not astronomy
+    section = article.get("parsely", {}).get("meta", {}).get("articleSection", "")
+    if section == "Earth Observatory":
         return False
 
     slug = article.get("slug", "").lower()
@@ -71,19 +76,23 @@ def to_intermediate(article: dict) -> dict:
 
 def to_final(article: dict, uat_terms: dict[str, dict]) -> dict:
     """Convert one intermediate NASA Science article into the final common format."""
+    image_url = article["image_url"]
+    if "dynamicimage" in image_url:  # Omeka runs out of memory with huge images
+        image_url = image_url.split("?")[0] + "?w=1280"
     text = f"{article['summary']} {article['content']}"
     return {
         "identifier": f"nasa-science-{article['id']}",
         "class": "dctype:Text",
         "title": article["title"],
         "description": article["summary"],
+        "content": article["content"],
         "date": article["date"],
         "creator": article["author"],
         "rights": RIGHTS,
-        "language": article["language"],
+        "language": article["language"].split("-")[0],  # "en-US" -> "en"
         "subjects": find_uat_subjects(article["title"], text, uat_terms),
         "source": article["url"],
-        "media": {"ingester": "url", "url": article["image_url"]},
+        "media": {"ingester": "url", "url": image_url},
     }
 
 

@@ -48,6 +48,8 @@ def to_omeka_item(resource: dict) -> dict:
         "dcterms:source": [uri_value(11, resource["source"])],
         "dcterms:language": [literal_value(12, resource["language"])],
         "dcterms:rights": [literal_value(15, resource["rights"])],
+        # Full text of the articles (empty for videos and images)
+        "bibo:content": [literal_value(91, resource["content"])],
         # "youtube" reads "o:source", "url" downloads "ingest_url"
         "o:media": [
             {

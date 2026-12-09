@@ -24,11 +24,11 @@ UAT_FILE = "data/uat/UAT_list.json"
 if __name__ == "__main__":
     print("Starting extraction...")
     try:
-        raw_videos = extract_youtube(40, YOUTUBE_RAW)
+        raw_videos = extract_youtube(50, YOUTUBE_RAW)
         print(f"  {len(raw_videos)} videos saved to {YOUTUBE_RAW}")
     except RuntimeError as error:
         print(f"  YouTube skipped ({error}), using existing {YOUTUBE_RAW}")
-    raw_articles = extract_nasa_science(100, NASA_SCIENCE_RAW)
+    raw_articles = extract_nasa_science(300, NASA_SCIENCE_RAW)
     print(f"  {len(raw_articles)} articles saved to {NASA_SCIENCE_RAW}")
     raw_apod = extract_apod(100, APOD_RAW)
     print(f"  {len(raw_apod)} APOD posts saved to {APOD_RAW}")

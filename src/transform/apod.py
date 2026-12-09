@@ -125,18 +125,22 @@ def to_intermediate(post: dict) -> dict:
 
 def to_final(image: dict, uat_terms: dict[str, dict]) -> dict:
     """Convert one intermediate APOD image into the final common format."""
+    image_url = image["image_url"]
+    if "dynamicimage" in image_url:  # Omeka runs out of memory with huge images
+        image_url = image_url.split("?")[0] + "?w=1280"
     return {
-        "identifier": f"apod-{image['id']}",
+        "identifier": f"apod-{image['date']}",  # one APOD per day
         "class": image["class"],
         "title": image["title"],
         "description": image["explanation"],
+        "content": "",  # the full text is already in the description
         "date": image["date"],
         "creator": image["creator"],
         "rights": image["rights"],
-        "language": image["language"],
+        "language": image["language"].split("-")[0],  # "en-US" -> "en"
         "subjects": find_uat_subjects(image["title"], image["explanation"], uat_terms),
         "source": image["url"],
-        "media": {"ingester": "url", "url": image["image_url"]},
+        "media": {"ingester": "url", "url": image_url},
     }
 
 
