@@ -1,7 +1,7 @@
 from extract.apod import extract_apod
 from extract.nasa_science import extract_nasa_science
 from extract.youtube import extract_youtube
-from load.omeka import delete_all_items, load_to_omeka
+from load.omeka import load_to_omeka, update_subject_facet
 from transform.apod import transform_apod_final, transform_apod_intermediate
 from transform.nasa_science import (
     transform_nasa_science_final,
@@ -55,11 +55,8 @@ if __name__ == "__main__":
     apod_final = transform_apod_final(APOD_INTERMEDIATE, APOD_FINAL, uat_terms)
     print(f"  {len(apod_final)} APOD images saved to {APOD_FINAL}")
 
-    print("Starting loading...")
-    delete_all_items()
-    load_to_omeka(YOUTUBE_FINAL)
-    print(f"  {len(videos_final)} videos sent to Omeka")
-    load_to_omeka(NASA_SCIENCE_FINAL)
-    print(f"  {len(articles_final)} articles sent to Omeka")
-    load_to_omeka(APOD_FINAL)
-    print(f"  {len(apod_final)} APOD images sent to Omeka")
+    print("Starting loading (only the new resources)...")
+    print(f"  {load_to_omeka(YOUTUBE_FINAL)} new videos added to Omeka")
+    print(f"  {load_to_omeka(NASA_SCIENCE_FINAL)} new articles added to Omeka")
+    print(f"  {load_to_omeka(APOD_FINAL)} new APOD images added to Omeka")
+    print(f"  {update_subject_facet()} UAT subjects listed in the Search page")

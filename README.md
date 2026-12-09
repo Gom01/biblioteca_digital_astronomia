@@ -40,8 +40,10 @@ flowchart LR
 3. Transform 2: we put every source in the same format (title, description, date,
    creator, rights, source and media) and add UAT subjects by looking for UAT terms in
    the title and the description. The result goes in `data/final/`.
-4. Load: we send the final files to Omeka S with its REST API. Images are stored in
-   Omeka and videos stay on YouTube.
+4. Load: we send the final files to Omeka S with its REST API, only for the resources
+   that are not there yet. Images are stored in Omeka and videos stay on YouTube.
+   At the end, the list of UAT subjects of the Search page is updated with every
+   subject used in Omeka.
 
 Each source keeps the same file name at every step, for example `data/raw/youtube.json`,
 then `data/intermediate/youtube.json`, then `data/final/youtube.json`. Since all sources
@@ -59,51 +61,95 @@ data/
 ├── intermediate/
 ├── final/
 └── uat/UAT_list.json   # the UAT thesaurus
+omeka/
+├── Dockerfile      # Omeka S 4.2.1 with the Faceted Browse module and the Foundation theme
+├── database.ini    # how Omeka connects to the database
+├── db/init.sql     # export of our Omeka configuration (site, templates, home page...)
+└── assets/         # banner of the home page
+docker-compose.yml  # starts Omeka and its MariaDB database
 ```
 
 ## Tools
 
 - Python 3.14, with [uv](https://docs.astral.sh/uv/) to manage the project
 - requests for the API calls, beautifulsoup4 to clean the HTML, python-dotenv for the API keys
-- Omeka S 4.2.1, running locally with XAMPP
+- Omeka S 4.2.1 and MariaDB, running with Docker
 - Ruff and mypy to check the code
 
 ## What you need
 
 - [uv](https://docs.astral.sh/uv/getting-started/installation/)
-- Omeka S running (for example at `http://localhost/omeka-s`) and an Omeka API key,
-  which you can create in Omeka under User, then API keys
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 - A YouTube Data API v3 key. It is optional: without it, the program uses the videos
   already saved in `data/raw/youtube.json`
 
 ## How to run it
 
-1. Install the dependencies:
+1. Start Omeka:
+
+   ```bash
+   docker compose up -d --build
+   ```
+
+   The first time, the database is filled with `omeka/db/init.sql`, so the site, the
+   resource templates and the home page are already set up. Omeka is then at
+   `http://localhost:8080` and the admin page at `http://localhost:8080/admin`.
+
+2. In the Omeka admin page, create an API key for your user (User, then API keys).
+
+3. Install the Python dependencies:
 
    ```bash
    uv sync
    ```
 
-2. Copy `EXAMPLE.env` to `.env` and add your keys:
+4. Copy `EXAMPLE.env` to `.env` and add your keys:
 
    ```
    YT_API_KEY=...
-   OMEKA_API_URL=http://localhost/omeka-s/api
+   OMEKA_API_URL=http://localhost:8080/api
    OMEKA_API_ID=...
    OMEKA_API_KEY=...
    ```
 
    Do not commit the `.env` file. It is already in `.gitignore`.
 
-3. Run the ETL from the project root:
+5. Run the ETL from the project root:
 
    ```bash
    uv run src/main.py
    ```
 
-Note: the Load step deletes all the items in Omeka before adding the new ones.
+The Load step only adds the resources that are not in Omeka yet (it checks the
+identifier). It never deletes anything: to remove a resource, delete it by hand in the
+Omeka admin page.
 
-Before each commit, check the code:
+## Omeka configuration
+
+The Omeka configuration lives in the database, not in the code. After changing
+something in the Omeka admin page (site, templates, pages, theme), export the database
+again so the team gets the change:
+
+```bash
+docker compose exec db mariadb-dump --no-tablespaces -u omeka -pomeka omeka > omeka/db/init.sql
+```
+
+Run this command in Git Bash, not in PowerShell, so the file keeps the right encoding.
+Export it when Omeka has no items yet (for example after `docker compose down -v` and
+a new start): the item files are not shared, so an export with items would give broken
+images to the rest of the team.
+
+`init.sql` is only read when the database is created. To start again from it, delete
+the Docker volumes (this also deletes the items):
+
+```bash
+docker compose down -v
+docker compose up -d --build
+```
+
+## Check the code
+
+Before each commit:
 
 ```bash
 uv run ruff format .

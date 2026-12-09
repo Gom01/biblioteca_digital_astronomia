@@ -1,0 +1,24 @@
+services:
+  db:
+    image: mariadb:10.11
+    environment:
+      MARIADB_DATABASE: omeka
+      MARIADB_USER: omeka
+      MARIADB_PASSWORD: omeka
+      MARIADB_ROOT_PASSWORD: root
+    volumes:
+      - db-data:/var/lib/mysql
+      - ./omeka/db:/docker-entrypoint-initdb.d
+
+  omeka:
+    build: ./omeka
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+    volumes:
+      - omeka-files:/var/www/html/files
+
+volumes:
+  db-data:
+  omeka-files:
