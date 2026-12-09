@@ -14,11 +14,11 @@ AUTH = {
     "key_credential": os.getenv("OMEKA_API_KEY", ""),
 }
 
-# Omeka ids, found in the admin. Each class has its own template and collection.
+# Omeka ids for the API
 CLASS_IDS = {"dctype:StillImage": 33, "dctype:MovingImage": 34, "dctype:Text": 31}
 TEMPLATE_IDS = {"dctype:StillImage": 2, "dctype:MovingImage": 3, "dctype:Text": 4}
 ITEM_SET_IDS = {"dctype:StillImage": 1, "dctype:MovingImage": 2, "dctype:Text": 3}
-SUBJECT_ID = 3  # Omeka id of the dcterms:subject property
+SUBJECT_ID = 3
 
 
 def text(property_id: int, value: str) -> dict:
@@ -38,7 +38,6 @@ def to_omeka_item(resource: dict) -> dict:
         "o:resource_class": {"o:id": CLASS_IDS[resource["class"]]},
         "o:resource_template": {"o:id": TEMPLATE_IDS[resource["class"]]},
         "o:item_set": [{"o:id": ITEM_SET_IDS[resource["class"]]}],
-        # The numbers are the Omeka ids of the properties
         "dcterms:title": [text(1, resource["title"])],
         "dcterms:creator": [text(2, resource["creator"])],
         "dcterms:subject": [
@@ -52,7 +51,6 @@ def to_omeka_item(resource: dict) -> dict:
         "dcterms:language": [text(12, resource["language"])],
         "dcterms:rights": [text(15, resource["rights"])],
         "bibo:content": [text(91, resource["content"])],  # full text of the articles
-        # The "youtube" ingester reads "o:source", the "url" one downloads "ingest_url"
         "o:media": [
             {
                 "o:ingester": resource["media"]["ingester"],
@@ -93,14 +91,15 @@ def add_to_omeka(filename: str) -> int:
     return added
 
 
-def update_subject_filter() -> int:
+def update_subject() -> int:
     """Put all the subjects used in Omeka in the "Subject" filter of the Search page."""
-    # Most used subjects first. Items added by hand in Omeka are counted too.
+    # Counting every subject used in Omeka, to put them in the filter of the Search page
     subjects = Counter(
         value.get("o:label") or value.get("@id")
         for item in get_all_items()
         for value in item.get("dcterms:subject", [])
     )
+    # The subjects are sorted by frequency, so that the most used ones are at the top of the filter
     subject_list = "\n".join(label for label, _ in subjects.most_common())
 
     url = f"{OMEKA_API_URL}/faceted_browse_categories"

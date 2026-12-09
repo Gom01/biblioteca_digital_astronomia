@@ -16,8 +16,7 @@ def write_json(data: list[dict], filename: str) -> None:
 
 
 def small_image(url: str) -> str:
-    """Ask the NASA image server for a 1280 px wide image instead of the original."""
-    # Some originals are more than 20000 px wide and Omeka runs out of memory with them
+    """Reduce the size of an image (Nasa Science website)"""
     if "dynamicimage" in url:
         return url.split("?")[0] + "?w=1280"
     return url

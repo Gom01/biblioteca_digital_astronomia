@@ -12,7 +12,7 @@ def extract_apod(count: int, filename: str) -> list[dict]:
     """Download the last APOD posts (100 max) and save them as they are."""
     params: dict[str, str | int] = {
         "categories": APOD_CATEGORY,
-        "per_page": count,  # WordPress gives 100 posts max in one request
+        "per_page": count,
         "orderby": "date",
         "order": "desc",
     }

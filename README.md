@@ -1,10 +1,6 @@
 # Biblioteca Digital de Astronomía
 
-Project for the course GRD 2026 (Gestión de Recursos Digitales) at the Universidad de Granada.
-
-## The project
-
-We made a free digital library about astronomy with Omeka S. It puts together three
+The goal of this project is to make a free digital library about astronomy. It puts together three
 NASA sources:
 
 | Resource | Source |
@@ -31,14 +27,14 @@ flowchart LR
     F --> L["Load"] --> O[("Omeka S")]
 ```
 
-## How the ETL works
+## ETL workflow
 
 1. **Extract**: we download the data of each source and save it without changing it in
    `data/raw/`.
-2. **Transform 1**: we remove what we don't want (videos in APOD, Earth articles in
+2. **Transform Intermediate**: we remove what we don't want (videos in APOD, Earth articles in
    NASA Science, live streams on YouTube...) and clean the text. Result in
    `data/intermediate/`.
-3. **Transform 2**: we put the three sources in the same format and look for UAT terms
+3. **Transform Final**: we put the three sources in the same format and look for UAT terms
    in the title and the text to get the subjects. Result in `data/final/`.
 4. **Load**: we send the final files to Omeka with its API. Only the new resources are
    added. Images are copied into Omeka, videos stay on YouTube. At the end, the subject
@@ -63,7 +59,7 @@ data/
 omeka/
 ├── Dockerfile      # Omeka S 4.2.1 + Faceted Browse module + Foundation theme
 ├── database.ini    # database connection of Omeka
-├── db/init.sql     # our Omeka configuration (site, pages, templates...)
+├── db/init.sql     # Omeka configuration (site, pages, templates...)
 └── assets/         # banner of the home page
 docker-compose.yml  # starts Omeka and its MariaDB database
 ```
@@ -74,15 +70,16 @@ docker-compose.yml  # starts Omeka and its MariaDB database
 - requests (APIs), beautifulsoup4 (HTML), python-dotenv (API keys)
 - Omeka S 4.2.1 and MariaDB with Docker
 - Ruff and mypy to check the code
+- Claude Code to help for documentation and creations of functions
 
-## What you need
+## Requirements
 
 - [uv](https://docs.astral.sh/uv/getting-started/installation/)
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 - A YouTube Data API v3 key (optional: without it, we use the videos already in
   `data/raw/youtube.json`)
 
-## How to run it
+## Installation guide
 
 1. Start Omeka:
 
@@ -94,7 +91,7 @@ docker-compose.yml  # starts Omeka and its MariaDB database
    already configured. The site is at `http://localhost:8080` and the admin at
    `http://localhost:8080/admin`.
 
-2. In the admin, create an API key for your user (User, then API keys).
+2. Ask for the API keys and ID.
 
 3. Install the Python packages:
 
@@ -105,13 +102,11 @@ docker-compose.yml  # starts Omeka and its MariaDB database
 4. Copy `EXAMPLE.env` to `.env` and write your keys in it:
 
    ```
-   YT_API_KEY=...
+   YT_API_KEY=<Data API v3 key from youtube>
    OMEKA_API_URL=http://localhost:8080/api
-   OMEKA_API_ID=...
-   OMEKA_API_KEY=...
+   OMEKA_API_ID=<Ask one of the contributor>
+   OMEKA_API_KEY=<Ask one of the contributor>
    ```
-
-   Never commit `.env` (it is in `.gitignore`).
 
 5. Run the ETL from the project folder:
 
@@ -119,27 +114,25 @@ docker-compose.yml  # starts Omeka and its MariaDB database
    uv run src/main.py
    ```
 
-You can run it as many times as you want: the Load checks the identifier and only adds
-what is missing. It never deletes anything. To remove a resource, delete it in the
+With this command you will add the new videos on the website. To remove a resource, delete it in the
 Omeka admin.
 
-## Change the Omeka configuration
+## Changing the configuration of omeka
 
 The configuration (site, pages, templates, theme) is saved in the database, not in the
-code. If you change it in the admin, export the database so the team gets it too:
+code. All the modifications should be done directly in the UI of Omeka. 
+If you change it then you should export the database so the team gets it too:
 
 ```bash
 docker compose exec db mariadb-dump --no-tablespaces -u omeka -pomeka omeka > omeka/db/init.sql
 ```
+This command copy the omeka configuration to the init.sql of the project.
 
-Some tips:
 
-- Use Git Bash, not PowerShell, or the file gets the wrong encoding.
-- Export when Omeka has no items. The image files are not in git, so an export with
-  items would give broken images to the others. The easiest way: start from zero
+Warnings:
+
+- Export when Omeka has no items, because it could corrupt the data. The easiest way is to start from zero
   (below), change the configuration, export, then run the ETL.
-- `init.sql` is only read when the database is created. To start from zero (this also
-  deletes the items):
 
   ```bash
   docker compose down -v
