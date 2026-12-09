@@ -13,6 +13,7 @@ NASA_SCIENCE_RAW = "data/raw/nasa_science.json"
 NASA_SCIENCE_INTERMEDIATE = "data/intermediate/nasa_science.json"
 APOD_RAW = "data/raw/apod.json"
 APOD_INTERMEDIATE = "data/intermediate/apod.json"
+UAT_FILE = "data/uat/UAT_list.json"
 
 if __name__ == "__main__":
     print("Starting extraction...")
@@ -27,11 +28,13 @@ if __name__ == "__main__":
     print(f"  {len(raw_apod)} APOD posts saved to {APOD_RAW}")
 
     print("Starting transformation...")
-    uat_terms = load_uat()
+    uat_terms = load_uat(UAT_FILE)
     print(f"  {len(uat_terms)} UAT names loaded")
     videos = transform_youtube_intermediate(YOUTUBE_RAW, YOUTUBE_INTERMEDIATE)
     print(f"  {len(videos)} videos saved to {YOUTUBE_INTERMEDIATE}")
-    videos_final = transform_youtube_final(YOUTUBE_INTERMEDIATE, YOUTUBE_FINAL, uat_terms)
+    videos_final = transform_youtube_final(
+        YOUTUBE_INTERMEDIATE, YOUTUBE_FINAL, uat_terms
+    )
     print(f"  {len(videos_final)} videos saved to {YOUTUBE_FINAL}")
     articles = transform_nasa_science_intermediate(
         NASA_SCIENCE_RAW, NASA_SCIENCE_INTERMEDIATE

@@ -2,10 +2,9 @@ import re
 
 from utils import load_json
 
-UAT_FILE = "data/uat/UAT_list.json"
 MAX_TERMS = 6
 
-# Filtering the UAT terms that are too generic and not useful for classification
+# Generic UAT terms ignored because they are not useful for classification
 STOPLIST = {
     "star",
     "stars",
@@ -28,7 +27,7 @@ STOPLIST = {
 }
 
 
-def load_uat(filename: str = UAT_FILE) -> dict[str, dict]:
+def load_uat(filename: str) -> dict[str, dict]:
     """Return a dictionary "name -> UAT term", longest names first."""
     terms = {}
     for concept in load_json(filename):
@@ -41,7 +40,7 @@ def load_uat(filename: str = UAT_FILE) -> dict[str, dict]:
 
 
 def find_uat(title: str, description: str, terms: dict[str, dict]) -> list[dict]:
-    """Return the UAT terms (5 max) written in the title or the description."""
+    """Return the UAT terms (MAX_TERMS max) written in the title or the description."""
     text = f"{title} {description}".lower()
     found = []
     for name, term in terms.items():

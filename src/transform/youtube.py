@@ -69,6 +69,7 @@ def to_intermediate(video: dict) -> dict:
         "media": {"ingester": "youtube", "url": url},
     }
 
+
 def to_final(video: dict, uat_terms: dict[str, dict]) -> dict:
     """Convert one intermediate YouTube video into the final common format."""
     return {
