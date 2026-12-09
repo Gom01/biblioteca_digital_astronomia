@@ -1,18 +1,24 @@
 from extract.apod import extract_apod
 from extract.nasa_science import extract_nasa_science
 from extract.youtube import extract_youtube
-from transform.apod import transform_apod_intermediate
-from transform.nasa_science import transform_nasa_science_intermediate
+from transform.apod import transform_apod_final, transform_apod_intermediate
+from transform.nasa_science import (
+    transform_nasa_science_final,
+    transform_nasa_science_intermediate,
+)
 from transform.uat import load_uat
 from transform.youtube import transform_youtube_final, transform_youtube_intermediate
+from load.omeka import delete_all_items, load_to_omeka
 
 YOUTUBE_RAW = "data/raw/youtube.json"
 YOUTUBE_INTERMEDIATE = "data/intermediate/youtube.json"
 YOUTUBE_FINAL = "data/final/youtube.json"
 NASA_SCIENCE_RAW = "data/raw/nasa_science.json"
 NASA_SCIENCE_INTERMEDIATE = "data/intermediate/nasa_science.json"
+NASA_SCIENCE_FINAL = "data/final/nasa_science.json"
 APOD_RAW = "data/raw/apod.json"
 APOD_INTERMEDIATE = "data/intermediate/apod.json"
+APOD_FINAL = "data/final/apod.json"
 UAT_FILE = "data/uat/UAT_list.json"
 
 if __name__ == "__main__":
@@ -40,5 +46,20 @@ if __name__ == "__main__":
         NASA_SCIENCE_RAW, NASA_SCIENCE_INTERMEDIATE
     )
     print(f"  {len(articles)} articles saved to {NASA_SCIENCE_INTERMEDIATE}")
+    articles_final = transform_nasa_science_final(
+        NASA_SCIENCE_INTERMEDIATE, NASA_SCIENCE_FINAL, uat_terms
+    )
+    print(f"  {len(articles_final)} articles saved to {NASA_SCIENCE_FINAL}")
     apod_images = transform_apod_intermediate(APOD_RAW, APOD_INTERMEDIATE)
     print(f"  {len(apod_images)} APOD images saved to {APOD_INTERMEDIATE}")
+    apod_final = transform_apod_final(APOD_INTERMEDIATE, APOD_FINAL, uat_terms)
+    print(f"  {len(apod_final)} APOD images saved to {APOD_FINAL}")
+
+    print("Starting loading...")
+    delete_all_items()
+    load_to_omeka(YOUTUBE_FINAL)
+    print(f"  {len(videos_final)} videos sent to Omeka")
+    load_to_omeka(APOD_FINAL)
+    print(f"  {len(apod_final)} APOD images sent to Omeka")
+    load_to_omeka(NASA_SCIENCE_FINAL)
+    print(f"  {len(articles_final)} articles sent to Omeka")

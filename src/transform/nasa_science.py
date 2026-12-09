@@ -2,7 +2,10 @@ import html
 
 from bs4 import BeautifulSoup
 
+from transform.uat import find_uat
 from utils import load_json, save_to_json
+
+RIGHTS = "Credit: NASA"
 
 
 def is_outreach_article(article: dict) -> bool:
@@ -66,6 +69,24 @@ def to_intermediate(article: dict) -> dict:
     }
 
 
+def to_final(article: dict, uat_terms: dict[str, dict]) -> dict:
+    """Convert one intermediate NASA Science article into the final common format."""
+    text = f"{article['summary']} {article['content']}"
+    return {
+        "identifier": f"nasa-science-{article['id']}",
+        "class": "dctype:Text",
+        "title": article["title"],
+        "description": article["summary"],
+        "date": article["date"],
+        "creator": article["author"],
+        "rights": RIGHTS,
+        "language": article["language"],
+        "subjects": find_uat(article["title"], text, uat_terms),
+        "source": article["url"],
+        "media": {"ingester": "url", "url": article["image_url"]},
+    }
+
+
 def transform_nasa_science_intermediate(
     input_file: str, output_file: str
 ) -> list[dict]:
@@ -75,5 +96,14 @@ def transform_nasa_science_intermediate(
         for article in load_json(input_file)
         if is_outreach_article(article)
     ]
+    save_to_json(articles, output_file)
+    return articles
+
+
+def transform_nasa_science_final(
+    input_file: str, output_file: str, uat_terms: dict[str, dict]
+) -> list[dict]:
+    """Convert the intermediate articles to the final common format and save them."""
+    articles = [to_final(article, uat_terms) for article in load_json(input_file)]
     save_to_json(articles, output_file)
     return articles

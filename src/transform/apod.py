@@ -3,6 +3,7 @@ import re
 
 from bs4 import BeautifulSoup, Tag
 
+from transform.uat import find_uat
 from utils import load_json, save_to_json
 
 # Labels that split the text of an APOD post into sections.
@@ -122,8 +123,34 @@ def to_intermediate(post: dict) -> dict:
     }
 
 
+def to_final(image: dict, uat_terms: dict[str, dict]) -> dict:
+    """Convert one intermediate APOD image into the final common format."""
+    return {
+        "identifier": f"apod-{image['id']}",
+        "class": image["class"],
+        "title": image["title"],
+        "description": image["explanation"],
+        "date": image["date"],
+        "creator": image["creator"],
+        "rights": image["rights"],
+        "language": image["language"],
+        "subjects": find_uat(image["title"], image["explanation"], uat_terms),
+        "source": image["url"],
+        "media": {"ingester": "url", "url": image["image_url"]},
+    }
+
+
 def transform_apod_intermediate(input_file: str, output_file: str) -> list[dict]:
     """Keep only the image posts, convert them to the intermediate format and save them."""
     images = [to_intermediate(post) for post in load_json(input_file) if is_image(post)]
+    save_to_json(images, output_file)
+    return images
+
+
+def transform_apod_final(
+    input_file: str, output_file: str, uat_terms: dict[str, dict]
+) -> list[dict]:
+    """Convert the intermediate APOD images to the final common format and save them."""
+    images = [to_final(image, uat_terms) for image in load_json(input_file)]
     save_to_json(images, output_file)
     return images

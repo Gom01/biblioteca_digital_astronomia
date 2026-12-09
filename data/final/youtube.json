@@ -39,12 +39,12 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Jupiter",
-        "uri": "http://astrothesaurus.org/uat/873"
-      },
-      {
         "label": "Europa",
         "uri": "http://astrothesaurus.org/uat/2189"
+      },
+      {
+        "label": "Jupiter",
+        "uri": "http://astrothesaurus.org/uat/873"
       }
     ],
     "source": "https://www.youtube.com/watch?v=Lbnb_HZP9io",
@@ -185,12 +185,12 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Jupiter",
-        "uri": "http://astrothesaurus.org/uat/873"
-      },
-      {
         "label": "Europa",
         "uri": "http://astrothesaurus.org/uat/2189"
+      },
+      {
+        "label": "Jupiter",
+        "uri": "http://astrothesaurus.org/uat/873"
       }
     ],
     "source": "https://www.youtube.com/watch?v=224QFgY9PTM",
@@ -488,12 +488,12 @@
     "language": "en",
     "subjects": [
       {
-        "label": "The Moon",
-        "uri": "http://astrothesaurus.org/uat/1692"
-      },
-      {
         "label": "Rovers",
         "uri": "http://astrothesaurus.org/uat/1409"
+      },
+      {
+        "label": "The Moon",
+        "uri": "http://astrothesaurus.org/uat/1692"
       }
     ],
     "source": "https://www.youtube.com/watch?v=Zezt6EsG9WE",

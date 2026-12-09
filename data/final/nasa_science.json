@@ -1,0 +1,2810 @@
+[
+  {
+    "identifier": "nasa-science-1535060",
+    "class": "dctype:Text",
+    "title": "Hunting for Hidden Fires in the Amazon",
+    "description": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+    "date": "2026-12-09",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Brightness temperature",
+        "uri": "http://astrothesaurus.org/uat/182"
+      },
+      {
+        "label": "Remote sensing",
+        "uri": "http://astrothesaurus.org/uat/2191"
+      },
+      {
+        "label": "Algorithms",
+        "uri": "http://astrothesaurus.org/uat/1883"
+      },
+      {
+        "label": "Detection",
+        "uri": "http://astrothesaurus.org/uat/1911"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1440&h=960&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1534049",
+    "class": "dctype:Text",
+    "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+    "description": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager, […]",
+    "date": "2026-12-08",
+    "creator": "Mars 2020 Mission Team Members",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Regolith",
+        "uri": "http://astrothesaurus.org/uat/2294"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg?w=1920&h=1947&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1535135",
+    "class": "dctype:Text",
+    "title": "December 2026 Satellite Puzzler",
+    "description": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+    "date": "2026-12-08",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [],
+    "source": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/satellite-puzzler/2026_decemberpuzzler.jpg?w=1440&h=1500&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1534820",
+    "class": "dctype:Text",
+    "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+    "description": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
+    "date": "2026-12-08",
+    "creator": "Rafael Alanis",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Space research",
+        "uri": "http://astrothesaurus.org/uat/1546"
+      },
+      {
+        "label": "Calibration",
+        "uri": "http://astrothesaurus.org/uat/2179"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26835/PIA26835.png?w=22895&h=4769&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1533332",
+    "class": "dctype:Text",
+    "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+    "description": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
+    "date": "2026-12-08",
+    "creator": "Mara Johnson-Groh",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Solar system",
+        "uri": "http://astrothesaurus.org/uat/1528"
+      },
+      {
+        "label": "Interstellar magnetic fields",
+        "uri": "http://astrothesaurus.org/uat/845"
+      },
+      {
+        "label": "Interstellar clouds",
+        "uri": "http://astrothesaurus.org/uat/834"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      },
+      {
+        "label": "Termination shock",
+        "uri": "http://astrothesaurus.org/uat/1690"
+      },
+      {
+        "label": "Cosmic rays",
+        "uri": "http://astrothesaurus.org/uat/329"
+      }
+    ],
+    "source": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=1920&h=1080&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1534752",
+    "class": "dctype:Text",
+    "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+    "description": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]",
+    "date": "2026-12-08",
+    "creator": "Rafael Alanis",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Space research",
+        "uri": "http://astrothesaurus.org/uat/1546"
+      },
+      {
+        "label": "Calibration",
+        "uri": "http://astrothesaurus.org/uat/2179"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26834/PIA26834.png?w=36115&h=6737&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1534699",
+    "class": "dctype:Text",
+    "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+    "description": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long […]",
+    "date": "2026-12-08",
+    "creator": "Rafael Alanis",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Space research",
+        "uri": "http://astrothesaurus.org/uat/1546"
+      },
+      {
+        "label": "Asteroids",
+        "uri": "http://astrothesaurus.org/uat/72"
+      },
+      {
+        "label": "Azimuth",
+        "uri": "http://astrothesaurus.org/uat/124"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26832/PIA26832.jpg?w=1580&h=1221&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1534649",
+    "class": "dctype:Text",
+    "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
+    "description": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s […]",
+    "date": "2026-12-08",
+    "creator": "Rafael Alanis",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Space research",
+        "uri": "http://astrothesaurus.org/uat/1546"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26831/PIA26831.png?w=1580&h=1221&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1534624",
+    "class": "dctype:Text",
+    "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+    "description": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the compact gold-colored unit is one of two Electra-Lite radios […]",
+    "date": "2026-12-08",
+    "creator": "Rafael Alanis",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Orbiters",
+        "uri": "http://astrothesaurus.org/uat/1183"
+      },
+      {
+        "label": "Landers",
+        "uri": "http://astrothesaurus.org/uat/901"
+      },
+      {
+        "label": "Rovers",
+        "uri": "http://astrothesaurus.org/uat/1409"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26820/PIA26820.jpg?w=4608&h=3456&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1534282",
+    "class": "dctype:Text",
+    "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
+    "description": "Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” was captured Nov. 7, 2026, the 5,065th Martian day, or sol, of the mission. The rock surface includes crystal forms about the size of rolled oats […]",
+    "date": "2026-12-08",
+    "creator": "Rafael Alanis",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Space research",
+        "uri": "http://astrothesaurus.org/uat/1546"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26809/PIA26809.jpg?w=1607&h=1196&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1534277",
+    "class": "dctype:Text",
+    "title": "Curiosity’s Close-up of Crystal Forms on ‘Nazca’",
+    "description": "Description NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov. 7, 2026, the 5,067th Martian day, or sol, of the mission. These crystal forms are not like the sparkling gemstones one sees in a cave on Earth. About the size of rolled oats or […]",
+    "date": "2026-12-08",
+    "creator": "Rafael Alanis",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Space research",
+        "uri": "http://astrothesaurus.org/uat/1546"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26808/PIA26808.jpg?w=3366&h=2846&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1529661",
+    "class": "dctype:Text",
+    "title": "“Filament” Structure Found at Solar System’s Edge with NASA’s IMAP",
+    "description": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Written by: Mara Johnson-Groh Scientific consulting by: Eric Zirnstein and Jacob Heerikhuisen In 2026, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission revealed intriguing results from the first six months of the mission. The mission found new structures and details about the shape of […]",
+    "date": "2026-12-08",
+    "creator": "Scientific Visualization Studio",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Solar system",
+        "uri": "http://astrothesaurus.org/uat/1528"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      },
+      {
+        "label": "Termination shock",
+        "uri": "http://astrothesaurus.org/uat/1690"
+      },
+      {
+        "label": "Interstellar medium wind",
+        "uri": "http://astrothesaurus.org/uat/848"
+      },
+      {
+        "label": "Fast solar wind",
+        "uri": "http://astrothesaurus.org/uat/1872"
+      },
+      {
+        "label": "Slow solar wind",
+        "uri": "http://astrothesaurus.org/uat/1873"
+      }
+    ],
+    "source": "https://science.nasa.gov/svs/filament-structure-found-at-solar-systems-edge-with-nasas-imap/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005600/a005693/zirnstein_11-13-2026a_heliosphere.01500.jpg?w=1920&h=1080&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1534144",
+    "class": "dctype:Text",
+    "title": "Flooding Along the Saint Johns River",
+    "description": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
+    "date": "2026-12-08",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [],
+    "source": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?w=720&h=480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1532467",
+    "class": "dctype:Text",
+    "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+    "description": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
+    "date": "2026-12-07",
+    "creator": "NASA Roman Mission Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Nebulae",
+        "uri": "http://astrothesaurus.org/uat/1095"
+      },
+      {
+        "label": "Hubble Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/761"
+      },
+      {
+        "label": "Planet formation",
+        "uri": "http://astrothesaurus.org/uat/1241"
+      },
+      {
+        "label": "Emission nebulae",
+        "uri": "http://astrothesaurus.org/uat/461"
+      },
+      {
+        "label": "Star formation",
+        "uri": "http://astrothesaurus.org/uat/1569"
+      },
+      {
+        "label": "Field of view",
+        "uri": "http://astrothesaurus.org/uat/534"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=6695&h=7000&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1532616",
+    "class": "dctype:Text",
+    "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+    "description": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
+    "date": "2026-12-07",
+    "creator": "NASA Roman Mission Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Milky Way Galaxy",
+        "uri": "http://astrothesaurus.org/uat/1054"
+      },
+      {
+        "label": "Galactic center",
+        "uri": "http://astrothesaurus.org/uat/565"
+      },
+      {
+        "label": "Herbig-Haro objects",
+        "uri": "http://astrothesaurus.org/uat/722"
+      },
+      {
+        "label": "Planetary nebulae",
+        "uri": "http://astrothesaurus.org/uat/1249"
+      },
+      {
+        "label": "Asteroseismology",
+        "uri": "http://astrothesaurus.org/uat/73"
+      },
+      {
+        "label": "Red giant stars",
+        "uri": "http://astrothesaurus.org/uat/1372"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=3617&h=4000&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1532257",
+    "class": "dctype:Text",
+    "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+    "description": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
+    "date": "2026-12-07",
+    "creator": "NASA Roman Mission Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Large-scale structure of the universe",
+        "uri": "http://astrothesaurus.org/uat/902"
+      },
+      {
+        "label": "Active galactic nuclei",
+        "uri": "http://astrothesaurus.org/uat/16"
+      },
+      {
+        "label": "Gravitational lensing",
+        "uri": "http://astrothesaurus.org/uat/670"
+      },
+      {
+        "label": "Galaxy clusters",
+        "uri": "http://astrothesaurus.org/uat/584"
+      },
+      {
+        "label": "Galaxy pairs",
+        "uri": "http://astrothesaurus.org/uat/610"
+      },
+      {
+        "label": "Spiral galaxies",
+        "uri": "http://astrothesaurus.org/uat/1560"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8YEM6DKGDVYNZAXYC0F3DBX.jpg?w=7750&h=5250&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1532663",
+    "class": "dctype:Text",
+    "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+    "description": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
+    "date": "2026-12-07",
+    "creator": "NASA Roman Mission Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Gravitational lensing",
+        "uri": "http://astrothesaurus.org/uat/670"
+      },
+      {
+        "label": "Interacting galaxies",
+        "uri": "http://astrothesaurus.org/uat/802"
+      },
+      {
+        "label": "Galactic archaeology",
+        "uri": "http://astrothesaurus.org/uat/2178"
+      },
+      {
+        "label": "Type Ia supernovae",
+        "uri": "http://astrothesaurus.org/uat/1728"
+      },
+      {
+        "label": "Companion galaxies",
+        "uri": "http://astrothesaurus.org/uat/290"
+      },
+      {
+        "label": "Milky Way Galaxy",
+        "uri": "http://astrothesaurus.org/uat/1054"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M90ZZTSTZEH4SZN6SVCJZVN4.jpg?w=7559&h=4994&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1530047",
+    "class": "dctype:Text",
+    "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+    "description": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
+    "date": "2026-12-07",
+    "creator": "NASA Roman Mission Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Ground telescopes",
+        "uri": "http://astrothesaurus.org/uat/687"
+      },
+      {
+        "label": "Direct imaging",
+        "uri": "http://astrothesaurus.org/uat/387"
+      },
+      {
+        "label": "Habitable zone",
+        "uri": "http://astrothesaurus.org/uat/696"
+      },
+      {
+        "label": "Solar analogs",
+        "uri": "http://astrothesaurus.org/uat/1941"
+      },
+      {
+        "label": "Extrasolar rocky planets",
+        "uri": "http://astrothesaurus.org/uat/511"
+      },
+      {
+        "label": "Solar system",
+        "uri": "http://astrothesaurus.org/uat/1528"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/science/first-images/beta-carinae/Roman-Beta-Carina-Thumb.jpg?w=2512&h=1413&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1530799",
+    "class": "dctype:Text",
+    "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+    "description": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",
+    "date": "2026-12-07",
+    "creator": "NASA Roman Mission Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Large Magellanic Cloud",
+        "uri": "http://astrothesaurus.org/uat/903"
+      },
+      {
+        "label": "Small Magellanic Cloud",
+        "uri": "http://astrothesaurus.org/uat/1468"
+      },
+      {
+        "label": "Stellar distance",
+        "uri": "http://astrothesaurus.org/uat/1595"
+      },
+      {
+        "label": "Globular star clusters",
+        "uri": "http://astrothesaurus.org/uat/656"
+      },
+      {
+        "label": "Chemical abundances",
+        "uri": "http://astrothesaurus.org/uat/224"
+      },
+      {
+        "label": "RR Lyrae variable stars",
+        "uri": "http://astrothesaurus.org/uat/1410"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8PRXMW5SSM5SQ6GC1D3JHFC.jpg?w=52205&h=31171&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1532296",
+    "class": "dctype:Text",
+    "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+    "description": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
+    "date": "2026-12-07",
+    "creator": "NASA Roman Mission Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Nebulae",
+        "uri": "http://astrothesaurus.org/uat/1095"
+      },
+      {
+        "label": "James Webb Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/2291"
+      },
+      {
+        "label": "Optical telescopes",
+        "uri": "http://astrothesaurus.org/uat/1174"
+      },
+      {
+        "label": "Stellar evolution",
+        "uri": "http://astrothesaurus.org/uat/1599"
+      },
+      {
+        "label": "Milky Way Galaxy",
+        "uri": "http://astrothesaurus.org/uat/1054"
+      },
+      {
+        "label": "Stellar activity",
+        "uri": "http://astrothesaurus.org/uat/1580"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8QASRQ19V6D7AZ4B0ME18WQ.jpg?w=1920&h=1080&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1512246",
+    "class": "dctype:Text",
+    "title": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
+    "description": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]",
+    "date": "2026-12-07",
+    "creator": "Scientific Visualization Studio",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Thermosphere",
+        "uri": "http://astrothesaurus.org/uat/1694"
+      },
+      {
+        "label": "Solar storm",
+        "uri": "http://astrothesaurus.org/uat/1526"
+      },
+      {
+        "label": "Upper atmosphere",
+        "uri": "http://astrothesaurus.org/uat/1748"
+      },
+      {
+        "label": "Space weather",
+        "uri": "http://astrothesaurus.org/uat/2037"
+      },
+      {
+        "label": "Solar flares",
+        "uri": "http://astrothesaurus.org/uat/1496"
+      },
+      {
+        "label": "Solar wind",
+        "uri": "http://astrothesaurus.org/uat/1534"
+      }
+    ],
+    "source": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005600/a005695/tiegcm_11-17-2026a_MagnetoThermoIono_sunFX.01500_thumb.jpg?w=1920&h=1080&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1533004",
+    "class": "dctype:Text",
+    "title": "Satellites in the Thermosphere",
+    "description": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]",
+    "date": "2026-12-07",
+    "creator": "Scientific Visualization Studio",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Thermosphere",
+        "uri": "http://astrothesaurus.org/uat/1694"
+      },
+      {
+        "label": "Upper atmosphere",
+        "uri": "http://astrothesaurus.org/uat/1748"
+      },
+      {
+        "label": "Space weather",
+        "uri": "http://astrothesaurus.org/uat/2037"
+      },
+      {
+        "label": "Solar flares",
+        "uri": "http://astrothesaurus.org/uat/1496"
+      },
+      {
+        "label": "Solar storm",
+        "uri": "http://astrothesaurus.org/uat/1526"
+      },
+      {
+        "label": "Solar wind",
+        "uri": "http://astrothesaurus.org/uat/1534"
+      }
+    ],
+    "source": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005600/a005696/tiegcmSats_11-18-2026a_ThermosphereWithSatellites_sunFX.03640_thumb.jpg?w=1920&h=1080&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1532305",
+    "class": "dctype:Text",
+    "title": "A Greener Anatahan",
+    "description": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+    "date": "2026-12-07",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
+      },
+      {
+        "label": "Remote sensing",
+        "uri": "http://astrothesaurus.org/uat/2191"
+      },
+      {
+        "label": "Focal length",
+        "uri": "http://astrothesaurus.org/uat/2352"
+      },
+      {
+        "label": "Volcanism",
+        "uri": "http://astrothesaurus.org/uat/2174"
+      },
+      {
+        "label": "Volcanoes",
+        "uri": "http://astrothesaurus.org/uat/1780"
+      },
+      {
+        "label": "Mantle",
+        "uri": "http://astrothesaurus.org/uat/1005"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=720&h=480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1532544",
+    "class": "dctype:Text",
+    "title": "Sols 5091-5096: The Little Camera That Could",
+    "description": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
+    "date": "2026-12-04",
+    "creator": "Mars Science Laboratory Mission Team Members",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Field of view",
+        "uri": "http://astrothesaurus.org/uat/534"
+      },
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1648&h=1200&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1531732",
+    "class": "dctype:Text",
+    "title": "Major Storm Soaks Southern California",
+    "description": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+    "date": "2026-12-04",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Water vapor",
+        "uri": "http://astrothesaurus.org/uat/1791"
+      },
+      {
+        "label": "Space debris",
+        "uri": "http://astrothesaurus.org/uat/1542"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=1440&h=960&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1529711",
+    "class": "dctype:Text",
+    "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+    "description": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]",
+    "date": "2026-12-03",
+    "creator": "Mars Science Laboratory Mission Team Members",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05082_opgs_edr_ncam_NLB_848650746EDR_F1270000NCAM00353M_.jpg?w=1024&h=1024&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1529710",
+    "class": "dctype:Text",
+    "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+    "description": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University  Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]",
+    "date": "2026-12-03",
+    "creator": "Mars Science Laboratory Mission Team Members",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Surveys",
+        "uri": "http://astrothesaurus.org/uat/1671"
+      },
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg?w=672&h=896&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1530965",
+    "class": "dctype:Text",
+    "title": "America’s First Homestead Claim",
+    "description": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
+    "date": "2026-12-03",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [],
+    "source": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=720&h=480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1529740",
+    "class": "dctype:Text",
+    "title": "Shades of Autumn and Winter in Japan",
+    "description": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
+    "date": "2026-12-02",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Water vapor",
+        "uri": "http://astrothesaurus.org/uat/1791"
+      },
+      {
+        "label": "Volcanoes",
+        "uri": "http://astrothesaurus.org/uat/1780"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg?w=1440&h=960&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1530146",
+    "class": "dctype:Text",
+    "title": "NASA Launches Foundation Model to Support Medical Research",
+    "description": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+    "date": "2026-12-01",
+    "creator": "Lauren Leese",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
+      },
+      {
+        "label": "Microgravity",
+        "uri": "http://astrothesaurus.org/uat/1046"
+      },
+      {
+        "label": "Solar system",
+        "uri": "http://astrothesaurus.org/uat/1528"
+      },
+      {
+        "label": "Heliophysics",
+        "uri": "http://astrothesaurus.org/uat/2373"
+      },
+      {
+        "label": "The Moon",
+        "uri": "http://astrothesaurus.org/uat/1692"
+      },
+      {
+        "label": "Astronomical methods",
+        "uri": "http://astrothesaurus.org/uat/1043"
+      }
+    ],
+    "source": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ai-for-science/Bridge-video-still.jpg?w=5760&h=3240&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1519146",
+    "class": "dctype:Text",
+    "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+    "description": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes […]",
+    "date": "2026-12-01",
+    "creator": "Raquel Villanueva",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Winter solstice",
+        "uri": "http://astrothesaurus.org/uat/1804"
+      },
+      {
+        "label": "Meteor showers",
+        "uri": "http://astrothesaurus.org/uat/1034"
+      },
+      {
+        "label": "Solar system",
+        "uri": "http://astrothesaurus.org/uat/1528"
+      },
+      {
+        "label": "Ocean tides",
+        "uri": "http://astrothesaurus.org/uat/1152"
+      },
+      {
+        "label": "Solstice",
+        "uri": "http://astrothesaurus.org/uat/1537"
+      },
+      {
+        "label": "The Moon",
+        "uri": "http://astrothesaurus.org/uat/1692"
+      }
+    ],
+    "source": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2026/december/Geminids_Composite_Kevin%20Key%20via%20Flickr_CC%20BY-NC-SA.jpg?w=5472&h=3648&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-226890",
+    "class": "dctype:Text",
+    "title": "Check Your Sky Quality with Orion!",
+    "description": "Have you ever wondered how many stars you can see at night? From a perfect dark sky location, free from any light pollution, a person with excellent vision may observe a few thousand stars in the sky at one time! Sadly, most people don’t enjoy pristine dark skies – and knowing your sky’s brightness will help you navigate the night sky.",
+    "date": "2026-12-01",
+    "creator": "Kat Troche",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Apparent magnitude",
+        "uri": "http://astrothesaurus.org/uat/59"
+      },
+      {
+        "label": "Limiting magnitude",
+        "uri": "http://astrothesaurus.org/uat/923"
+      },
+      {
+        "label": "Light pollution",
+        "uri": "http://astrothesaurus.org/uat/2318"
+      },
+      {
+        "label": "Constellations",
+        "uri": "http://astrothesaurus.org/uat/296"
+      },
+      {
+        "label": "Night vision",
+        "uri": "http://astrothesaurus.org/uat/1113"
+      },
+      {
+        "label": "Milky Way Galaxy",
+        "uri": "http://astrothesaurus.org/uat/1054"
+      }
+    ],
+    "source": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/check-your-sky-quality-with-orion/",
+    "media": {
+      "ingester": "url",
+      "url": "https://science.nasa.gov/wp-content/uploads/2023/10/darkskywheel-a.png"
+    }
+  },
+  {
+    "identifier": "nasa-science-1529644",
+    "class": "dctype:Text",
+    "title": "Nor’easter Churns Atlantic Waters",
+    "description": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
+    "date": "2026-12-01",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [],
+    "source": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261128_th.jpg?w=1440&h=960&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1523241",
+    "class": "dctype:Text",
+    "title": "Alpenglow Bathes Himalayas in Gold",
+    "description": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+    "date": "2026-11-30",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
+      },
+      {
+        "label": "Apparent position",
+        "uri": "http://astrothesaurus.org/uat/60"
+      },
+      {
+        "label": "Remote sensing",
+        "uri": "http://astrothesaurus.org/uat/2191"
+      },
+      {
+        "label": "Lunar surface",
+        "uri": "http://astrothesaurus.org/uat/974"
+      },
+      {
+        "label": "Focal length",
+        "uri": "http://astrothesaurus.org/uat/2352"
+      },
+      {
+        "label": "Lightning",
+        "uri": "http://astrothesaurus.org/uat/2193"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_th.jpg?w=1440&h=960&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1524256",
+    "class": "dctype:Text",
+    "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
+    "description": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health. Groundbreaking […]",
+    "date": "2026-11-27",
+    "creator": "NASA Science Editorial Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
+      },
+      {
+        "label": "Microgravity",
+        "uri": "http://astrothesaurus.org/uat/1046"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
+    "media": {
+      "ingester": "url",
+      "url": "https://images-assets.nasa.gov/image/jsc2026e415098/jsc2026e415098~large.jpg?w=1920&h=1080&fit=clip&crop=faces%2Cfocalpoint"
+    }
+  },
+  {
+    "identifier": "nasa-science-1523630",
+    "class": "dctype:Text",
+    "title": "Shivelyuch Socked In",
+    "description": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
+    "date": "2026-11-27",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Volcanism",
+        "uri": "http://astrothesaurus.org/uat/2174"
+      },
+      {
+        "label": "Volcanoes",
+        "uri": "http://astrothesaurus.org/uat/1780"
+      },
+      {
+        "label": "Domes",
+        "uri": "http://astrothesaurus.org/uat/399"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg?w=1440&h=960&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1517332",
+    "class": "dctype:Text",
+    "title": "Seeking Refuge on Resolution Island",
+    "description": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.",
+    "date": "2026-11-26",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Glaciers",
+        "uri": "http://astrothesaurus.org/uat/2303"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212_th.jpg?w=720&h=480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1523377",
+    "class": "dctype:Text",
+    "title": "NASA Eyes Crop Candidates for Future Menus",
+    "description": "As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from Earth. Such crop variety can help with menus in deep space, something top of mind this week as the nation celebrates Thanksgiving.    Recent testing points to strawberries, […]",
+    "date": "2026-11-25",
+    "creator": "NASA Science Editorial Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
+      },
+      {
+        "label": "Space research",
+        "uri": "http://astrothesaurus.org/uat/1546"
+      },
+      {
+        "label": "Carbon dioxide",
+        "uri": "http://astrothesaurus.org/uat/196"
+      },
+      {
+        "label": "The Moon",
+        "uri": "http://astrothesaurus.org/uat/1692"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/bps/space-crops/SpaceCrops_thanksgiving.jpg?w=1366&h=618&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1519155",
+    "class": "dctype:Text",
+    "title": "NASA’s Hubble Views Ocean of Stars in Groundwork for Roman",
+    "description": "These Hubble observations are part of a survey that will help researchers better interpret upcoming Nancy Grace Roman Space Telescope observations as they seek to characterize the stars and search for exoplanets in this busy region of our galaxy.",
+    "date": "2026-11-25",
+    "creator": "NASA Hubble Mission Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Gravitational microlensing",
+        "uri": "http://astrothesaurus.org/uat/672"
+      },
+      {
+        "label": "Hubble Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/761"
+      },
+      {
+        "label": "Gravitational lensing",
+        "uri": "http://astrothesaurus.org/uat/670"
+      },
+      {
+        "label": "Exoplanets",
+        "uri": "http://astrothesaurus.org/uat/498"
+      },
+      {
+        "label": "Space telescopes",
+        "uri": "http://astrothesaurus.org/uat/1547"
+      },
+      {
+        "label": "Galaxy clusters",
+        "uri": "http://astrothesaurus.org/uat/584"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/galaxies/milky-way/Hubble_GalacticBulge_HD70_1_FINAL.jpg?w=4646&h=3401&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1521067",
+    "class": "dctype:Text",
+    "title": "Georgia’s Pecan Belt",
+    "description": "Since an early-1900s planting boom, orchards along the Flint River in southwest Georgia have become a center of U.S. pecan production.",
+    "date": "2026-11-25",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [],
+    "source": "https://science.nasa.gov/earth/earth-observatory/georgias-pecan-belt/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/georgia’s-pecan-belt/georgiapecans_oli_20261023_th.jpg?w=1440&h=960&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1518130",
+    "class": "dctype:Text",
+    "title": "Amateur Astronomer? Be a Kilonova Catcher!",
+    "description": "Neutron stars are the ultra-dense, city-sized leftovers of dead stars. When they collide, they can release a brief flash of light called a kilonova. These immensely powerful events forge much of the universe’s gold, platinum and other heavy elements. Since a kilonova fades within days, astronomers have to find it fast, and no single observatory […]",
+    "date": "2026-11-24",
+    "creator": "NASA Science Editorial Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "LIGO",
+        "uri": "http://astrothesaurus.org/uat/920"
+      },
+      {
+        "label": "Hubble Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/761"
+      },
+      {
+        "label": "Amateur astronomers",
+        "uri": "http://astrothesaurus.org/uat/34"
+      },
+      {
+        "label": "Gravitational waves",
+        "uri": "http://astrothesaurus.org/uat/678"
+      },
+      {
+        "label": "Space telescopes",
+        "uri": "http://astrothesaurus.org/uat/1547"
+      },
+      {
+        "label": "Gamma-ray bursts",
+        "uri": "http://astrothesaurus.org/uat/629"
+      }
+    ],
+    "source": "https://science.nasa.gov/get-involved/citizen-science/amateur-astronomer-be-a-kilonova-catcher/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NGC_4993.jpg?w=700&h=748&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1517012",
+    "class": "dctype:Text",
+    "title": "NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes",
+    "description": "Science instruments for NASA’s Dragonfly are starting to arrive at the Johns Hopkins Applied Physics Laboratory (APL) in Laurel, Maryland, where the car-sized rotorcraft is coming together for its mission to explore Saturn’s largest moon, Titan. First to check in: DragonCam, which consists of seven cameras designed to characterize Titan’s surface at multiple scales during […]",
+    "date": "2026-11-24",
+    "creator": "NASA Science Editorial Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Surface processes",
+        "uri": "http://astrothesaurus.org/uat/2116"
+      },
+      {
+        "label": "Space research",
+        "uri": "http://astrothesaurus.org/uat/1546"
+      },
+      {
+        "label": "Field of view",
+        "uri": "http://astrothesaurus.org/uat/534"
+      },
+      {
+        "label": "Saturn",
+        "uri": "http://astrothesaurus.org/uat/1426"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/WACmosiac.jpg?w=9576&h=4189&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1516990",
+    "class": "dctype:Text",
+    "title": "NASA Hubble’s New View of NGC 4394 Raises the Bar",
+    "description": "The brilliant galaxy NGC 4394 with its distinct galactic bar takes center stage in this Hubble Space Telescope image",
+    "date": "2026-11-24",
+    "creator": "NASA Hubble Mission Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Supermassive black holes",
+        "uri": "http://astrothesaurus.org/uat/1663"
+      },
+      {
+        "label": "Barred spiral galaxies",
+        "uri": "http://astrothesaurus.org/uat/136"
+      },
+      {
+        "label": "Hubble Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/761"
+      },
+      {
+        "label": "Milky Way Galaxy",
+        "uri": "http://astrothesaurus.org/uat/1054"
+      },
+      {
+        "label": "Spiral galaxies",
+        "uri": "http://astrothesaurus.org/uat/1560"
+      },
+      {
+        "label": "Circular orbits",
+        "uri": "http://astrothesaurus.org/uat/233"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/galaxies/spiral/Hubble_NGC4394_potm2611a.jpg?w=4198&h=4338&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1517146",
+    "class": "dctype:Text",
+    "title": "Eruption Extends Iwo Jima’s Beach",
+    "description": "A volcanic eruption just off the southeast shore of the Pacific island has reshaped the coast, but it’s unclear how long the new land will survive.",
+    "date": "2026-11-24",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Aperture synthesis",
+        "uri": "http://astrothesaurus.org/uat/53"
+      },
+      {
+        "label": "Remote sensing",
+        "uri": "http://astrothesaurus.org/uat/2191"
+      },
+      {
+        "label": "Volcanoes",
+        "uri": "http://astrothesaurus.org/uat/1780"
+      },
+      {
+        "label": "Aperture",
+        "uri": "http://astrothesaurus.org/uat/2351"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima’s-beach/iwojima_oli2_20261111_th.jpg?w=720&h=480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1513915",
+    "class": "dctype:Text",
+    "title": "NASA’s Webb Shows How Supernova Dust Chronicles Star Evolution",
+    "description": "NASA’s James Webb Space Telescope has painted a vibrant tapestry of the legendary supernova remnant Cassiopeia A (Cas A). Remnants like these are the clouds of gas and dust that remain following the explosion of a massive star and will eventually seed a new generation of stars and planets. This high-resolution, mid-infrared observation from Webb […]",
+    "date": "2026-11-23",
+    "creator": "NASA Webb Mission Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "James Webb Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/2291"
+      },
+      {
+        "label": "Chemical abundances",
+        "uri": "http://astrothesaurus.org/uat/224"
+      },
+      {
+        "label": "Supernova remnants",
+        "uri": "http://astrothesaurus.org/uat/1667"
+      },
+      {
+        "label": "Interstellar dust",
+        "uri": "http://astrothesaurus.org/uat/836"
+      },
+      {
+        "label": "Molecular clouds",
+        "uri": "http://astrothesaurus.org/uat/1072"
+      },
+      {
+        "label": "Dust composition",
+        "uri": "http://astrothesaurus.org/uat/2271"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/11/STScI-01M6PRXJ9A7S81CH1C9SJP1MB0.jpg?w=2898&h=2645&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1513924",
+    "class": "dctype:Text",
+    "title": "Laser Focus at the Top of the World",
+    "description": "A next-generation geodetic instrument developed by NASA, part of a network that helps measure satellites’ orbits and the planet’s shape, has debuted in Svalbard, Norway.",
+    "date": "2026-11-23",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Apparent position",
+        "uri": "http://astrothesaurus.org/uat/60"
+      },
+      {
+        "label": "Center of mass",
+        "uri": "http://astrothesaurus.org/uat/216"
+      },
+      {
+        "label": "Lunar surface",
+        "uri": "http://astrothesaurus.org/uat/974"
+      },
+      {
+        "label": "Calibration",
+        "uri": "http://astrothesaurus.org/uat/2179"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/laser-focus-at-the-top-of-the-world/svalbardzm_oli2_20260730_th.jpg?w=1440&h=960&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1514251",
+    "class": "dctype:Text",
+    "title": "Moon Phase and Libration, 2027 South Up",
+    "description": "View full credits Click on the image to download a high-resolution version with feature labels and additional graphics. Hover over the image to reveal the animation frame number, which can be used to locate and download the corresponding frame from any of the animations on this page, including unlabeled high-resolution Moon images. The animation archived […]",
+    "date": "2026-11-20",
+    "creator": "Scientific Visualization Studio",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Libration",
+        "uri": "http://astrothesaurus.org/uat/917"
+      },
+      {
+        "label": "Ecliptic longitude",
+        "uri": "http://astrothesaurus.org/uat/447"
+      },
+      {
+        "label": "Right ascension",
+        "uri": "http://astrothesaurus.org/uat/1399"
+      },
+      {
+        "label": "Position angle",
+        "uri": "http://astrothesaurus.org/uat/1286"
+      },
+      {
+        "label": "Vernal equinox",
+        "uri": "http://astrothesaurus.org/uat/1764"
+      },
+      {
+        "label": "Solar system",
+        "uri": "http://astrothesaurus.org/uat/1528"
+      }
+    ],
+    "source": "https://science.nasa.gov/svs/moon-phase-and-libration-2027-south-up/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005500/a005587/preview_fancy.jpg?w=1920&h=1080&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1514220",
+    "class": "dctype:Text",
+    "title": "Moon Phase and Libration, 2027",
+    "description": "Visualizations by: Ernie Wright View full credits Click on the image to download a high-resolution version with feature labels and additional graphics. Hover over the image to reveal the animation frame number, which can be used to locate and download the corresponding frame from any of the animations on this page, including unlabeled high-resolution Moon […]",
+    "date": "2026-11-20",
+    "creator": "Scientific Visualization Studio",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Libration",
+        "uri": "http://astrothesaurus.org/uat/917"
+      },
+      {
+        "label": "Ecliptic longitude",
+        "uri": "http://astrothesaurus.org/uat/447"
+      },
+      {
+        "label": "Right ascension",
+        "uri": "http://astrothesaurus.org/uat/1399"
+      },
+      {
+        "label": "Position angle",
+        "uri": "http://astrothesaurus.org/uat/1286"
+      },
+      {
+        "label": "Vernal equinox",
+        "uri": "http://astrothesaurus.org/uat/1764"
+      },
+      {
+        "label": "Solar system",
+        "uri": "http://astrothesaurus.org/uat/1528"
+      }
+    ],
+    "source": "https://science.nasa.gov/svs/moon-phase-and-libration-2027/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005500/a005587/preview_fancy.jpg?w=1920&h=1080&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1513718",
+    "class": "dctype:Text",
+    "title": "The Stormy Southwest Pacific",
+    "description": "Tropical Cyclone Xavier launched the basin’s storm season with a bang.",
+    "date": "2026-11-20",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [],
+    "source": "https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/the-stormy-southwest-pacific--/cyclonexavier_amo_20261116_th.jpg?w=1440&h=960&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1429605",
+    "class": "dctype:Text",
+    "title": "NASA Science Data Powers New Method to Discover Hard-to-Find Pulsars",
+    "description": "Open data from NASA’s Fermi mission helped an international team of scientists develop a method for finding pulsars about a million times faster than before.",
+    "date": "2026-11-19",
+    "creator": "Amanda Moon Adams",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Pulsars",
+        "uri": "http://astrothesaurus.org/uat/1306"
+      },
+      {
+        "label": "Gamma-ray sources",
+        "uri": "http://astrothesaurus.org/uat/633"
+      },
+      {
+        "label": "Asteroid satellites",
+        "uri": "http://astrothesaurus.org/uat/2207"
+      },
+      {
+        "label": "Neutron stars",
+        "uri": "http://astrothesaurus.org/uat/1108"
+      },
+      {
+        "label": "Solar system",
+        "uri": "http://astrothesaurus.org/uat/1528"
+      },
+      {
+        "label": "Calibration",
+        "uri": "http://astrothesaurus.org/uat/2179"
+      }
+    ],
+    "source": "https://science.nasa.gov/open-science/fermi-data-pulsar-discovery/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2023/05/screenshot-2023-06-06-at-2.57.05-pm.png?w=1652&h=928&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1513280",
+    "class": "dctype:Text",
+    "title": "El Niño Rains Paint the Atacama",
+    "description": "Winter precipitation helped wake dormant seeds in northern Chile, carpeting the desert with what may be the region’s most extensive flowering of the satellite era.",
+    "date": "2026-11-19",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Remote sensing",
+        "uri": "http://astrothesaurus.org/uat/2191"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/el-nino-rains-paint-the-atacama/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/el-niño-rains-paint-the-atacama/atacamabloom_oli2_20261024_th.jpg?w=720&h=480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1513099",
+    "class": "dctype:Text",
+    "title": "Thank You for Doing NASA Science!",
+    "description": "It’s Thanksgiving time, and we’re giving thanks to you for doing NASA Science with us! You and NASA’s other volunteers have enabled an incredible banquet of discoveries—by taking data, analyzing data, writing code, writing papers, and even inventing your own science projects. Whether you’re an expert participant or someone who’s just started your science journey, […]",
+    "date": "2026-11-18",
+    "creator": "NASA Science Editorial Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
+      },
+      {
+        "label": "Astrobiology",
+        "uri": "http://astrothesaurus.org/uat/74"
+      },
+      {
+        "label": "Microgravity",
+        "uri": "http://astrothesaurus.org/uat/1046"
+      },
+      {
+        "label": "Brown dwarfs",
+        "uri": "http://astrothesaurus.org/uat/185"
+      },
+      {
+        "label": "The Moon",
+        "uri": "http://astrothesaurus.org/uat/1692"
+      },
+      {
+        "label": "Gaia",
+        "uri": "http://astrothesaurus.org/uat/2360"
+      }
+    ],
+    "source": "https://science.nasa.gov/get-involved/citizen-science/thank-you-for-doing-nasa-science/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/QuestScienceCenter_OWWL_CitSci.jpg?w=466&h=357&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1511808",
+    "class": "dctype:Text",
+    "title": "NASA Data Clinches First-of-Its-Kind Stellar Merger",
+    "description": "Researchers recently identified a first of its kind: A star slightly less massive than the Sun spiraled into and merged with a puffy supergiant star at the outskirts of our neighboring Andromeda galaxy. They nicknamed the newly single, potentially “rejuvenated” star Bao. Their NASA-funded discovery was then bolstered by quick-turn observations from NASA’s James Webb […]",
+    "date": "2026-11-18",
+    "creator": "NASA Webb Mission Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "James Webb Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/2291"
+      },
+      {
+        "label": "Common envelope evolution",
+        "uri": "http://astrothesaurus.org/uat/2154"
+      },
+      {
+        "label": "Gravitational waves",
+        "uri": "http://astrothesaurus.org/uat/678"
+      },
+      {
+        "label": "Andromeda Galaxy",
+        "uri": "http://astrothesaurus.org/uat/39"
+      },
+      {
+        "label": "Stellar mergers",
+        "uri": "http://astrothesaurus.org/uat/2157"
+      },
+      {
+        "label": "Galactic bulge",
+        "uri": "http://astrothesaurus.org/uat/2041"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/webb/nasa-data-clinches-first-of-its-kind-stellar-merger/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/11/STScI-01M6GTRN4J7R6FEJ4AJXM567QT.jpg?w=3819&h=2571&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1512690",
+    "class": "dctype:Text",
+    "title": "Sierra Snow Season Spins Up",
+    "description": "A widespread, early-season snowstorm blanketed California’s mountains in white in mid-November 2026.",
+    "date": "2026-11-18",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [],
+    "source": "https://science.nasa.gov/earth/earth-observatory/sierra-snow-season-spins-up/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261114_th.jpg?w=720&h=480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1512176",
+    "class": "dctype:Text",
+    "title": "NASA Launches Nuclear Power Systems Student Contest",
+    "description": "NASA’s Power to Explore Student Challenge kicked off Tuesday, Nov. 17. The science, engineering, technology, and mathematics (STEM) challenge invites kindergarten through 12th grade students in the United States to learn about space nuclear power systems and illustrate how these nuclear “batteries” could help power their lunar exploration vision. Students are also invited to write […]",
+    "date": "2026-11-17",
+    "creator": "David Lam",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "The Moon",
+        "uri": "http://astrothesaurus.org/uat/1692"
+      },
+      {
+        "label": "Craters",
+        "uri": "http://astrothesaurus.org/uat/2282"
+      }
+    ],
+    "source": "https://science.nasa.gov/centers-and-facilities/glenn/nasa-launches-nuclear-power-systems-student-contest/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/radioisotope-power-systems/power-to-explore-contest/2027-power-to-explore/PTE_2026-2027_X%20-%201200x675-80.jpg?w=1201&h=676&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1512379",
+    "class": "dctype:Text",
+    "title": "NASA Space Apps Challenge Breaks Global Hackathon Records",
+    "description": "On Nov. 14 and 15, NASA held the annual Space Apps Challenge with a record-breaking 181,835 registered participants taking part in 593 events around the world. The annual hackathon invites participants to use NASA’s open data to address one of 14 challenges focused on space exploration or Earth science. This year, the hackathon drew 59% […]",
+    "date": "2026-11-17",
+    "creator": "NASA Science Editorial Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Space research",
+        "uri": "http://astrothesaurus.org/uat/1546"
+      },
+      {
+        "label": "Solar system",
+        "uri": "http://astrothesaurus.org/uat/1528"
+      },
+      {
+        "label": "Pulsars",
+        "uri": "http://astrothesaurus.org/uat/1306"
+      }
+    ],
+    "source": "https://science.nasa.gov/open-science/nasa-space-apps-challenge-breaks-global-hackathon-records/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/open-science/Space%20Apps%20Challenge%202026%20Brazil.jpeg?w=2560&h=1707&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1512441",
+    "class": "dctype:Text",
+    "title": "New Album of Baby Star Sounds Shared by NASA’s Chandra",
+    "description": "A new album from NASA’s Chandra X-ray Observatory collects snapshots of baby stars across the galaxy and beyond and transforms that data into sound. Four new sonifications use data of stars that are actively forming, captured by Chandra and other NASA telescopes. By studying places in the universe where stars are currently being born and […]",
+    "date": "2026-11-17",
+    "creator": "Megan Watzke",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "James Webb Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/2291"
+      },
+      {
+        "label": "Star forming regions",
+        "uri": "http://astrothesaurus.org/uat/1565"
+      },
+      {
+        "label": "Hubble Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/761"
+      },
+      {
+        "label": "Milky Way Galaxy",
+        "uri": "http://astrothesaurus.org/uat/1054"
+      },
+      {
+        "label": "Space telescopes",
+        "uri": "http://astrothesaurus.org/uat/1547"
+      },
+      {
+        "label": "Starburst galaxies",
+        "uri": "http://astrothesaurus.org/uat/1570"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/chandra/new-album-of-baby-star-sounds-shared-by-nasas-chandra/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/sonify12_rho.jpg?w=5400&h=5765&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1512261",
+    "class": "dctype:Text",
+    "title": "Curiosity Blog, Sols 5070-5076: The Return of the Polygons",
+    "description": "Written by Abigail Fraeman, Deputy Project Scientist, Jet Propulsion Laboratory, California Institute of Technology Earth planning date: Friday, Nov. 13, 2026 Curiosity’s past several weeks have been very focused on drilling and analysis of the “Basque Lakes” and “Nazca” samples. We learned a lot from those drilled samples, but it’s time to hit the Martian […]",
+    "date": "2026-11-17",
+    "creator": "Mars Science Laboratory Mission Team Members",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/blog/curiosity-blog-sols-5072-5076-the-return-of-the-polygons/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/msl-raw-images_msss_05073_mcam_5073ML1102670061307127E01_DXXX.jpg?w=672&h=896&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1511857",
+    "class": "dctype:Text",
+    "title": "Tossing Fireworks from Cloud to Cloud",
+    "description": "For many astronauts, the spectacular sight of lightning stands out when looking back at Earth from the International Space Station.",
+    "date": "2026-11-17",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
+      },
+      {
+        "label": "Apparent position",
+        "uri": "http://astrothesaurus.org/uat/60"
+      },
+      {
+        "label": "Remote sensing",
+        "uri": "http://astrothesaurus.org/uat/2191"
+      },
+      {
+        "label": "Stratosphere",
+        "uri": "http://astrothesaurus.org/uat/1640"
+      },
+      {
+        "label": "Focal length",
+        "uri": "http://astrothesaurus.org/uat/2352"
+      },
+      {
+        "label": "Detection",
+        "uri": "http://astrothesaurus.org/uat/1911"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/tossing-fireworks-from-cloud-to-cloud/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/tossing-fireworks-from-cloud-to-cloud/ISS075-E-250951_th.jpg?w=720&h=480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1512060",
+    "class": "dctype:Text",
+    "title": "Perseverance Update: The Ghostly Rocks of ‘Idubi’ — Bright Remnants of Aqueous Systems from Long Ago",
+    "description": "Written by Candice Bedford, Research Scientist at Purdue University Date: Nov. 16, 2026 During the Perseverance rover’s investigation of “Idubi” — an area of ancient Martian crust exposed in the “Lac de Charmes” region, outside of Jezero crater — the Perseverance rover team has been captivated by a cluster of eerily bright, light-toned rocks in […]",
+    "date": "2026-11-16",
+    "creator": "Mars 2020 Mission Team Members",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/blog/perseverance-update-the-ghostly-rocks-of-idubi-bright-remnants-of-aqueous-systems-from-long-ago/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Mars_Perseverance_ZL0_2023_0846533367_473EBY_N0930000ZCAM10057_1100LMJ.jpg?w=1588&h=1200&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1511430",
+    "class": "dctype:Text",
+    "title": "The Last Ice on Puncak Jaya",
+    "description": "Ice near the summit of the Indonesian mountain peak has shrunk to scattered patches too small to flow like glaciers.",
+    "date": "2026-11-16",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Glaciers",
+        "uri": "http://astrothesaurus.org/uat/2303"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/the-last-ice-on-puncak-jaya/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/the-last-ice-on-puncak-jaya/puncakjaya_oli2_20261019_th.jpg?w=1440&h=960&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1510820",
+    "class": "dctype:Text",
+    "title": "A Global Rebound for Mangroves",
+    "description": "After decades of decline, this ecologically significant type of forest is making a comeback.",
+    "date": "2026-11-13",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [],
+    "source": "https://science.nasa.gov/earth/earth-observatory/a-global-rebound-for-mangroves/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-global-rebound-for-mangroves/burmamangroves_oli2_20260202_th.jpg?w=720&h=480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1462714",
+    "class": "dctype:Text",
+    "title": "NASA’s Hubble Offers Cosmic Sampler of Targets for Roman",
+    "description": "A gallery of gravitational lenses captured by NASA’s Hubble Space Telescope showcases the diversity of this cosmic phenomenon and lays the groundwork for follow-up observations by the Nancy Grace Roman Space Telescope.",
+    "date": "2026-11-12",
+    "creator": "NASA Hubble Mission Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "James Webb Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/2291"
+      },
+      {
+        "label": "Hubble Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/761"
+      },
+      {
+        "label": "Galaxy evolution",
+        "uri": "http://astrothesaurus.org/uat/594"
+      },
+      {
+        "label": "Gravitational lensing",
+        "uri": "http://astrothesaurus.org/uat/670"
+      },
+      {
+        "label": "Space observatories",
+        "uri": "http://astrothesaurus.org/uat/1543"
+      },
+      {
+        "label": "Elliptical galaxies",
+        "uri": "http://astrothesaurus.org/uat/456"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/hubble/nasas-hubble-offers-cosmic-sampler-of-targets-for-roman/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/gravitational-lens/Hubble_lenscollage_P18085_ok4_noletters.tif?w=3976&h=3975&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1510412",
+    "class": "dctype:Text",
+    "title": "Scotland’s Flow Country",
+    "description": "Blanket bogs in the Scottish Highlands store vast amounts of carbon.",
+    "date": "2026-11-12",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Carbon dioxide",
+        "uri": "http://astrothesaurus.org/uat/196"
+      },
+      {
+        "label": "Remote sensing",
+        "uri": "http://astrothesaurus.org/uat/2191"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/scotlands-flow-country/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/scotland’s-flow-country-/scotland_flowcountry_oli2_20240304_th.jpg?w=720&h=480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1510608",
+    "class": "dctype:Text",
+    "title": "Curiosity Blog, Sols 5063-5069 Rocks and Chips",
+    "description": "Written by William Farrand, Senior Research Scientist, Space Science Institute Earth planning date: Friday, Nov. 6, 2026 This week Curiosity has been completing its drill campaign at the “Nazca” drill hole. This is an area characterized by bedrock containing disk-shaped (or in a liberal interpretation, potato chip shaped … see linked image) crystal forms. A […]",
+    "date": "2026-11-11",
+    "creator": "Mars Science Laboratory Mission Team Members",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Space research",
+        "uri": "http://astrothesaurus.org/uat/1546"
+      },
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Martian satellites",
+        "uri": "http://astrothesaurus.org/uat/1009"
+      },
+      {
+        "label": "Zenith",
+        "uri": "http://astrothesaurus.org/uat/1838"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/blog/curiosity-blog-sols-5063-5069-rocks-and-chips/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05067_mhli_5067MH0009180001804584C00_DXXX.jpg?w=480&h=480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1510274",
+    "class": "dctype:Text",
+    "title": "Water Surges Into Navajo Reservoir",
+    "description": "Rounds of heavy rain in the U.S. Southwest flooded rivers and rapidly raised New Mexico’s second-largest reservoir.",
+    "date": "2026-11-11",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [],
+    "source": "https://science.nasa.gov/earth/earth-observatory/water-surges-into-navajo-reservoir/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/water-surges-into-navajo-reservoir/navajoreservoir_oli2_20261107_th.jpg?w=720&h=480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1508684",
+    "class": "dctype:Text",
+    "title": "NASA Scientists Show How Gravitational Waves Can Reveal New Worlds",
+    "description": "The LISA (Laser Interferometer Space Antenna) observatory, now in development, will detect gravitational waves, the tiny ripples in space-time caused by orbiting masses. Now two studies led by NASA astrophysicists show in new detail how LISA could reveal a new and unique population of exoplanets — worlds beyond our solar system — throughout our galaxy.  […]",
+    "date": "2026-11-10",
+    "creator": "Francis Reddy",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Gravitational waves",
+        "uri": "http://astrothesaurus.org/uat/678"
+      },
+      {
+        "label": "General relativity",
+        "uri": "http://astrothesaurus.org/uat/641"
+      },
+      {
+        "label": "Gravitational wave sources",
+        "uri": "http://astrothesaurus.org/uat/677"
+      },
+      {
+        "label": "James Webb Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/2291"
+      },
+      {
+        "label": "Milky Way Galaxy",
+        "uri": "http://astrothesaurus.org/uat/1054"
+      },
+      {
+        "label": "Astrophysicists",
+        "uri": "http://astrothesaurus.org/uat/105"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/lisa/gravitational-waves-can-reveal-new-worlds/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lisa/news/2026/l3harris-award-for-test-telescope/LISA_key_visual_ESA_lg_ac.jpg?w=3840&h=2160&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1509805",
+    "class": "dctype:Text",
+    "title": "Autumn Mornings Bring Valley Fog",
+    "description": "Low clouds trace the branching valleys of the Appalachian Plateau and the Cumberland River, then burn off by afternoon.",
+    "date": "2026-11-10",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Water vapor",
+        "uri": "http://astrothesaurus.org/uat/1791"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/autumn-mornings-bring-valley-fog/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/autumn-mornings-bring-valley-fog/usvalleyfog_tmo_20261108_th.jpg?w=1440&h=960&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1509917",
+    "class": "dctype:Text",
+    "title": "Curiosity Blog, Sols 5056-5062: Charging Back Up!",
+    "description": "By Remington Free, Operations Systems Engineer, NASA-JPL Earth planning date: Friday, Oct. 30, 2026 Today’s plan covered 3 sols, 5060, 5061, and 5062, as we take a few recharging sols before getting back to our normal drilling activities. As you may know if you have been following the blog closely, we are in the middle […]",
+    "date": "2026-11-09",
+    "creator": "Mars Science Laboratory Mission Team Members",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Calibration",
+        "uri": "http://astrothesaurus.org/uat/2179"
+      },
+      {
+        "label": "Orbiters",
+        "uri": "http://astrothesaurus.org/uat/1183"
+      },
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Solar granules",
+        "uri": "http://astrothesaurus.org/uat/1875"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/blog/curiosity-blog-sols-5056-5062-charging-back-up/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/october/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05062_opgs_edr_ncam_NRB_846865643EDR_S1251326NCAM00592M_.JPG?w=1024&h=512&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1509895",
+    "class": "dctype:Text",
+    "title": "Curiosity Blog, Sols 5050-5055: It’s Nazca, Our 49th Drill Hole",
+    "description": "Written by Susanne P. Schwenzer, Professor of Planetary Mineralogy at The Open University, UK Earth planning date: Friday, Oct. 23, 2026 As regular readers of this blog will know, we returned to the area where we found disc shaped inclusions in the rocks, which we interpreted as potential crystals. If they are indeed crystals, and […]",
+    "date": "2026-11-09",
+    "creator": "Mars Science Laboratory Mission Team Members",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Planetary mineralogy",
+        "uri": "http://astrothesaurus.org/uat/2304"
+      },
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/blog/curiosity-blog-sols-5050-5055-its-nazca-our-49th-drill-hole/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/october/https___mars.nasa.gov_msl-raw-images_msss_05050_mcam_5050MR1101700012601677E01_DXXX.jpg?w=1328&h=1184&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1509704",
+    "class": "dctype:Text",
+    "title": "Rubies on Mars?",
+    "description": "Written by Roger C. Wiens, SuperCam Principal Investigator for NASA’s Perseverance rover at Purdue University Nov. 4, 2026 Exploration on Mars turns up the unexpected. Perseverance is equipped with a fantastic set of instruments for studying the rock record of this ancient planet. Both PIXL and SuperCam have great capabilities for detecting all kinds of […]",
+    "date": "2026-11-09",
+    "creator": "Mars 2020 Mission Team Members",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      },
+      {
+        "label": "Plate tectonics",
+        "uri": "http://astrothesaurus.org/uat/1265"
+      },
+      {
+        "label": "Spectroscopy",
+        "uri": "http://astrothesaurus.org/uat/1558"
+      },
+      {
+        "label": "Astronomical techniques",
+        "uri": "http://astrothesaurus.org/uat/1684"
+      },
+      {
+        "label": "Tectonics",
+        "uri": "http://astrothesaurus.org/uat/2175"
+      },
+      {
+        "label": "Asteroids",
+        "uri": "http://astrothesaurus.org/uat/72"
+      }
+    ],
+    "source": "https://science.nasa.gov/blog/rubies-on-mars/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Mars_Perseverance_SIF_2023_0846549705_738EBY_N0930000SRLC02503_0000LMJ.jpg?w=1648&h=1200&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1509841",
+    "class": "dctype:Text",
+    "title": "Newest Sample, Oldest Rock?",
+    "description": "Written by Tasha Coelho, Mastcam-Z Student Collaborator at Arizona State University Nov. 1, 2026 Perseverance’s most recent abrasion “Pumbe” bears a striking resemblance to an earlier abrasion, “Badger Peak.” That’s no coincidence. As previously reported, that rock had a hardness too high to core. However, the team felt strongly that it was worth the effort […]",
+    "date": "2026-11-09",
+    "creator": "Mars 2020 Mission Team Members",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "source": "https://science.nasa.gov/blog/newest-sample-oldest-rock/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Mars_Perseverance_ZL0_2018_0846089083_331EBY_N0920000ZCAM05068_1100LMJ.jpg?w=1648&h=1200&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1509531",
+    "class": "dctype:Text",
+    "title": "NASA’s Chandra Finds Source of Star’s Mysterious Outbursts",
+    "description": "Using NASA’s Chandra X-ray Observatory, astronomers have discovered what is triggering repeated outbursts from a giant, unstable star. A new study, published Monday in the latest issue of The Astrophysical Journal, details the discovery of a previously hidden companion object that keeps pulling material away from the massive star every 113 days as they orbit […]",
+    "date": "2026-11-09",
+    "creator": "Megan Watzke",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Optical bursts",
+        "uri": "http://astrothesaurus.org/uat/1164"
+      },
+      {
+        "label": "James Webb Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/2291"
+      },
+      {
+        "label": "Hubble Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/761"
+      },
+      {
+        "label": "X-ray point sources",
+        "uri": "http://astrothesaurus.org/uat/1270"
+      },
+      {
+        "label": "Amateur astronomers",
+        "uri": "http://astrothesaurus.org/uat/34"
+      },
+      {
+        "label": "Neutron stars",
+        "uri": "http://astrothesaurus.org/uat/1108"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/chandra/nasas-chandra-finds-source-of-stars-mysterious-outbursts/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/at2016blu.jpg?w=4220&h=4220&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1509114",
+    "class": "dctype:Text",
+    "title": "NASA’s ESCAPADE Completes Powered Earth Flybys, Now En Route to Mars",
+    "description": "NASA’s two ESCAPADE (Escape and Plasma Acceleration and Dynamics Explorers) spacecraft have each successfully completed a powered Earth flyby, using Earth’s gravity in combination with a sustained engine burn to slingshot themselves toward Mars. With these successful maneuvers complete, the twin spacecraft are on target to reach the Red Planet in September 2027. “This is […]",
+    "date": "2026-11-09",
+    "creator": "Vanessa Thomas",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      },
+      {
+        "label": "Space weather",
+        "uri": "http://astrothesaurus.org/uat/2037"
+      },
+      {
+        "label": "Solar system",
+        "uri": "http://astrothesaurus.org/uat/1528"
+      },
+      {
+        "label": "Heliophysics",
+        "uri": "http://astrothesaurus.org/uat/2373"
+      },
+      {
+        "label": "Magnetotail",
+        "uri": "http://astrothesaurus.org/uat/2382"
+      },
+      {
+        "label": "Solar wind",
+        "uri": "http://astrothesaurus.org/uat/1534"
+      }
+    ],
+    "source": "https://science.nasa.gov/science-research/heliophysics/nasas-escapade-completes-powered-earth-flybys-now-en-route-to-mars/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/escapade/ESCAPADE_TMI.jpg?w=1920&h=1080&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1508914",
+    "class": "dctype:Text",
+    "title": "Ozone Hole Reaches Its 2026 Maximum",
+    "description": "The ozone hole ranked seventh largest by area in 48 years of monitoring, but it was not as deep as other large holes on record.",
+    "date": "2026-11-09",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Chlorofluorocarbons",
+        "uri": "http://astrothesaurus.org/uat/227"
+      },
+      {
+        "label": "Apparent position",
+        "uri": "http://astrothesaurus.org/uat/60"
+      },
+      {
+        "label": "Upper atmosphere",
+        "uri": "http://astrothesaurus.org/uat/1748"
+      },
+      {
+        "label": "Stratosphere",
+        "uri": "http://astrothesaurus.org/uat/1640"
+      },
+      {
+        "label": "Polar vortex",
+        "uri": "http://astrothesaurus.org/uat/2409"
+      },
+      {
+        "label": "Ozone layer",
+        "uri": "http://astrothesaurus.org/uat/1194"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/ozone-hole-reaches-its-2026-maximum/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/ozone-hole-reaches-its-2026-maximum/ozone_geos5_20260918_th.jpg?w=720&h=480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1508687",
+    "class": "dctype:Text",
+    "title": "Taking a Gander at Utah’s Goosenecks",
+    "description": "The San Juan River has carved deep, improbably curvy meanders into the desert landscape.",
+    "date": "2026-11-06",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
+      },
+      {
+        "label": "Meteor showers",
+        "uri": "http://astrothesaurus.org/uat/1034"
+      },
+      {
+        "label": "Remote sensing",
+        "uri": "http://astrothesaurus.org/uat/2191"
+      },
+      {
+        "label": "Focal length",
+        "uri": "http://astrothesaurus.org/uat/2352"
+      },
+      {
+        "label": "Milky Way Galaxy",
+        "uri": "http://astrothesaurus.org/uat/1054"
+      },
+      {
+        "label": "Tectonics",
+        "uri": "http://astrothesaurus.org/uat/2175"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/taking-a-gander-at-utahs-goosenecks/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/taking-a-gander-at-utah’s-goosenecks/ISS075-E-188830_th.jpg?w=720&h=480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1508015",
+    "class": "dctype:Text",
+    "title": "Hubble Learns Galactic History From Stars",
+    "description": "This Hubble image features the sparkling collection of stars named Messier 30 (M30), also called NGC 7099.",
+    "date": "2026-11-05",
+    "creator": "NASA Hubble Mission Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Hubble Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/761"
+      },
+      {
+        "label": "Globular star clusters",
+        "uri": "http://astrothesaurus.org/uat/656"
+      },
+      {
+        "label": "Milky Way Galaxy",
+        "uri": "http://astrothesaurus.org/uat/1054"
+      },
+      {
+        "label": "Galactic center",
+        "uri": "http://astrothesaurus.org/uat/565"
+      },
+      {
+        "label": "Star clusters",
+        "uri": "http://astrothesaurus.org/uat/1567"
+      },
+      {
+        "label": "Surveys",
+        "uri": "http://astrothesaurus.org/uat/1671"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/hubble/hubble-learns-galactic-history-from-stars/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/globular-clusters/Hubble_M30_potm2610a.jpg?w=3887&h=3427&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1508114",
+    "class": "dctype:Text",
+    "title": "Cyprus: Island of Snakes, Cats, and Ophiolites",
+    "description": "The third-largest island in the Mediterranean Sea exposes an ancient piece of the ocean floor and hosts a clowder of cats.",
+    "date": "2026-11-05",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [],
+    "source": "https://science.nasa.gov/earth/earth-observatory/cyprus-island-of-snakes-cats-and-ophiolites/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/island-of-snakes,-cats,-and-ophiolites/akrotirisaltlake_oli_20261010_th.jpg?w=720&h=480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1506784",
+    "class": "dctype:Text",
+    "title": "NASA, NOAA Track 2026 Antarctic Ozone Hole",
+    "description": "Weather provided ideal conditions for enhanced ozone depletion",
+    "date": "2026-11-04",
+    "creator": "Sally Younger",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Chlorofluorocarbons",
+        "uri": "http://astrothesaurus.org/uat/227"
+      },
+      {
+        "label": "Solar radiation",
+        "uri": "http://astrothesaurus.org/uat/1521"
+      },
+      {
+        "label": "Stratosphere",
+        "uri": "http://astrothesaurus.org/uat/1640"
+      },
+      {
+        "label": "Polar vortex",
+        "uri": "http://astrothesaurus.org/uat/2409"
+      },
+      {
+        "label": "Ozone layer",
+        "uri": "http://astrothesaurus.org/uat/1194"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/2026-ozone-hole/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/articles/2026/ozone_geos5_20260918_hires.jpg?w=1440&h=1480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1507747",
+    "class": "dctype:Text",
+    "title": "Before the Dawn in America’s Heartland",
+    "description": "With hardly a cloud in sight, astronauts had a sweeping view of nighttime lights in the U.S. Midwest.",
+    "date": "2026-11-04",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
+      },
+      {
+        "label": "Apparent position",
+        "uri": "http://astrothesaurus.org/uat/60"
+      },
+      {
+        "label": "Upper atmosphere",
+        "uri": "http://astrothesaurus.org/uat/1748"
+      },
+      {
+        "label": "Remote sensing",
+        "uri": "http://astrothesaurus.org/uat/2191"
+      },
+      {
+        "label": "Focal length",
+        "uri": "http://astrothesaurus.org/uat/2352"
+      },
+      {
+        "label": "Lightning",
+        "uri": "http://astrothesaurus.org/uat/2193"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/before-the-dawn-in-americas-heartland/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/before-the-dawn-in-america’s-heartland/ISS075-E-226709_th.jpg?w=1440&h=960&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1507343",
+    "class": "dctype:Text",
+    "title": "The Pacific’s Busy Storm Season",
+    "description": "Super Typhoon In-fa developed an unusually large eye, and the remnants of Typhoon Champi transitioned into an extratropical storm that targeted Alaska.",
+    "date": "2026-11-03",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [],
+    "source": "https://science.nasa.gov/earth/earth-observatory/the-pacifics-busy-storm-season/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/the-pacific's-busy-storm-season/storminfa_epic_20261029_th.jpg?w=720&h=480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1506034",
+    "class": "dctype:Text",
+    "title": "What’s Up: November 2026 Skywatching Tips from NASA",
+    "description": "Meteor Showers, a Spacecraft Milestone, and a Supermoon Catch Taurid and Leonid meteors, spot Mars near Jupiter, celebrate Voyager 1’s light-day milestone, and watch November’s supermoon. Skywatching Highlights Transcript A month of meteor showers … a close pairing of Mars and Jupiter … and a supermoon! That’s What’s Up for November. November offers a buffet […]",
+    "date": "2026-11-02",
+    "creator": "Raquel Villanueva",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Meteor showers",
+        "uri": "http://astrothesaurus.org/uat/1034"
+      },
+      {
+        "label": "Solar system",
+        "uri": "http://astrothesaurus.org/uat/1528"
+      },
+      {
+        "label": "The Moon",
+        "uri": "http://astrothesaurus.org/uat/1692"
+      },
+      {
+        "label": "Ocean tides",
+        "uri": "http://astrothesaurus.org/uat/1152"
+      },
+      {
+        "label": "Fireballs",
+        "uri": "http://astrothesaurus.org/uat/538"
+      },
+      {
+        "label": "Meteors",
+        "uri": "http://astrothesaurus.org/uat/1041"
+      }
+    ],
+    "source": "https://science.nasa.gov/solar-system/skywatching/whats-up-november-2026-skywatching-tips-from-nasa/",
+    "media": {
+      "ingester": "url",
+      "url": "https://science.nasa.gov/wp-content/uploads/2023/07/moonrise-at-vasquez-rocks-credit-nasa-preston-dyches-cc-by-nc-2.0.jpg"
+    }
+  },
+  {
+    "identifier": "nasa-science-1506766",
+    "class": "dctype:Text",
+    "title": "NASA’s Hubble Uncovers Case of Missing Oxygen in Nearby Dwarf Galaxies",
+    "description": "NASA’s Hubble studied 37 nearby dwarf galaxies and found that much of the oxygen they expected to see is missing.",
+    "date": "2026-11-02",
+    "creator": "NASA Hubble Mission Team",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Dwarf galaxies",
+        "uri": "http://astrothesaurus.org/uat/416"
+      },
+      {
+        "label": "James Webb Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/2291"
+      },
+      {
+        "label": "Hubble Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/761"
+      },
+      {
+        "label": "Circumgalactic medium",
+        "uri": "http://astrothesaurus.org/uat/1879"
+      },
+      {
+        "label": "Intergalactic medium",
+        "uri": "http://astrothesaurus.org/uat/813"
+      },
+      {
+        "label": "Stellar populations",
+        "uri": "http://astrothesaurus.org/uat/1622"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/hubble/nasas-hubble-uncovers-case-of-missing-oxygen-in-nearby-dwarf-galaxies/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/11/STScI-01M4RST3TGWT2T53FVXQBSP75D.jpg?w=8736&h=5630&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1506532",
+    "class": "dctype:Text",
+    "title": "Pennsylvania’s Grand Canyon",
+    "description": "Amid the warm hues of fall foliage, Pine Creek Gorge forms a deep scar in the Allegheny Plateau.",
+    "date": "2026-11-02",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Glaciers",
+        "uri": "http://astrothesaurus.org/uat/2303"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/pennsylvanias-grand-canyon/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/pennsylvania’s-grand-canyon/pinecreekgorge_oli_20261025_th.jpg?w=720&h=480&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1506661",
+    "class": "dctype:Text",
+    "title": "NASA Explores Potential Commercial Servicing for Hubble Telescope",
+    "description": "NASA issued a Request for Information Oct. 29 to learn more about industry capabilities for in-space servicing to support the agency’s Hubble Space Telescope.",
+    "date": "2026-10-30",
+    "creator": "Alise Fisher",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "James Webb Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/2291"
+      },
+      {
+        "label": "Hubble Space Telescope",
+        "uri": "http://astrothesaurus.org/uat/761"
+      },
+      {
+        "label": "Solar system",
+        "uri": "http://astrothesaurus.org/uat/1528"
+      },
+      {
+        "label": "Dark energy",
+        "uri": "http://astrothesaurus.org/uat/351"
+      },
+      {
+        "label": "Exoplanets",
+        "uri": "http://astrothesaurus.org/uat/498"
+      }
+    ],
+    "source": "https://science.nasa.gov/missions/hubble/nasa-explores-potential-commercial-servicing-for-hubble-telescope/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2023/04/2/27946391011_d40ff10573_h.jpg?w=1536&h=1020&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1499166",
+    "class": "dctype:Text",
+    "title": "November’s Night Sky Notes: Light-Day Away",
+    "description": "Twin Travelers In 1977, NASA launched twin spacecraft Voyager 1 and 2, taking advantage of a once-every-175-year planetary alignment of the four largest planets in our solar system: Jupiter, Saturn, Uranus, and Neptune. Using six gravity assists between them, this Grand Tour gave us up-close views of the gas and ice giants, including several moons. […]",
+    "date": "2026-10-30",
+    "creator": "Kat Troche",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Planetary alignment",
+        "uri": "http://astrothesaurus.org/uat/1243"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      },
+      {
+        "label": "Solar system gas giant planets",
+        "uri": "http://astrothesaurus.org/uat/1191"
+      },
+      {
+        "label": "Solar system",
+        "uri": "http://astrothesaurus.org/uat/1528"
+      },
+      {
+        "label": "Earth (planet)",
+        "uri": "http://astrothesaurus.org/uat/439"
+      },
+      {
+        "label": "Heliosphere",
+        "uri": "http://astrothesaurus.org/uat/711"
+      }
+    ],
+    "source": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/novembers-night-sky-notes-light-day-away/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26353/PIA26353.tif?w=1920&h=1080&fit=clip"
+    }
+  },
+  {
+    "identifier": "nasa-science-1506470",
+    "class": "dctype:Text",
+    "title": "Vega Island Frozen in Fright",
+    "description": "The sight of an icy skull-like visage on the Antarctic island could make one’s blood run cold.",
+    "date": "2026-10-30",
+    "creator": "NASA Earth Observatory",
+    "rights": "Credit: NASA",
+    "language": "en-US",
+    "subjects": [
+      {
+        "label": "Glaciers",
+        "uri": "http://astrothesaurus.org/uat/2303"
+      }
+    ],
+    "source": "https://science.nasa.gov/earth/earth-observatory/vega-island-frozen-in-fright/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/vega-island-frozen-in-fright/vegaislandzm_oli2_20261010_th.jpg?w=1440&h=960&fit=clip"
+    }
+  }
+]
