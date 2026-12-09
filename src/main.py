@@ -1,14 +1,14 @@
 from extract.apod import extract_apod
 from extract.nasa_science import extract_nasa_science
 from extract.youtube import extract_youtube
+from load.omeka import delete_all_items, load_to_omeka
 from transform.apod import transform_apod_final, transform_apod_intermediate
 from transform.nasa_science import (
     transform_nasa_science_final,
     transform_nasa_science_intermediate,
 )
-from transform.uat import load_uat
+from transform.uat import read_uat_terms
 from transform.youtube import transform_youtube_final, transform_youtube_intermediate
-from load.omeka import delete_all_items, load_to_omeka
 
 YOUTUBE_RAW = "data/raw/youtube.json"
 YOUTUBE_INTERMEDIATE = "data/intermediate/youtube.json"
@@ -34,7 +34,7 @@ if __name__ == "__main__":
     print(f"  {len(raw_apod)} APOD posts saved to {APOD_RAW}")
 
     print("Starting transformation...")
-    uat_terms = load_uat(UAT_FILE)
+    uat_terms = read_uat_terms(UAT_FILE)
     print(f"  {len(uat_terms)} UAT names loaded")
     videos = transform_youtube_intermediate(YOUTUBE_RAW, YOUTUBE_INTERMEDIATE)
     print(f"  {len(videos)} videos saved to {YOUTUBE_INTERMEDIATE}")
@@ -59,7 +59,7 @@ if __name__ == "__main__":
     delete_all_items()
     load_to_omeka(YOUTUBE_FINAL)
     print(f"  {len(videos_final)} videos sent to Omeka")
-    load_to_omeka(APOD_FINAL)
-    print(f"  {len(apod_final)} APOD images sent to Omeka")
     load_to_omeka(NASA_SCIENCE_FINAL)
     print(f"  {len(articles_final)} articles sent to Omeka")
+    load_to_omeka(APOD_FINAL)
+    print(f"  {len(apod_final)} APOD images sent to Omeka")

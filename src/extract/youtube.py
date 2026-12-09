@@ -3,7 +3,7 @@ import os
 import requests
 from dotenv import load_dotenv
 
-from utils import save_to_json
+from utils import write_json
 
 load_dotenv()
 
@@ -19,24 +19,20 @@ VIDEO_PARTS = (
 )
 
 
-def get_video_ids(playlist_id: str, max_results: int) -> list[str]:
-    """Return the IDs of the latest videos in a playlist (50 maximum)."""
+def fetch_video_ids(max_results: int) -> list[str]:
+    """Return the IDs of the latest videos of the NASA channel (50 maximum)."""
     params: dict[str, str | int] = {
         "part": "contentDetails",
-        "playlistId": playlist_id,
+        "playlistId": UPLOADS_PLAYLIST_ID,
         "maxResults": max_results,
         "key": YT_API_KEY,
     }
     response = requests.get(f"{YT_API_URL}/playlistItems", params=params, timeout=30)
     response.raise_for_status()
-
-    video_ids = []
-    for item in response.json()["items"]:
-        video_ids.append(item["contentDetails"]["videoId"])
-    return video_ids
+    return [item["contentDetails"]["videoId"] for item in response.json()["items"]]
 
 
-def get_videos_details(video_ids: list[str]) -> list[dict]:
+def fetch_video_details(video_ids: list[str]) -> list[dict]:
     """Return the raw YouTube API data for a list of video IDs (50 maximum)."""
     params: dict[str, str | int] = {
         "part": VIDEO_PARTS,
@@ -55,7 +51,7 @@ def extract_youtube(max_results: int, filename: str) -> list[dict]:
     if not 1 <= max_results <= MAX_RESULTS:
         raise ValueError(f"max_results must be between 1 and {MAX_RESULTS}")
 
-    video_ids = get_video_ids(UPLOADS_PLAYLIST_ID, max_results)
-    raw_videos = get_videos_details(video_ids)
-    save_to_json(raw_videos, filename)
+    video_ids = fetch_video_ids(max_results)
+    raw_videos = fetch_video_details(video_ids)
+    write_json(raw_videos, filename)
     return raw_videos

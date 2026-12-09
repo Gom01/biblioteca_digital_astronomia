@@ -1,156 +1,111 @@
-# biblioteca_digital_astronomia
+# Biblioteca Digital de Astronomía
 
-Proyecto GRD 2026 — *Gestión de Recursos Digitales*, Universidad de Granada.
+University project for GRD 2026 (Gestión de Recursos Digitales), Universidad de Granada.
 
-A digital library that brings together astronomy resources published online by NASA
-and makes them searchable in a single repository built with **Omeka S**.
+## The project
 
-| Resource type | Source |
+We built a free digital library of astronomy resources with Omeka S. It brings together
+three NASA sources in one place:
+
+| Resource | Source |
 |---|---|
-| Astronomical images | [APOD Archives (NASA)](https://apod.nasa.gov/apod/archivepix.html) |
-| Popular science articles | [NASA Science](https://science.nasa.gov) |
-| Explanatory videos | [NASA YouTube](https://www.youtube.com/@NASA) |
+| Images | [APOD (Astronomy Picture of the Day)](https://apod.nasa.gov/apod/archivepix.html) |
+| Articles | [NASA Science](https://science.nasa.gov) |
+| Videos | [NASA on YouTube](https://www.youtube.com/@NASA) |
 
-Every resource is described with Dublin Core metadata, always links back to its original
-source, and is annotated with the [Unified Astronomy Thesaurus (UAT)](https://astrothesaurus.org).
+Each resource is described with Dublin Core metadata, has a link to its original page,
+and gets subjects from the [Unified Astronomy Thesaurus (UAT)](https://astrothesaurus.org).
 
----
+The library is filled automatically by a Python program (an ETL), so nobody has to add
+the resources by hand.
 
-## How it works (ETL)
-
-The repository is filled automatically by an **ETL** pipeline (Extract → Transform → Load):
-
-| Step | What it does | Output |
-|---|---|---|
-| **Extract** | Retrieves the resources from each source (APIs) and saves the response untouched | `data/raw/` |
-| **Transform** (1) | Filters and cleans the data of each source | `data/intermediate/` |
-| **Transform** (2) | Maps every source to the same final format (Dublin Core + UAT subjects) | `data/final/` |
-| **Load** | Creates the items in Omeka S through its REST API | Omeka S |
-
-Each source has its own *extract* and *transform* script, and the same file name at
-every step (e.g. `data/raw/youtube.json` → `data/intermediate/youtube.json` →
-`data/final/youtube.json`). The *load* step is shared, because all sources end in the
-same final format.
-
----
-
-## ETL architecture
+## Diagram
 
 ```mermaid
 flowchart LR
-    subgraph SOURCES["Sources"]
-        S1["APOD"]
-        S2["NASA Science"]
-        S3["YouTube"]
-    end
-
-    SOURCES -->|Extract| R[("data/raw<br/>untouched API responses")]
-    R -->|"Transform<br/>filter + clean"| I[("data/intermediate<br/>cleaned data per source")]
-    I -->|"Transform<br/>common format"| F[("data/final<br/>Dublin Core + UAT")]
-    F -->|Load| O[("Omeka S")]
+    A["APOD"] --> E
+    N["NASA Science"] --> E
+    Y["YouTube"] --> E
+    E["Extract"] --> R[("data/raw")]
+    R --> T1["Transform 1<br/>filter and clean"] --> I[("data/intermediate")]
+    I --> T2["Transform 2<br/>common format and UAT"] --> F[("data/final")]
+    F --> L["Load"] --> O[("Omeka S")]
 ```
 
-## Project structure
+## How the ETL works
+
+1. Extract: we download the data from each API and save it as it is in `data/raw/`.
+2. Transform 1: we keep only the resources we want (for example only the images for
+   APOD) and clean the text. The result goes in `data/intermediate/`.
+3. Transform 2: we put every source in the same format (title, description, date,
+   creator, rights, source and media) and add UAT subjects by looking for UAT terms in
+   the title and the description. The result goes in `data/final/`.
+4. Load: we send the final files to Omeka S with its REST API. Images are stored in
+   Omeka and videos stay on YouTube.
+
+Each source keeps the same file name at every step, for example `data/raw/youtube.json`,
+then `data/intermediate/youtube.json`, then `data/final/youtube.json`. Since all sources
+end in the same format, one Load works for all of them.
 
 ```
-biblioteca_digital_astronomia/
-├── src/
-│   ├── main.py                 # Entry point: runs the whole ETL
-│   ├── utils.py                # JSON helpers
-│   ├── extract/                # One file per source (raw API responses)
-│   │   ├── youtube.py          # YouTube (@NASA channel)
-│   │   ├── nasa_science.py     # NASA Science
-│   │   └── apod.py             # APOD (science.nasa.gov, no API key needed)
-│   ├── transform/              # One file per source (raw → intermediate → final)
-│   │   ├── youtube.py
-│   │   ├── nasa_science.py
-│   │   └── apod.py             # Keeps only the images (no videos)
-│   └── load/
-│       └── omeka.py            # Sends items to Omeka S (planned)
-├── data/
-│   ├── raw/                    # Untouched API responses
-│   ├── intermediate/           # Cleaned data per source
-│   └── final/                  # Common format, ready for Omeka
-├── .env                        # API keys (not versioned)
-├── .gitignore
-├── pyproject.toml
-├── uv.lock
-└── README.md
+src/
+├── main.py         # runs the whole ETL, all file paths are here
+├── utils.py        # read and write JSON files
+├── extract/        # one file per source
+├── transform/      # one file per source, plus uat.py to find the UAT subjects
+└── load/omeka.py   # sends the items to Omeka S
+data/
+├── raw/
+├── intermediate/
+├── final/
+└── uat/UAT_list.json   # the UAT thesaurus
 ```
 
----
+## Tools
 
-## Getting started
+- Python 3.14, with [uv](https://docs.astral.sh/uv/) to manage the project
+- requests for the API calls, beautifulsoup4 to clean the HTML, python-dotenv for the API keys
+- Omeka S 4.2.1, running locally with XAMPP
+- Ruff and mypy to check the code
 
-### 1. Requirements
+## What you need
 
-- [uv](https://docs.astral.sh/uv/) (Python package and project manager)
+- [uv](https://docs.astral.sh/uv/getting-started/installation/)
+- Omeka S running (for example at `http://localhost/omeka-s`) and an Omeka API key,
+  which you can create in Omeka under User, then API keys
+- A YouTube Data API v3 key. It is optional: without it, the program uses the videos
+  already saved in `data/raw/youtube.json`
 
-Install uv on Windows (PowerShell):
+## How to run it
 
-```powershell
-powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
-```
+1. Install the dependencies:
 
-Install uv on macOS / Linux:
+   ```bash
+   uv sync
+   ```
+
+2. Copy `EXAMPLE.env` to `.env` and add your keys:
+
+   ```
+   YT_API_KEY=...
+   OMEKA_API_ID=...
+   OMEKA_API_KEY=...
+   ```
+
+   Do not commit the `.env` file. It is already in `.gitignore`.
+
+3. Run the ETL from the project root:
+
+   ```bash
+   uv run src/main.py
+   ```
+
+Note: the Load step deletes all the items in Omeka before adding the new ones.
+
+Before each commit, check the code:
 
 ```bash
-curl -LsSf https://astral.sh/uv/install.sh | sh
+uv run ruff format .
+uv run ruff check .
+uv run mypy src
 ```
-
-### 2. Install the dependencies
-
-From the project root:
-
-```bash
-uv sync
-```
-
-This creates the virtual environment (`.venv`) and installs every dependency listed in
-`pyproject.toml`, with the exact versions from `uv.lock`.
-
-### 3. Add your API keys
-
-Create a `.env` file at the project root:
-
-```
-YT_API_KEY=your_youtube_data_api_v3_key
-```
-
-> ⚠️ Never commit the `.env` file. It is already listed in `.gitignore`.
-
-How to get a YouTube key: [Google Cloud Console](https://console.cloud.google.com)
-→ create a project → enable **YouTube Data API v3** → *Credentials* → *Create API key*.
-
-### 4. Run the project
-
-```bash
-uv run src/main.py
-```
-
----
-
-## Code quality
-
-The project uses [Ruff](https://docs.astral.sh/ruff/) (linter and formatter) and
-[mypy](https://mypy-lang.org/) (type checker), installed as development dependencies.
-
-```bash
-uv run ruff check .          # find problems
-uv run ruff check . --fix    # fix them automatically when possible
-uv run ruff format .         # format the code
-uv run mypy src              # check types
-```
-
-Please run these commands before every commit.
-
----
-
-## Useful uv commands
-
-| Command | Description |
-|---|---|
-| `uv sync` | Install / update the dependencies |
-| `uv add <package>` | Add a dependency to the project |
-| `uv add --dev <package>` | Add a development dependency |
-| `uv run <file.py>` | Run a script inside the project environment |

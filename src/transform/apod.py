@@ -3,8 +3,8 @@ import re
 
 from bs4 import BeautifulSoup, Tag
 
-from transform.uat import find_uat
-from utils import load_json, save_to_json
+from transform.uat import find_uat_subjects
+from utils import read_json, write_json
 
 # Labels that split the text of an APOD post into sections.
 # They vary between years: "Date:" / "Date", "Credit:" / "Credit & Copyright:" / "Credit Credit:"...
@@ -46,7 +46,7 @@ def find_explanation(text: str, title: str) -> str:
     return MOVING_NOTICE_RE.sub("", clean_text(match.group(1)))
 
 
-def get_soup(post: dict) -> BeautifulSoup:
+def parse_post_html(post: dict) -> BeautifulSoup:
     """Parse the HTML of a post, without the APOD navigation menu."""
     soup = BeautifulSoup(post.get("content", {}).get("rendered", ""), "html.parser")
     for block in soup.find_all(
@@ -77,13 +77,13 @@ def find_media(soup: BeautifulSoup) -> tuple[str, str]:
 
 def is_image(post: dict) -> bool:
     """Return True if the APOD of that day is an image (not a video or interactive page)."""
-    media_type, _ = find_media(get_soup(post))
+    media_type, _ = find_media(parse_post_html(post))
     return media_type == "image"
 
 
 def to_intermediate(post: dict) -> dict:
     """Keep only the classic APOD fields of a post, with clean text."""
-    soup = get_soup(post)
+    soup = parse_post_html(post)
     text = soup.get_text(separator=" ", strip=True)
 
     credit = CREDIT_RE.search(text)
@@ -134,7 +134,7 @@ def to_final(image: dict, uat_terms: dict[str, dict]) -> dict:
         "creator": image["creator"],
         "rights": image["rights"],
         "language": image["language"],
-        "subjects": find_uat(image["title"], image["explanation"], uat_terms),
+        "subjects": find_uat_subjects(image["title"], image["explanation"], uat_terms),
         "source": image["url"],
         "media": {"ingester": "url", "url": image["image_url"]},
     }
@@ -142,8 +142,8 @@ def to_final(image: dict, uat_terms: dict[str, dict]) -> dict:
 
 def transform_apod_intermediate(input_file: str, output_file: str) -> list[dict]:
     """Keep only the image posts, convert them to the intermediate format and save them."""
-    images = [to_intermediate(post) for post in load_json(input_file) if is_image(post)]
-    save_to_json(images, output_file)
+    images = [to_intermediate(post) for post in read_json(input_file) if is_image(post)]
+    write_json(images, output_file)
     return images
 
 
@@ -151,6 +151,6 @@ def transform_apod_final(
     input_file: str, output_file: str, uat_terms: dict[str, dict]
 ) -> list[dict]:
     """Convert the intermediate APOD images to the final common format and save them."""
-    images = [to_final(image, uat_terms) for image in load_json(input_file)]
-    save_to_json(images, output_file)
+    images = [to_final(image, uat_terms) for image in read_json(input_file)]
+    write_json(images, output_file)
     return images

@@ -1,13 +1,13 @@
 import requests
 
-from utils import save_to_json
+from utils import write_json
 
 NASA_API_URL = "https://science.nasa.gov/wp-json/wp/v2/posts"
-MAX_PER_REQUEST = 10  # Tamaño estándar cacheado por el servidor de NASA
+MAX_PER_REQUEST = 10  # Standard page size, cached by the NASA server
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; NASAScienceCollector/1.0)"}
 
 
-def get_raw_articles(max_results: int) -> list[dict]:
+def fetch_articles(max_results: int) -> list[dict]:
     """Fetch the latest raw posts from the NASA Science API."""
     raw_articles: list[dict] = []
     page = 1
@@ -36,6 +36,6 @@ def get_raw_articles(max_results: int) -> list[dict]:
 
 def extract_nasa_science(max_results: int, filename: str) -> list[dict]:
     """Return the raw data of the latest NASA Science posts and save it to a JSON file."""
-    raw_articles = get_raw_articles(max_results)
-    save_to_json(raw_articles, filename)
+    raw_articles = fetch_articles(max_results)
+    write_json(raw_articles, filename)
     return raw_articles

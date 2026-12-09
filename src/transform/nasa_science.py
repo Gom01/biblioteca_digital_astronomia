@@ -2,13 +2,13 @@ import html
 
 from bs4 import BeautifulSoup
 
-from transform.uat import find_uat
-from utils import load_json, save_to_json
+from transform.uat import find_uat_subjects
+from utils import read_json, write_json
 
 RIGHTS = "Credit: NASA"
 
 
-def is_outreach_article(article: dict) -> bool:
+def is_real_article(article: dict) -> bool:
     """Return True if the post is a real outreach article and not an event schedule/agenda."""
     if article.get("read_time", 0) <= 1:
         return False
@@ -26,7 +26,7 @@ def is_outreach_article(article: dict) -> bool:
     return not (has_table and len(paragraphs) < 3)
 
 
-def clean_html(html_content: str, remove_nasa_blocks: bool = False) -> str:
+def html_to_text(html_content: str, remove_nasa_blocks: bool = False) -> str:
     """Strip HTML tags, decode HTML entities, and optionally remove NASA navigation/social blocks."""
     if not html_content:
         return ""
@@ -53,9 +53,9 @@ def to_intermediate(article: dict) -> dict:
 
     return {
         "id": str(article["id"]),
-        "title": clean_html(title),
-        "summary": clean_html(article.get("excerpt", {}).get("rendered", "")),
-        "content": clean_html(
+        "title": html_to_text(title),
+        "summary": html_to_text(article.get("excerpt", {}).get("rendered", "")),
+        "content": html_to_text(
             article.get("content", {}).get("rendered", ""), remove_nasa_blocks=True
         ),
         "date": article.get("date", "")[:10],
@@ -81,7 +81,7 @@ def to_final(article: dict, uat_terms: dict[str, dict]) -> dict:
         "creator": article["author"],
         "rights": RIGHTS,
         "language": article["language"],
-        "subjects": find_uat(article["title"], text, uat_terms),
+        "subjects": find_uat_subjects(article["title"], text, uat_terms),
         "source": article["url"],
         "media": {"ingester": "url", "url": article["image_url"]},
     }
@@ -93,10 +93,10 @@ def transform_nasa_science_intermediate(
     """Filter the raw articles, convert them to the intermediate format and save them."""
     articles = [
         to_intermediate(article)
-        for article in load_json(input_file)
-        if is_outreach_article(article)
+        for article in read_json(input_file)
+        if is_real_article(article)
     ]
-    save_to_json(articles, output_file)
+    write_json(articles, output_file)
     return articles
 
 
@@ -104,6 +104,6 @@ def transform_nasa_science_final(
     input_file: str, output_file: str, uat_terms: dict[str, dict]
 ) -> list[dict]:
     """Convert the intermediate articles to the final common format and save them."""
-    articles = [to_final(article, uat_terms) for article in load_json(input_file)]
-    save_to_json(articles, output_file)
+    articles = [to_final(article, uat_terms) for article in read_json(input_file)]
+    write_json(articles, output_file)
     return articles

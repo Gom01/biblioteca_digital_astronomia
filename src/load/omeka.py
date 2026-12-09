@@ -3,7 +3,7 @@ import os
 import requests
 from dotenv import load_dotenv
 
-from utils import load_json
+from utils import read_json
 
 load_dotenv()
 
@@ -21,32 +21,33 @@ CLASS_IDS = {
 }
 
 
-def text(property_id: int, value: str) -> dict:
+def literal_value(property_id: int, value: str) -> dict:
     """Return an Omeka text value."""
     return {"type": "literal", "property_id": property_id, "@value": value}
 
 
-def link(property_id: int, url: str, label: str = "") -> dict:
+def uri_value(property_id: int, url: str, label: str = "") -> dict:
     """Return an Omeka link value (URL + label)."""
     return {"type": "uri", "property_id": property_id, "@id": url, "o:label": label}
 
 
-def to_omeka(resource: dict) -> dict:
+def to_omeka_item(resource: dict) -> dict:
     """Convert one resource of the final format into an Omeka item."""
     return {
         "o:resource_class": {"o:id": CLASS_IDS[resource["class"]]},
         # The numbers are the Omeka ids of the Dublin Core properties
-        "dcterms:title": [text(1, resource["title"])],
-        "dcterms:creator": [text(2, resource["creator"])],
+        "dcterms:title": [literal_value(1, resource["title"])],
+        "dcterms:creator": [literal_value(2, resource["creator"])],
         "dcterms:subject": [
-            link(3, s["uri"], s["label"]) for s in resource["subjects"]
+            uri_value(3, subject["uri"], subject["label"])
+            for subject in resource["subjects"]
         ],
-        "dcterms:description": [text(4, resource["description"])],
-        "dcterms:date": [text(7, resource["date"])],
-        "dcterms:identifier": [text(10, resource["identifier"])],
-        "dcterms:source": [link(11, resource["source"])],
-        "dcterms:language": [text(12, resource["language"])],
-        "dcterms:rights": [text(15, resource["rights"])],
+        "dcterms:description": [literal_value(4, resource["description"])],
+        "dcterms:date": [literal_value(7, resource["date"])],
+        "dcterms:identifier": [literal_value(10, resource["identifier"])],
+        "dcterms:source": [uri_value(11, resource["source"])],
+        "dcterms:language": [literal_value(12, resource["language"])],
+        "dcterms:rights": [literal_value(15, resource["rights"])],
         # "youtube" reads "o:source", "url" downloads "ingest_url"
         "o:media": [
             {
@@ -69,7 +70,9 @@ def delete_all_items() -> None:
 
 def load_to_omeka(filename: str) -> None:
     """Send every resource of a final JSON file to Omeka."""
-    for resource in load_json(filename):
+    for resource in read_json(filename):
         url = f"{OMEKA_API_URL}/items"
-        response = requests.post(url, params=AUTH, json=to_omeka(resource), timeout=120)
+        response = requests.post(
+            url, params=AUTH, json=to_omeka_item(resource), timeout=120
+        )
         response.raise_for_status()
