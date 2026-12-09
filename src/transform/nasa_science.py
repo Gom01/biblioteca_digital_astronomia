@@ -3,82 +3,69 @@ import html
 from bs4 import BeautifulSoup
 
 from transform.uat import find_uat_subjects
-from utils import read_json, write_json
+from utils import read_json, small_image, write_json
 
 RIGHTS = "Credit: NASA"
+# Blocks of the NASA pages that are menus or share buttons, not article text
+MENU_BLOCKS = [
+    "wp-block-nasa-blocks-secondary-navigation",
+    "wp-block-nasa-blocks-featured-link-list",
+    "wp-block-nasa-blocks-social-media-links",
+]
 
 
-def is_real_article(article: dict) -> bool:
-    """Return True if the post is a real astronomy article (not Earth science or a schedule)."""
-    if article.get("read_time", 0) <= 1:
+def is_valid(post: dict) -> bool:
+    """Keep only real astronomy articles (no Earth science, schedules or tables)."""
+    if post.get("read_time", 0) <= 1:
         return False
-
-    # Earth Observatory articles are about the Earth (floods, storms...), not astronomy
-    section = article.get("parsely", {}).get("meta", {}).get("articleSection", "")
-    if section == "Earth Observatory":
+    # Earth Observatory articles are about the Earth (floods, storms...)
+    if (
+        post.get("parsely", {}).get("meta", {}).get("articleSection")
+        == "Earth Observatory"
+    ):
         return False
-
-    slug = article.get("slug", "").lower()
-    excluded_keywords = ("schedule", "agenda", "hyperwall", "timetable")
-    if any(word in slug for word in excluded_keywords):
+    slug = post.get("slug", "").lower()
+    if any(word in slug for word in ("schedule", "agenda", "hyperwall", "timetable")):
         return False
-
-    html_content = article.get("content", {}).get("rendered", "")
-    soup = BeautifulSoup(html_content, "html.parser")
-    has_table = soup.find("table") is not None
+    # A page with a table and almost no text is a schedule, not an article
+    soup = BeautifulSoup(post.get("content", {}).get("rendered", ""), "html.parser")
     paragraphs = soup.find_all("p", class_="wp-block-paragraph")
+    return not (soup.find("table") and len(paragraphs) < 3)
 
-    return not (has_table and len(paragraphs) < 3)
 
-
-def html_to_text(html_content: str, remove_nasa_blocks: bool = False) -> str:
-    """Strip HTML tags, decode HTML entities, and optionally remove NASA navigation/social blocks."""
-    if not html_content:
+def html_to_text(html_text: str) -> str:
+    """Return the text of an HTML string, without the NASA menus."""
+    if not html_text:
         return ""
-    soup = BeautifulSoup(html_content, "html.parser")
-
-    if remove_nasa_blocks:
-        noise_classes = [
-            "wp-block-nasa-blocks-secondary-navigation",
-            "wp-block-nasa-blocks-featured-link-list",
-            "wp-block-nasa-blocks-social-media-links",
-        ]
-        for block in soup.find_all("div", class_=noise_classes):
-            block.decompose()
-
+    soup = BeautifulSoup(html_text, "html.parser")
+    for block in soup.find_all("div", class_=MENU_BLOCKS):
+        block.decompose()
     return html.unescape(soup.get_text(separator="\n", strip=True))
 
 
-def to_intermediate(article: dict) -> dict:
-    """Keep only the selected metadata and clean text of a NASA Science article."""
-    parsely_meta = article.get("parsely", {}).get("meta", {})
-    authors = parsely_meta.get("author", [])
-    author_name = authors[0].get("name", "NASA") if authors else "NASA"
-    title = parsely_meta.get("headline") or article.get("title", {}).get("rendered", "")
-
+def to_intermediate(post: dict) -> dict:
+    """Keep the useful fields of a raw NASA Science post."""
+    meta = post.get("parsely", {}).get("meta", {})
+    authors = meta.get("author", [])
+    title = meta.get("headline") or post.get("title", {}).get("rendered", "")
     return {
-        "id": str(article["id"]),
+        "id": str(post["id"]),
         "title": html_to_text(title),
-        "summary": html_to_text(article.get("excerpt", {}).get("rendered", "")),
-        "content": html_to_text(
-            article.get("content", {}).get("rendered", ""), remove_nasa_blocks=True
-        ),
-        "date": article.get("date", "")[:10],
-        "author": html.unescape(author_name),
-        "language": article.get("meta", {}).get("nasa_hds_core_meta_l10n", "en-US"),
-        "primary_category": html.unescape(parsely_meta.get("articleSection", "")),
-        "categories": [html.unescape(cat) for cat in parsely_meta.get("keywords", [])],
-        "read_time": article.get("read_time", 0),
-        "image_url": article.get("featured_image_url", ""),
-        "url": article.get("link", ""),
+        "summary": html_to_text(post.get("excerpt", {}).get("rendered", "")),
+        "content": html_to_text(post.get("content", {}).get("rendered", "")),
+        "date": post.get("date", "")[:10],
+        "author": html.unescape(authors[0].get("name", "NASA") if authors else "NASA"),
+        "language": post.get("meta", {}).get("nasa_hds_core_meta_l10n", "en-US"),
+        "primary_category": html.unescape(meta.get("articleSection", "")),
+        "categories": [html.unescape(word) for word in meta.get("keywords", [])],
+        "read_time": post.get("read_time", 0),
+        "image_url": post.get("featured_image_url", ""),
+        "url": post.get("link", ""),
     }
 
 
 def to_final(article: dict, uat_terms: dict[str, dict]) -> dict:
-    """Convert one intermediate NASA Science article into the final common format."""
-    image_url = article["image_url"]
-    if "dynamicimage" in image_url:  # Omeka runs out of memory with huge images
-        image_url = image_url.split("?")[0] + "?w=1280"
+    """Put an article in the final format shared by the 3 sources."""
     text = f"{article['summary']} {article['content']}"
     return {
         "identifier": f"nasa-science-{article['id']}",
@@ -92,27 +79,16 @@ def to_final(article: dict, uat_terms: dict[str, dict]) -> dict:
         "language": article["language"].split("-")[0],  # "en-US" -> "en"
         "subjects": find_uat_subjects(article["title"], text, uat_terms),
         "source": article["url"],
-        "media": {"ingester": "url", "url": image_url},
+        "media": {"ingester": "url", "url": small_image(article["image_url"])},
     }
 
 
-def transform_nasa_science_intermediate(
-    input_file: str, output_file: str
+def transform_nasa_science(
+    raw_file: str, intermediate_file: str, final_file: str, uat_terms: dict[str, dict]
 ) -> list[dict]:
-    """Filter the raw articles, convert them to the intermediate format and save them."""
-    articles = [
-        to_intermediate(article)
-        for article in read_json(input_file)
-        if is_real_article(article)
-    ]
-    write_json(articles, output_file)
-    return articles
-
-
-def transform_nasa_science_final(
-    input_file: str, output_file: str, uat_terms: dict[str, dict]
-) -> list[dict]:
-    """Convert the intermediate articles to the final common format and save them."""
-    articles = [to_final(article, uat_terms) for article in read_json(input_file)]
-    write_json(articles, output_file)
-    return articles
+    """Clean the raw posts, then put them in the final format (both steps are saved)."""
+    articles = [to_intermediate(post) for post in read_json(raw_file) if is_valid(post)]
+    write_json(articles, intermediate_file)
+    final = [to_final(article, uat_terms) for article in articles]
+    write_json(final, final_file)
+    return final

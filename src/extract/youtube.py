@@ -9,9 +9,9 @@ load_dotenv()
 
 YT_API_KEY = os.getenv("YT_API_KEY", "")
 YT_API_URL = "https://www.googleapis.com/youtube/v3"
-CHANNEL_ID = "UCLA_DiR1FfKNvjuUpBHmylQ"  # NASA's official YouTube channel ID
-UPLOADS_PLAYLIST_ID = "UU" + CHANNEL_ID[2:]  # "Uploads" playlist = all channel videos
-MAX_RESULTS = 50  # YouTube API limit per request
+NASA_CHANNEL_ID = "UCLA_DiR1FfKNvjuUpBHmylQ"
+# The "uploads" playlist of a channel has the same id, with "UU" instead of "UC"
+UPLOADS_PLAYLIST = "UU" + NASA_CHANNEL_ID[2:]
 VIDEO_PARTS = (
     "id,snippet,contentDetails,status,statistics,topicDetails,"
     "player,recordingDetails,localizations,liveStreamingDetails,"
@@ -19,12 +19,12 @@ VIDEO_PARTS = (
 )
 
 
-def fetch_video_ids(max_results: int) -> list[str]:
-    """Return the IDs of the latest videos of the NASA channel (50 maximum)."""
+def get_video_ids(count: int) -> list[str]:
+    """Return the ids of the last videos of the NASA channel."""
     params: dict[str, str | int] = {
         "part": "contentDetails",
-        "playlistId": UPLOADS_PLAYLIST_ID,
-        "maxResults": max_results,
+        "playlistId": UPLOADS_PLAYLIST,
+        "maxResults": count,
         "key": YT_API_KEY,
     }
     response = requests.get(f"{YT_API_URL}/playlistItems", params=params, timeout=30)
@@ -32,26 +32,21 @@ def fetch_video_ids(max_results: int) -> list[str]:
     return [item["contentDetails"]["videoId"] for item in response.json()["items"]]
 
 
-def fetch_video_details(video_ids: list[str]) -> list[dict]:
-    """Return the raw YouTube API data for a list of video IDs (50 maximum)."""
-    params: dict[str, str | int] = {
-        "part": VIDEO_PARTS,
-        "id": ",".join(video_ids),
-        "key": YT_API_KEY,
-    }
+def get_videos(video_ids: list[str]) -> list[dict]:
+    """Return everything YouTube knows about these videos."""
+    params = {"part": VIDEO_PARTS, "id": ",".join(video_ids), "key": YT_API_KEY}
     response = requests.get(f"{YT_API_URL}/videos", params=params, timeout=30)
     response.raise_for_status()
     return response.json()["items"]
 
 
-def extract_youtube(max_results: int, filename: str) -> list[dict]:
-    """Return the raw data of the latest NASA videos and save it to a JSON file."""
+def extract_youtube(count: int, filename: str) -> list[dict]:
+    """Download the last NASA videos (50 max) and save them as they are."""
     if not YT_API_KEY:
-        raise RuntimeError("YT_API_KEY is missing from the .env file")
-    if not 1 <= max_results <= MAX_RESULTS:
-        raise ValueError(f"max_results must be between 1 and {MAX_RESULTS}")
+        raise RuntimeError("YT_API_KEY is missing in the .env file")
+    if count > 50:
+        raise ValueError("YouTube gives 50 videos max in one request")
 
-    video_ids = fetch_video_ids(max_results)
-    raw_videos = fetch_video_details(video_ids)
-    write_json(raw_videos, filename)
-    return raw_videos
+    videos = get_videos(get_video_ids(count))
+    write_json(videos, filename)
+    return videos

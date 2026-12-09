@@ -1,4 +1,8 @@
+# Starts our two containers: the database and the Omeka site.
+# Start: docker compose up -d --build    Stop: docker compose down
+
 services:
+  # The MariaDB database where Omeka saves everything (items, pages, settings...)
   db:
     image: mariadb:10.11
     environment:
@@ -7,16 +11,20 @@ services:
       MARIADB_PASSWORD: omeka
       MARIADB_ROOT_PASSWORD: root
     volumes:
+      # The data stays here when the container stops
       - db-data:/var/lib/mysql
+      # The first time only, MariaDB runs omeka/db/init.sql (our configuration)
       - ./omeka/db:/docker-entrypoint-initdb.d
 
+  # The Omeka S site, built from omeka/Dockerfile
   omeka:
     build: ./omeka
     ports:
-      - "8080:80"
+      - "8080:80"  # the site is at http://localhost:8080
     depends_on:
       - db
     volumes:
+      # The images and thumbnails stay here when the container stops
       - omeka-files:/var/www/html/files
 
 volumes:

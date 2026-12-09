@@ -1,49 +1,44 @@
 from transform.uat import find_uat_subjects
 from utils import read_json, write_json
 
-YOUTUBE_WATCH_URL = "https://www.youtube.com/watch?v="
+WATCH_URL = "https://www.youtube.com/watch?v="
 RIGHTS = "Standard YouTube License – Credit: NASA"
 
 
-def is_publishable(video: dict) -> bool:
-    """Return True if the video can be added to the library."""
-    snippet = video["snippet"]
+def is_valid(video: dict) -> bool:
+    """Keep only public videos that are finished and can be played on another site."""
+    if video["snippet"].get("liveBroadcastContent") in ("live", "upcoming"):
+        return False
     status = video.get("status", {})
-    if snippet.get("liveBroadcastContent") in ("live", "upcoming"):
-        return False
-    if status.get("privacyStatus") != "public":
-        return False
-    return bool(status.get("embeddable", True))
+    return status.get("privacyStatus") == "public" and status.get("embeddable", True)
 
 
 def to_intermediate(video: dict) -> dict:
-    """Convert one raw YouTube video into the intermediate YouTube format."""
+    """Keep the useful fields of a raw YouTube video."""
     snippet = video["snippet"]
-    details = video.get("contentDetails", {})
-    statistics = video.get("statistics", {})
-    live = video.get("liveStreamingDetails", {})
-    url = YOUTUBE_WATCH_URL + video["id"]
-
-    live_date = live.get("actualStartTime")
-    comments = statistics.get("commentCount")
-
+    stats = video.get("statistics", {})
+    live_date = video.get("liveStreamingDetails", {}).get("actualStartTime")
+    comments = stats.get("commentCount")
+    url = WATCH_URL + video["id"]
     return {
         "identifier": "youtube-" + video["id"],
         "class": "dctype:MovingImage",
         "title": snippet["title"],
         "description": snippet.get("description", ""),
         "date_issued": snippet["publishedAt"][:10],
-        "date_created": live_date[:10] if live_date else None,
+        "date_created": live_date[:10] if live_date else None,  # for past live streams
         "creator": snippet.get("channelTitle", ""),
         "publisher": snippet.get("channelTitle", "") + " (YouTube)",
         "rights": RIGHTS,
         "language": snippet.get("defaultLanguage")
         or snippet.get("defaultAudioLanguage")
         or "en",
-        "extent": details.get("duration", ""),  # ISO 8601, e.g. PT1H36M46S
+        "extent": video.get("contentDetails", {}).get(
+            "duration", ""
+        ),  # e.g. PT1H36M46S
         "format": "Video (YouTube)",
-        "views": int(statistics.get("viewCount", 0)),
-        "likes": int(statistics.get("likeCount", 0)),
+        "views": int(stats.get("viewCount", 0)),
+        "likes": int(stats.get("likeCount", 0)),
         "comments": int(comments) if comments else None,
         "topics": video.get("topicDetails", {}).get("topicCategories", []),
         "source": url,
@@ -53,7 +48,7 @@ def to_intermediate(video: dict) -> dict:
 
 
 def to_final(video: dict, uat_terms: dict[str, dict]) -> dict:
-    """Convert one intermediate YouTube video into the final common format."""
+    """Put a video in the final format shared by the 3 sources."""
     return {
         "identifier": video["identifier"],
         "class": video["class"],
@@ -70,21 +65,14 @@ def to_final(video: dict, uat_terms: dict[str, dict]) -> dict:
     }
 
 
-def transform_youtube_intermediate(input_file: str, output_file: str) -> list[dict]:
-    """Filter the raw videos, convert them to the intermediate format and save them."""
-    videos = [
-        to_intermediate(video)
-        for video in read_json(input_file)
-        if is_publishable(video)
-    ]
-    write_json(videos, output_file)
-    return videos
-
-
-def transform_youtube_final(
-    input_file: str, output_file: str, uat_terms: dict[str, dict]
+def transform_youtube(
+    raw_file: str, intermediate_file: str, final_file: str, uat_terms: dict[str, dict]
 ) -> list[dict]:
-    """Convert the intermediate videos to the final common format and save them."""
-    videos = [to_final(video, uat_terms) for video in read_json(input_file)]
-    write_json(videos, output_file)
-    return videos
+    """Clean the raw videos, then put them in the final format (both steps are saved)."""
+    videos = [
+        to_intermediate(video) for video in read_json(raw_file) if is_valid(video)
+    ]
+    write_json(videos, intermediate_file)
+    final = [to_final(video, uat_terms) for video in videos]
+    write_json(final, final_file)
+    return final

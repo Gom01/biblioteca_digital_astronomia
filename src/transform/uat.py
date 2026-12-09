@@ -2,9 +2,9 @@ import re
 
 from utils import read_json
 
-MAX_TERMS = 6
+MAX_TERMS = 6  # max number of subjects for one resource
 
-# Generic UAT terms ignored because they are not useful for classification
+# UAT words that are too common to say what a resource is about
 STOPLIST = {
     "star",
     "stars",
@@ -28,7 +28,7 @@ STOPLIST = {
 
 
 def read_uat_terms(filename: str) -> dict[str, dict]:
-    """Return a dictionary "name -> UAT term", longest names first."""
+    """Read the UAT file and return every name of every term, longest names first."""
     terms = {}
     for concept in read_json(filename):
         term = {"label": concept["name"], "uri": concept["uri"]}
@@ -36,8 +36,8 @@ def read_uat_terms(filename: str) -> dict[str, dict]:
         for name in names:
             if name.lower() in STOPLIST:
                 continue
-            # Abbreviations ("dE", "DO stars", "AGN") keep their case: an uppercase
-            # letter inside a word ("Near-Earth" is two words). Others go lowercase.
+            # Abbreviations like "AGN" or "dE" keep their capital letters, so that
+            # "dE" (a galaxy type) does not match the word "de". The others go lowercase.
             words = re.split(r"[\s-]", name)
             is_abbreviation = any(c.isupper() for word in words for c in word[1:])
             terms[name if is_abbreviation else name.lower()] = term
@@ -47,16 +47,17 @@ def read_uat_terms(filename: str) -> dict[str, dict]:
 def find_uat_subjects(
     title: str, description: str, terms: dict[str, dict]
 ) -> list[dict]:
-    """Return the UAT terms (MAX_TERMS max) of the title first, then of the description."""
+    """Find the UAT terms written in the title, then in the description (6 max)."""
     found: list[dict] = []
-    # The title is searched first so that its terms are never cut by MAX_TERMS
+    # We start with the title because its terms are the most important
     for text in (title, description):
         lower_text = text.lower()
         for name, term in terms.items():
             if len(found) == MAX_TERMS:
                 return found
-            # Names stored with uppercase letters are abbreviations: search them as written
+            # Abbreviations are searched with their capital letters
             text_to_search = text if name != name.lower() else lower_text
+            # \b = whole word only ("Mars" but not "Marshall")
             is_written = name in text_to_search and re.search(
                 rf"\b{re.escape(name)}\b", text_to_search
             )
