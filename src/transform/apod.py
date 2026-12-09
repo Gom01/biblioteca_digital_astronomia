@@ -14,7 +14,7 @@ EXPLANATION_RE = re.compile(rf"Explanation:\s*(.*?)\s*{EXPLANATION_END}", re.DOT
 MOVING_NOTICE_RE = re.compile(r"\s*APOD.s main (?:NASA )?site is moving.*$", re.DOTALL)
 CREDIT_RE = re.compile(rf"{DATE_LABEL}\s*(.*?)\s*Authors & editors:", re.DOTALL)
 CREDIT_LABEL_RE = re.compile(
-    r"^(?:(?:Image |Photo |Video |Illustration )?Credits?(?: (?:&|and) Copyright)?:?\s*)+",
+    r"^(?:(?:Image |Photo |Video |Illustration |Color )?Credits?(?: (?:&|and) (?:Copyright|License))?:?\s*)+",
     re.IGNORECASE,
 )
 AUTHORS_RE = re.compile(r"Authors & editors:\s*(.*?)\s*(?:A service of:|$)", re.DOTALL)
@@ -88,6 +88,13 @@ def to_intermediate(post: dict) -> dict:
     credit = CREDIT_RE.search(text)
     authors = AUTHORS_RE.search(text)
 
+    # "Credit & Copyright: X" -> X owns the image; "Credit: X" -> no copyright notice
+    credit_text = clean_text(credit.group(1)) if credit else ""
+    label = CREDIT_LABEL_RE.match(credit_text)
+    creator = credit_text[label.end() :] if label else credit_text
+    has_copyright = label is not None and "copyright" in label.group(0).lower()
+    rights = f"© {creator}" if has_copyright else f"Credit: {creator}"
+
     title = TITLE_PREFIX_RE.sub(
         "", clean_text(post.get("title", {}).get("rendered", ""))
     )
@@ -97,14 +104,17 @@ def to_intermediate(post: dict) -> dict:
 
     return {
         "id": str(post["id"]),
+        "class": "dctype:StillImage",  # only image posts are kept
         "date": post.get("date", "")[:10],
         "title": title,
         "explanation": find_explanation(text, title),
-        "copyright": CREDIT_LABEL_RE.sub("", clean_text(credit.group(1)))
-        if credit
-        else "",
+        "creator": creator,
+        "rights": rights if creator else "",
         "authors": clean_text(authors.group(1)) if authors else "",
         "language": post.get("meta", {}).get("nasa_hds_core_meta_l10n", "en-US"),
+        # Not in the APOD data: filled later by the UAT annotator
+        "subjects": [],
+        "main_subject": None,
         "image_url": image_url or featured_image,
         "hd_image_url": featured_image.split("?")[0],
         "thumbnail_url": featured_image,

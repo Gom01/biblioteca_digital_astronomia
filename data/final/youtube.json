@@ -1,5 +1,47 @@
 [
   {
+    "identifier": "youtube-OcSLIfTf4uY",
+    "class": "dctype:MovingImage",
+    "title": "NASA’s Northrop Grumman Commercial Resupply Services 25 Rendezvous and Capture",
+    "description": "After a successful Nov. 29 launch from Cape Canaveral Space Force Station in Florida, the Northrop Grumman Cygnus XL spacecraft will arrive at the International Space Station. NASA astronauts Jessica Watkins and Luke Delaney will capture the spacecraft with the Canadarm2 robotic arm around 2:35 a.m. EST (0735 UTC).\n\nThe spacecraft is filled with about 11,000 pounds of cargo, including experiments to improve drug delivery for cancer and osteoarthritis, predict cancer spread, and advance treatments for muscle loss.\n\nStay up-to-date with space station activities: https://www.nasa.gov/blogs/spacestation/",
+    "date": "2026-12-01",
+    "creator": "NASA",
+    "rights": "Standard YouTube License – Credit: NASA",
+    "language": "en",
+    "subjects": [
+      {
+        "label": "Society",
+        "uri": "https://en.wikipedia.org/wiki/Society"
+      }
+    ],
+    "source": "https://www.youtube.com/watch?v=OcSLIfTf4uY",
+    "media": {
+      "ingester": "youtube",
+      "url": "https://www.youtube.com/watch?v=OcSLIfTf4uY"
+    }
+  },
+  {
+    "identifier": "youtube-p60kliiJUTs",
+    "class": "dctype:MovingImage",
+    "title": "NASA's Northrop Grumman Commercial Resupply Services 25 Launch",
+    "description": "We're bringing the holidays to the International Space Station!\n\nNASA, Northrop Grumman, and SpaceX are targeting no earlier than 10:47 a.m. EST (1547 UTC), Sunday, Nov. 29, for the next launch delivering science investigations, supplies, and equipment to the orbiting laboratory. \n\nNorthrop Grumman's Cygnus XL spacecraft, lifting off from Cape Canaveral Space Force Station in Florida atop a SpaceX Falcon 9 rocket, will also carry fresh fruit, holiday cookies, and kits for making pizza, tacos and gingerbread houses.\n\nThe uncrewed Cygnus XL is scheduled to dock with the station on Tuesday, Dec. 1. Learn more about the timeline and the mission: https://go.nasa.gov/4eI0RBH",
+    "date": "2026-11-29",
+    "creator": "NASA",
+    "rights": "Standard YouTube License – Credit: NASA",
+    "language": "en",
+    "subjects": [
+      {
+        "label": "Society",
+        "uri": "https://en.wikipedia.org/wiki/Society"
+      }
+    ],
+    "source": "https://www.youtube.com/watch?v=p60kliiJUTs",
+    "media": {
+      "ingester": "youtube",
+      "url": "https://www.youtube.com/watch?v=p60kliiJUTs"
+    }
+  },
+  {
     "identifier": "youtube-nCJQZHBkSsU",
     "class": "dctype:MovingImage",
     "title": "Progress 97 Cargo Ship Docking",
@@ -776,27 +818,6 @@
     "media": {
       "ingester": "youtube",
       "url": "https://www.youtube.com/watch?v=cCpf0BOjlLE"
-    }
-  },
-  {
-    "identifier": "youtube-IwZVXmQdX1E",
-    "class": "dctype:MovingImage",
-    "title": "NASA Moon Base: The First Six Months",
-    "description": "No aim is too high. No journey is too far. No challenge is too tough. \n\nSince NASA announced plans for a Moon Base in March 2026, work has been moving quickly to turn an ambitious vision into reality. From identifying commercial partners to sending humans around the Moon for the first time in decades, we are advancing the missions, technologies, and capabilities that will help build humanity’s first lunar outpost.\n\nWe’re going back to the Moon. This time, to stay. \n\nLearn more about the Moon Base: https://nasa.gov/moonbase \nDownload this video: https://images.nasa.gov/details/NASA_Moon_Base-First_Six_Months \n\nCredit: NASA",
-    "date": "2026-09-08",
-    "creator": "NASA",
-    "rights": "Standard YouTube License – Credit: NASA",
-    "language": "en",
-    "subjects": [
-      {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
-      }
-    ],
-    "source": "https://www.youtube.com/watch?v=IwZVXmQdX1E",
-    "media": {
-      "ingester": "youtube",
-      "url": "https://www.youtube.com/watch?v=IwZVXmQdX1E"
     }
   }
 ]

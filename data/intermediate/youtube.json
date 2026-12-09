@@ -1,5 +1,61 @@
 [
   {
+    "identifier": "youtube-OcSLIfTf4uY",
+    "class": "dctype:MovingImage",
+    "title": "NASA’s Northrop Grumman Commercial Resupply Services 25 Rendezvous and Capture",
+    "description": "After a successful Nov. 29 launch from Cape Canaveral Space Force Station in Florida, the Northrop Grumman Cygnus XL spacecraft will arrive at the International Space Station. NASA astronauts Jessica Watkins and Luke Delaney will capture the spacecraft with the Canadarm2 robotic arm around 2:35 a.m. EST (0735 UTC).\n\nThe spacecraft is filled with about 11,000 pounds of cargo, including experiments to improve drug delivery for cancer and osteoarthritis, predict cancer spread, and advance treatments for muscle loss.\n\nStay up-to-date with space station activities: https://www.nasa.gov/blogs/spacestation/",
+    "date_issued": "2026-12-01",
+    "date_created": "2026-12-01",
+    "creator": "NASA",
+    "publisher": "NASA (YouTube)",
+    "publisher_uri": "https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ",
+    "rights": "Standard YouTube License – Credit: NASA",
+    "language": "en",
+    "extent": "1:51:18",
+    "format": "Video (YouTube)",
+    "views": 66430,
+    "likes": 1103,
+    "comments": null,
+    "stats_date": "2026-12-02",
+    "topics": [
+      "https://en.wikipedia.org/wiki/Society"
+    ],
+    "source": "https://www.youtube.com/watch?v=OcSLIfTf4uY",
+    "subjects": [],
+    "media": {
+      "ingester": "youtube",
+      "url": "https://www.youtube.com/watch?v=OcSLIfTf4uY"
+    }
+  },
+  {
+    "identifier": "youtube-p60kliiJUTs",
+    "class": "dctype:MovingImage",
+    "title": "NASA's Northrop Grumman Commercial Resupply Services 25 Launch",
+    "description": "We're bringing the holidays to the International Space Station!\n\nNASA, Northrop Grumman, and SpaceX are targeting no earlier than 10:47 a.m. EST (1547 UTC), Sunday, Nov. 29, for the next launch delivering science investigations, supplies, and equipment to the orbiting laboratory. \n\nNorthrop Grumman's Cygnus XL spacecraft, lifting off from Cape Canaveral Space Force Station in Florida atop a SpaceX Falcon 9 rocket, will also carry fresh fruit, holiday cookies, and kits for making pizza, tacos and gingerbread houses.\n\nThe uncrewed Cygnus XL is scheduled to dock with the station on Tuesday, Dec. 1. Learn more about the timeline and the mission: https://go.nasa.gov/4eI0RBH",
+    "date_issued": "2026-11-29",
+    "date_created": "2026-11-29",
+    "creator": "NASA",
+    "publisher": "NASA (YouTube)",
+    "publisher_uri": "https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ",
+    "rights": "Standard YouTube License – Credit: NASA",
+    "language": "en",
+    "extent": "0:44:33",
+    "format": "Video (YouTube)",
+    "views": 95586,
+    "likes": 1582,
+    "comments": 65,
+    "stats_date": "2026-12-02",
+    "topics": [
+      "https://en.wikipedia.org/wiki/Society"
+    ],
+    "source": "https://www.youtube.com/watch?v=p60kliiJUTs",
+    "subjects": [],
+    "media": {
+      "ingester": "youtube",
+      "url": "https://www.youtube.com/watch?v=p60kliiJUTs"
+    }
+  },
+  {
     "identifier": "youtube-nCJQZHBkSsU",
     "class": "dctype:MovingImage",
     "title": "Progress 97 Cargo Ship Docking",
@@ -13,10 +69,10 @@
     "language": "en",
     "extent": "0:46:31",
     "format": "Video (YouTube)",
-    "views": 23337,
-    "likes": 794,
+    "views": 69464,
+    "likes": 1139,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -41,10 +97,10 @@
     "language": "en",
     "extent": "0:33:09",
     "format": "Video (YouTube)",
-    "views": 65172,
-    "likes": 1160,
+    "views": 71631,
+    "likes": 1212,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -69,10 +125,10 @@
     "language": "en",
     "extent": "0:02:46",
     "format": "Video (YouTube)",
-    "views": 60272,
-    "likes": 1335,
+    "views": 80495,
+    "likes": 1621,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -97,10 +153,10 @@
     "language": "en",
     "extent": "0:01:28",
     "format": "Video (YouTube)",
-    "views": 873728,
-    "likes": 18858,
+    "views": 1628373,
+    "likes": 28470,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -125,10 +181,10 @@
     "language": "en",
     "extent": "0:45:16",
     "format": "Video (YouTube)",
-    "views": 78304,
-    "likes": 1144,
+    "views": 81074,
+    "likes": 1154,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -153,10 +209,10 @@
     "language": "en",
     "extent": "1:01:45",
     "format": "Video (YouTube)",
-    "views": 124503,
-    "likes": 2952,
+    "views": 126947,
+    "likes": 2976,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -181,10 +237,10 @@
     "language": "en",
     "extent": "0:01:04",
     "format": "Video (YouTube)",
-    "views": 87698,
-    "likes": 1861,
+    "views": 93661,
+    "likes": 1941,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -209,10 +265,10 @@
     "language": "en",
     "extent": "0:01:27",
     "format": "Video (YouTube)",
-    "views": 86450,
-    "likes": 1151,
+    "views": 87973,
+    "likes": 1161,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [],
     "source": "https://www.youtube.com/watch?v=eXrd5sNdacA",
     "subjects": [],
@@ -235,10 +291,10 @@
     "language": "en",
     "extent": "1:36:00",
     "format": "Video (YouTube)",
-    "views": 180299,
-    "likes": 3211,
+    "views": 183960,
+    "likes": 3237,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -263,10 +319,10 @@
     "language": "en",
     "extent": "0:01:35",
     "format": "Video (YouTube)",
-    "views": 69106,
-    "likes": 1130,
+    "views": 71196,
+    "likes": 1164,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -291,10 +347,10 @@
     "language": "en",
     "extent": "0:01:04",
     "format": "Video (YouTube)",
-    "views": 69834,
-    "likes": 3350,
+    "views": 79480,
+    "likes": 3554,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Knowledge"
     ],
@@ -319,10 +375,10 @@
     "language": "en",
     "extent": "0:01:05",
     "format": "Video (YouTube)",
-    "views": 450530,
-    "likes": 11251,
+    "views": 467257,
+    "likes": 11369,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [],
     "source": "https://www.youtube.com/watch?v=61S764A-TKo",
     "subjects": [],
@@ -345,10 +401,10 @@
     "language": "en",
     "extent": "9:09:18",
     "format": "Video (YouTube)",
-    "views": 221490,
-    "likes": 3722,
+    "views": 223144,
+    "likes": 3730,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -373,10 +429,10 @@
     "language": "en",
     "extent": "0:33:51",
     "format": "Video (YouTube)",
-    "views": 64300,
-    "likes": 1097,
+    "views": 64679,
+    "likes": 1102,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -401,10 +457,10 @@
     "language": "en",
     "extent": "9:08:26",
     "format": "Video (YouTube)",
-    "views": 261875,
-    "likes": 4678,
+    "views": 263129,
+    "likes": 4691,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -429,10 +485,10 @@
     "language": "en",
     "extent": "2:05:15",
     "format": "Video (YouTube)",
-    "views": 251845,
-    "likes": 4054,
+    "views": 253744,
+    "likes": 4063,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -457,10 +513,10 @@
     "language": "en",
     "extent": "0:28:10",
     "format": "Video (YouTube)",
-    "views": 86466,
-    "likes": 1049,
+    "views": 86864,
+    "likes": 1052,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Politics",
       "https://en.wikipedia.org/wiki/Society"
@@ -486,10 +542,10 @@
     "language": "en",
     "extent": "0:09:18",
     "format": "Video (YouTube)",
-    "views": 1077693,
-    "likes": 12467,
+    "views": 1081629,
+    "likes": 12526,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -514,10 +570,10 @@
     "language": "en",
     "extent": "0:39:56",
     "format": "Video (YouTube)",
-    "views": 97233,
-    "likes": 1004,
+    "views": 97373,
+    "likes": 1007,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -542,10 +598,10 @@
     "language": "en",
     "extent": "1:42:26",
     "format": "Video (YouTube)",
-    "views": 128855,
-    "likes": 2002,
+    "views": 129091,
+    "likes": 2005,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -570,10 +626,10 @@
     "language": "en",
     "extent": "0:20:15",
     "format": "Video (YouTube)",
-    "views": 702140,
-    "likes": 12117,
+    "views": 702963,
+    "likes": 12130,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Knowledge"
     ],
@@ -598,10 +654,10 @@
     "language": "en",
     "extent": "0:49:17",
     "format": "Video (YouTube)",
-    "views": 172148,
-    "likes": 2388,
+    "views": 172459,
+    "likes": 2391,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -626,10 +682,10 @@
     "language": "en",
     "extent": "0:42:07",
     "format": "Video (YouTube)",
-    "views": 117912,
+    "views": 118048,
     "likes": 1458,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -654,10 +710,10 @@
     "language": "en",
     "extent": "2:19:07",
     "format": "Video (YouTube)",
-    "views": 518387,
-    "likes": 7656,
+    "views": 518920,
+    "likes": 7659,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -682,10 +738,10 @@
     "language": "en",
     "extent": "0:45:14",
     "format": "Video (YouTube)",
-    "views": 217442,
-    "likes": 2295,
+    "views": 217554,
+    "likes": 2296,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -710,10 +766,10 @@
     "language": "en",
     "extent": "0:38:44",
     "format": "Video (YouTube)",
-    "views": 123930,
-    "likes": 1585,
+    "views": 124062,
+    "likes": 1588,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -738,10 +794,10 @@
     "language": "en",
     "extent": "0:00:39",
     "format": "Video (YouTube)",
-    "views": 64959,
-    "likes": 1205,
+    "views": 68253,
+    "likes": 1236,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Sport"
     ],
@@ -766,10 +822,10 @@
     "language": "en",
     "extent": "0:12:07",
     "format": "Video (YouTube)",
-    "views": 111634,
+    "views": 111714,
     "likes": 1833,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -794,10 +850,10 @@
     "language": "en",
     "extent": "4:32:18",
     "format": "Video (YouTube)",
-    "views": 343888,
+    "views": 344195,
     "likes": 4490,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -822,10 +878,10 @@
     "language": "en",
     "extent": "0:50:43",
     "format": "Video (YouTube)",
-    "views": 80420,
+    "views": 80474,
     "likes": 583,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Politics",
       "https://en.wikipedia.org/wiki/Society"
@@ -851,10 +907,10 @@
     "language": "en",
     "extent": "2:23:32",
     "format": "Video (YouTube)",
-    "views": 658618,
-    "likes": 9213,
+    "views": 659636,
+    "likes": 9215,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -879,10 +935,10 @@
     "language": "en",
     "extent": "0:56:30",
     "format": "Video (YouTube)",
-    "views": 89563,
-    "likes": 1003,
+    "views": 89618,
+    "likes": 1005,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Politics",
       "https://en.wikipedia.org/wiki/Society"
@@ -908,10 +964,10 @@
     "language": "en",
     "extent": "0:01:02",
     "format": "Video (YouTube)",
-    "views": 108734,
-    "likes": 1343,
+    "views": 109196,
+    "likes": 1347,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -936,10 +992,10 @@
     "language": "en",
     "extent": "1:00:11",
     "format": "Video (YouTube)",
-    "views": 104063,
-    "likes": 1524,
+    "views": 104146,
+    "likes": 1525,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -964,10 +1020,10 @@
     "language": "en",
     "extent": "0:52:21",
     "format": "Video (YouTube)",
-    "views": 256131,
-    "likes": 1969,
+    "views": 256197,
+    "likes": 1968,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -992,10 +1048,10 @@
     "language": "en",
     "extent": "0:30:40",
     "format": "Video (YouTube)",
-    "views": 105404,
+    "views": 105449,
     "likes": 1526,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -1020,10 +1076,10 @@
     "language": "en",
     "extent": "0:32:00",
     "format": "Video (YouTube)",
-    "views": 137964,
-    "likes": 2581,
+    "views": 137998,
+    "likes": 2582,
     "comments": null,
-    "stats_date": "2026-11-26",
+    "stats_date": "2026-12-02",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -1032,34 +1088,6 @@
     "media": {
       "ingester": "youtube",
       "url": "https://www.youtube.com/watch?v=cCpf0BOjlLE"
-    }
-  },
-  {
-    "identifier": "youtube-IwZVXmQdX1E",
-    "class": "dctype:MovingImage",
-    "title": "NASA Moon Base: The First Six Months",
-    "description": "No aim is too high. No journey is too far. No challenge is too tough. \n\nSince NASA announced plans for a Moon Base in March 2026, work has been moving quickly to turn an ambitious vision into reality. From identifying commercial partners to sending humans around the Moon for the first time in decades, we are advancing the missions, technologies, and capabilities that will help build humanity’s first lunar outpost.\n\nWe’re going back to the Moon. This time, to stay. \n\nLearn more about the Moon Base: https://nasa.gov/moonbase \nDownload this video: https://images.nasa.gov/details/NASA_Moon_Base-First_Six_Months \n\nCredit: NASA",
-    "date_issued": "2026-09-08",
-    "date_created": null,
-    "creator": "NASA",
-    "publisher": "NASA (YouTube)",
-    "publisher_uri": "https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ",
-    "rights": "Standard YouTube License – Credit: NASA",
-    "language": "en",
-    "extent": "0:01:07",
-    "format": "Video (YouTube)",
-    "views": 535046,
-    "likes": 9167,
-    "comments": null,
-    "stats_date": "2026-11-26",
-    "topics": [
-      "https://en.wikipedia.org/wiki/Society"
-    ],
-    "source": "https://www.youtube.com/watch?v=IwZVXmQdX1E",
-    "subjects": [],
-    "media": {
-      "ingester": "youtube",
-      "url": "https://www.youtube.com/watch?v=IwZVXmQdX1E"
     }
   }
 ]
