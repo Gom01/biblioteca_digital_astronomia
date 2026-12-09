@@ -1,12 +1,12 @@
 import re
 from datetime import date
 
+from transform.uat import find_uat
 from utils import load_json, save_to_json
 
 YOUTUBE_WATCH_URL = "https://www.youtube.com/watch?v="
 YOUTUBE_CHANNEL_URL = "https://www.youtube.com/channel/"
 RIGHTS = "Standard YouTube License – Credit: NASA"
-WIKIPEDIA_PREFIX = "https://en.wikipedia.org/wiki/"
 
 
 def is_valid(video: dict) -> bool:
@@ -69,17 +69,7 @@ def to_intermediate(video: dict) -> dict:
         "media": {"ingester": "youtube", "url": url},
     }
 
-
-def get_subjects(video: dict) -> list[dict]:
-    """Return the subjects of a video: UAT terms + YouTube topics (Wikipedia)."""
-    subjects = list(video.get("subjects", []))
-    for topic_url in video.get("topics", []):
-        label = topic_url.removeprefix(WIKIPEDIA_PREFIX).replace("_", " ")
-        subjects.append({"label": label, "uri": topic_url})
-    return subjects
-
-
-def to_final(video: dict) -> dict:
+def to_final(video: dict, uat_terms: dict[str, dict]) -> dict:
     """Convert one intermediate YouTube video into the final common format."""
     return {
         "identifier": video["identifier"],
@@ -90,7 +80,7 @@ def to_final(video: dict) -> dict:
         "creator": video["creator"],
         "rights": video["rights"],
         "language": video["language"],
-        "subjects": get_subjects(video),
+        "subjects": find_uat(video["title"], video["description"], uat_terms),
         "source": video["source"],
         "media": video["media"],
     }
@@ -105,8 +95,10 @@ def transform_youtube_intermediate(input_file: str, output_file: str) -> list[di
     return videos
 
 
-def transform_youtube_final(input_file: str, output_file: str) -> list[dict]:
+def transform_youtube_final(
+    input_file: str, output_file: str, uat_terms: dict[str, dict]
+) -> list[dict]:
     """Convert the intermediate videos to the final common format and save them."""
-    videos = [to_final(video) for video in load_json(input_file)]
+    videos = [to_final(video, uat_terms) for video in load_json(input_file)]
     save_to_json(videos, output_file)
     return videos

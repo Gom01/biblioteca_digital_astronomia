@@ -1,5 +1,59 @@
 [
   {
+    "identifier": "youtube-sdqmf-ZuWJ4",
+    "class": "dctype:MovingImage",
+    "title": "First Images from NASA's Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
+    "description": "We're sharing the first images from our newest space telescope. Come watch with us.\n\nNASA's Nancy Grace Roman Space Telescope lifted off on Aug. 30, 2026, to capture deep, panoramic, never-before-seen views of the universe and explore the mysteries of dark energy, dark matter, and worlds outside our solar system.\n\nWe're releasing Roman's first images during a livestream from the American Geophysical Union (AGU) Annual Meeting in San Francisco.\n\nLearn more about the images (after they're unveiled) at https://www.nasa.gov/RomanFirstImages/.\nLearn more about our Roman Space Telescope at https://www.nasa.gov/roman.",
+    "date": "2026-12-07",
+    "creator": "NASA",
+    "rights": "Standard YouTube License – Credit: NASA",
+    "language": "en",
+    "subjects": [
+      {
+        "label": "Solar system",
+        "uri": "http://astrothesaurus.org/uat/1528"
+      },
+      {
+        "label": "Dark energy",
+        "uri": "http://astrothesaurus.org/uat/351"
+      },
+      {
+        "label": "Dark matter",
+        "uri": "http://astrothesaurus.org/uat/353"
+      }
+    ],
+    "source": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4",
+    "media": {
+      "ingester": "youtube",
+      "url": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4"
+    }
+  },
+  {
+    "identifier": "youtube-Lbnb_HZP9io",
+    "class": "dctype:MovingImage",
+    "title": "The Europa Concept (Full Documentary)",
+    "description": "What mysteries lie within Jupiter's moon, Europa?\n\nOur Europa Clipper spacecraft is on its way to find out. Europa Clipper lifted off from Earth in 2024 and is scheduled to arrive at the Jupiter system in 2030 — where it will study Europa closely to determine whether it could support life underneath its icy surface. \n\nLearn more about the 30-year journey that led to the launch of NASA's largest planetary mission. Watch The Europa Concept for free on YouTube.\n\nMore info: https://www.nasa.gov/europaconcept/",
+    "date": "2026-12-03",
+    "creator": "NASA",
+    "rights": "Standard YouTube License – Credit: NASA",
+    "language": "en",
+    "subjects": [
+      {
+        "label": "Jupiter",
+        "uri": "http://astrothesaurus.org/uat/873"
+      },
+      {
+        "label": "Europa",
+        "uri": "http://astrothesaurus.org/uat/2189"
+      }
+    ],
+    "source": "https://www.youtube.com/watch?v=Lbnb_HZP9io",
+    "media": {
+      "ingester": "youtube",
+      "url": "https://www.youtube.com/watch?v=Lbnb_HZP9io"
+    }
+  },
+  {
     "identifier": "youtube-OcSLIfTf4uY",
     "class": "dctype:MovingImage",
     "title": "NASA’s Northrop Grumman Commercial Resupply Services 25 Rendezvous and Capture",
@@ -10,8 +64,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=OcSLIfTf4uY",
@@ -31,8 +85,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=p60kliiJUTs",
@@ -52,8 +106,16 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
+      },
+      {
+        "label": "The Moon",
+        "uri": "http://astrothesaurus.org/uat/1692"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
       }
     ],
     "source": "https://www.youtube.com/watch?v=nCJQZHBkSsU",
@@ -73,8 +135,16 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
+      },
+      {
+        "label": "The Moon",
+        "uri": "http://astrothesaurus.org/uat/1692"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
       }
     ],
     "source": "https://www.youtube.com/watch?v=LwQMevphh10",
@@ -94,8 +164,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=TQUqnOtUC_M",
@@ -108,15 +178,19 @@
     "identifier": "youtube-224QFgY9PTM",
     "class": "dctype:MovingImage",
     "title": "The Europa Concept (Official NASA+ Trailer)",
-    "description": "What mysteries await on Europa?\n\nThis moon of Jupiter has long been thought to potentially hold life beneath its icy surface. A new mission, Europa Clipper, is on its way to look for answers — but getting it there has required relentless innovation and overcoming extraordinary challenges.\n\nThe Europa Concept is coming to YouTube in December. Watch it now on NASA+: https://plus.nasa.gov/video/the-europa-concept/ \nLearn more about this documentary: https://nasa.gov/europaconcept\n\nDownload this video: https://images.nasa.gov/details/The%20Europa%20Concept",
+    "description": "What mysteries await on Europa?\n\nThis moon of Jupiter has long been thought to potentially hold life beneath its icy surface. A new mission, Europa Clipper, is on its way to look for answers — but getting it there has required relentless innovation and overcoming extraordinary challenges.\n\nWatch The Europa Concept on YouTube: https://youtu.be/Lbnb_HZP9io\nLearn more about this documentary: https://nasa.gov/europaconcept\n\nDownload this video: https://images.nasa.gov/details/The%20Europa%20Concept",
     "date": "2026-11-23",
     "creator": "NASA",
     "rights": "Standard YouTube License – Credit: NASA",
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "Jupiter",
+        "uri": "http://astrothesaurus.org/uat/873"
+      },
+      {
+        "label": "Europa",
+        "uri": "http://astrothesaurus.org/uat/2189"
       }
     ],
     "source": "https://www.youtube.com/watch?v=224QFgY9PTM",
@@ -136,8 +210,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=fTDvp9CBXoQ",
@@ -157,8 +231,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "Planetary science",
+        "uri": "http://astrothesaurus.org/uat/1255"
       }
     ],
     "source": "https://www.youtube.com/watch?v=oPgE-ECuJEs",
@@ -176,12 +250,7 @@
     "creator": "NASA",
     "rights": "Standard YouTube License – Credit: NASA",
     "language": "en",
-    "subjects": [
-      {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
-      }
-    ],
+    "subjects": [],
     "source": "https://www.youtube.com/watch?v=K8DG7LUTbaM",
     "media": {
       "ingester": "youtube",
@@ -213,12 +282,7 @@
     "creator": "NASA",
     "rights": "Standard YouTube License – Credit: NASA",
     "language": "en",
-    "subjects": [
-      {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
-      }
-    ],
+    "subjects": [],
     "source": "https://www.youtube.com/watch?v=MRg4uIpJ3xE",
     "media": {
       "ingester": "youtube",
@@ -236,8 +300,12 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "Lunar surface",
+        "uri": "http://astrothesaurus.org/uat/974"
+      },
+      {
+        "label": "The Moon",
+        "uri": "http://astrothesaurus.org/uat/1692"
       }
     ],
     "source": "https://www.youtube.com/watch?v=hQsM8aYR5mw",
@@ -257,8 +325,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Knowledge",
-        "uri": "https://en.wikipedia.org/wiki/Knowledge"
+        "label": "The Moon",
+        "uri": "http://astrothesaurus.org/uat/1692"
       }
     ],
     "source": "https://www.youtube.com/watch?v=k5Z7sFwFF7Q",
@@ -276,7 +344,16 @@
     "creator": "NASA",
     "rights": "Standard YouTube License – Credit: NASA",
     "language": "en",
-    "subjects": [],
+    "subjects": [
+      {
+        "label": "The Moon",
+        "uri": "http://astrothesaurus.org/uat/1692"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=61S764A-TKo",
     "media": {
       "ingester": "youtube",
@@ -294,8 +371,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=25JEQqgv5I4",
@@ -315,8 +392,12 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
+      },
+      {
+        "label": "Microgravity",
+        "uri": "http://astrothesaurus.org/uat/1046"
       }
     ],
     "source": "https://www.youtube.com/watch?v=IhpBgLB8JUQ",
@@ -336,8 +417,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=hv867HnY4j4",
@@ -357,8 +438,16 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "Lunar surface",
+        "uri": "http://astrothesaurus.org/uat/974"
+      },
+      {
+        "label": "The Moon",
+        "uri": "http://astrothesaurus.org/uat/1692"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
       }
     ],
     "source": "https://www.youtube.com/watch?v=pAKqJxuxDgk",
@@ -378,12 +467,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Politics",
-        "uri": "https://en.wikipedia.org/wiki/Politics"
-      },
-      {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=UleiRdWFG7o",
@@ -403,8 +488,12 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "The Moon",
+        "uri": "http://astrothesaurus.org/uat/1692"
+      },
+      {
+        "label": "Rovers",
+        "uri": "http://astrothesaurus.org/uat/1409"
       }
     ],
     "source": "https://www.youtube.com/watch?v=Zezt6EsG9WE",
@@ -424,8 +513,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=ivng4U5xeYM",
@@ -445,8 +534,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=-jPQmjMWy9I",
@@ -466,8 +555,12 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Knowledge",
-        "uri": "https://en.wikipedia.org/wiki/Knowledge"
+        "label": "Near-Earth objects",
+        "uri": "http://astrothesaurus.org/uat/1092"
+      },
+      {
+        "label": "Asteroids",
+        "uri": "http://astrothesaurus.org/uat/72"
       }
     ],
     "source": "https://www.youtube.com/watch?v=5b3n-u_0QAI",
@@ -487,8 +580,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=f8FE2R7esZ0",
@@ -508,8 +601,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=IoL51xLkMSY",
@@ -529,8 +622,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=x6p9Ri0DlNE",
@@ -550,8 +643,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=dGSqblvgLIE",
@@ -569,12 +662,7 @@
     "creator": "NASA",
     "rights": "Standard YouTube License – Credit: NASA",
     "language": "en",
-    "subjects": [
-      {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
-      }
-    ],
+    "subjects": [],
     "source": "https://www.youtube.com/watch?v=JB5HKi8Pxqs",
     "media": {
       "ingester": "youtube",
@@ -592,8 +680,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Sport",
-        "uri": "https://en.wikipedia.org/wiki/Sport"
+        "label": "The Moon",
+        "uri": "http://astrothesaurus.org/uat/1692"
       }
     ],
     "source": "https://www.youtube.com/watch?v=-62C9R_41Sc",
@@ -613,8 +701,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=RU6gEobXVHA",
@@ -634,8 +722,16 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
+      },
+      {
+        "label": "The Moon",
+        "uri": "http://astrothesaurus.org/uat/1692"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
       }
     ],
     "source": "https://www.youtube.com/watch?v=FCCJRyhxZSo",
@@ -655,12 +751,16 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Politics",
-        "uri": "https://en.wikipedia.org/wiki/Politics"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       },
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "The Moon",
+        "uri": "http://astrothesaurus.org/uat/1692"
+      },
+      {
+        "label": "Mars",
+        "uri": "http://astrothesaurus.org/uat/1007"
       }
     ],
     "source": "https://www.youtube.com/watch?v=QSJVOZOUmek",
@@ -680,8 +780,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=7ZiUbT1-djA",
@@ -701,12 +801,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Politics",
-        "uri": "https://en.wikipedia.org/wiki/Politics"
-      },
-      {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=mlfzT_nD6GE",
@@ -726,8 +822,8 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=ErAqN6gXqZQ",
@@ -747,77 +843,14 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
+        "label": "International Space Station",
+        "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
     "source": "https://www.youtube.com/watch?v=j9epFget1W8",
     "media": {
       "ingester": "youtube",
       "url": "https://www.youtube.com/watch?v=j9epFget1W8"
-    }
-  },
-  {
-    "identifier": "youtube-v03RjDNwG1o",
-    "class": "dctype:MovingImage",
-    "title": "Progress 96 Cargo Ship Docking",
-    "description": "Watch live as the unpiloted Progress 96 resupply spacecraft docks autonomously to the International Space Station. Docking is set to happen around 9:46 a.m. EDT (1346 UTC).\n\nProgress 96 began its three-day journey to the Space Station on Wednesday, Sept. 16, when it lifted off aboard a Soyuz rocket from the Baikonur Cosmodrome in Kazakhstan. The spacecraft will remain docked for about five months before departing for a reentry into Earth's atmosphere to dispose of trash loaded by the space station crew.\n\nFor more than 25 years, people have lived and worked continuously aboard the International Space Station, advancing scientific knowledge and making research breakthroughs that aren’t possible on Earth. \n\nThe space station helps NASA understand and overcome the challenges of human spaceflight, expand commercial opportunities in low Earth orbit, and build on the foundation for long-duration missions to the Moon, as part of the Artemis program, and to Mars. \n \nLearn more about the International Space Station, its research, and crew at: https://www.nasa.gov/station",
-    "date": "2026-09-19",
-    "creator": "NASA",
-    "rights": "Standard YouTube License – Credit: NASA",
-    "language": "en",
-    "subjects": [
-      {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
-      }
-    ],
-    "source": "https://www.youtube.com/watch?v=v03RjDNwG1o",
-    "media": {
-      "ingester": "youtube",
-      "url": "https://www.youtube.com/watch?v=v03RjDNwG1o"
-    }
-  },
-  {
-    "identifier": "youtube-aujP8wuMTMI",
-    "class": "dctype:MovingImage",
-    "title": "NASA’s SpaceX Crew-12 Pre-Departure News Conference (Sept. 16, 2026)",
-    "description": "Tune in as the four members of NASA's SpaceX Crew-12 — NASA astronauts Jessica Meir and Jack Hathaway, ESA (European Space Agency) astronaut Sophie Adenot, and Roscosmos cosmonaut Andrey Fedyaev — join us from orbit to recap their mission ahead of their upcoming return to Earth.\n\nDuring their time aboard the International Space Station, the members of Crew-12 conducted various science experiments and technology demonstrations to benefit life on Earth and in orbit, furthering our journey back to the Moon, to Mars, and beyond.\n\nLearn more about the Crew-12 mission: https://www.nasa.gov/mission/nasas-spacex-crew-12/\nFollow the latest Crew-12 updates: https://www.nasa.gov/blogs/crew-12/\n\nCredit: NASA",
-    "date": "2026-09-16",
-    "creator": "NASA",
-    "rights": "Standard YouTube License – Credit: NASA",
-    "language": "en",
-    "subjects": [
-      {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
-      }
-    ],
-    "source": "https://www.youtube.com/watch?v=aujP8wuMTMI",
-    "media": {
-      "ingester": "youtube",
-      "url": "https://www.youtube.com/watch?v=aujP8wuMTMI"
-    }
-  },
-  {
-    "identifier": "youtube-cCpf0BOjlLE",
-    "class": "dctype:MovingImage",
-    "title": "Progress 96 Cargo Ship Launch",
-    "description": "A spacecraft carrying food, fuel, and supplies is launching to the International Space Station. Watch along with us.\n\nThe unpiloted Progress 96 resupply spacecraft is scheduled to lift off at 9:33 a.m. EDT (1333 UTC) on Wednesday, Sept. 16, on a Soyuz rocket from the Baikonur Cosmodrome in Kazakhstan. After liftoff, Progress 96 will travel to the station, a trip that is scheduled to take two days. Once there, it will dock autonomously to the orbiting laboratory. \n\nFor more than 25 years, people have lived and worked continuously aboard the International Space Station, advancing scientific knowledge and making research breakthroughs that aren’t possible on Earth. \n\nThe space station helps NASA understand and overcome the challenges of human spaceflight, expand commercial opportunities in low Earth orbit, and build on the foundation for long-duration missions to the Moon, as part of the Artemis program, and to Mars. \n \nLearn more about the International Space Station, its research, and crew at: https://www.nasa.gov/station\n\nCredit: NASA",
-    "date": "2026-09-16",
-    "creator": "NASA",
-    "rights": "Standard YouTube License – Credit: NASA",
-    "language": "en",
-    "subjects": [
-      {
-        "label": "Society",
-        "uri": "https://en.wikipedia.org/wiki/Society"
-      }
-    ],
-    "source": "https://www.youtube.com/watch?v=cCpf0BOjlLE",
-    "media": {
-      "ingester": "youtube",
-      "url": "https://www.youtube.com/watch?v=cCpf0BOjlLE"
     }
   }
 ]

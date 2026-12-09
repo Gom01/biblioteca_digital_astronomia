@@ -1,5 +1,61 @@
 [
   {
+    "identifier": "youtube-sdqmf-ZuWJ4",
+    "class": "dctype:MovingImage",
+    "title": "First Images from NASA's Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
+    "description": "We're sharing the first images from our newest space telescope. Come watch with us.\n\nNASA's Nancy Grace Roman Space Telescope lifted off on Aug. 30, 2026, to capture deep, panoramic, never-before-seen views of the universe and explore the mysteries of dark energy, dark matter, and worlds outside our solar system.\n\nWe're releasing Roman's first images during a livestream from the American Geophysical Union (AGU) Annual Meeting in San Francisco.\n\nLearn more about the images (after they're unveiled) at https://www.nasa.gov/RomanFirstImages/.\nLearn more about our Roman Space Telescope at https://www.nasa.gov/roman.",
+    "date_issued": "2026-12-07",
+    "date_created": "2026-12-07",
+    "creator": "NASA",
+    "publisher": "NASA (YouTube)",
+    "publisher_uri": "https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ",
+    "rights": "Standard YouTube License – Credit: NASA",
+    "language": "en",
+    "extent": "0:48:22",
+    "format": "Video (YouTube)",
+    "views": 743629,
+    "likes": 21668,
+    "comments": null,
+    "stats_date": "2026-12-09",
+    "topics": [
+      "https://en.wikipedia.org/wiki/Society"
+    ],
+    "source": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4",
+    "subjects": [],
+    "media": {
+      "ingester": "youtube",
+      "url": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4"
+    }
+  },
+  {
+    "identifier": "youtube-Lbnb_HZP9io",
+    "class": "dctype:MovingImage",
+    "title": "The Europa Concept (Full Documentary)",
+    "description": "What mysteries lie within Jupiter's moon, Europa?\n\nOur Europa Clipper spacecraft is on its way to find out. Europa Clipper lifted off from Earth in 2024 and is scheduled to arrive at the Jupiter system in 2030 — where it will study Europa closely to determine whether it could support life underneath its icy surface. \n\nLearn more about the 30-year journey that led to the launch of NASA's largest planetary mission. Watch The Europa Concept for free on YouTube.\n\nMore info: https://www.nasa.gov/europaconcept/",
+    "date_issued": "2026-12-03",
+    "date_created": null,
+    "creator": "NASA",
+    "publisher": "NASA (YouTube)",
+    "publisher_uri": "https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ",
+    "rights": "Standard YouTube License – Credit: NASA",
+    "language": "en",
+    "extent": "1:02:47",
+    "format": "Video (YouTube)",
+    "views": 1230827,
+    "likes": 18045,
+    "comments": null,
+    "stats_date": "2026-12-09",
+    "topics": [
+      "https://en.wikipedia.org/wiki/Society"
+    ],
+    "source": "https://www.youtube.com/watch?v=Lbnb_HZP9io",
+    "subjects": [],
+    "media": {
+      "ingester": "youtube",
+      "url": "https://www.youtube.com/watch?v=Lbnb_HZP9io"
+    }
+  },
+  {
     "identifier": "youtube-OcSLIfTf4uY",
     "class": "dctype:MovingImage",
     "title": "NASA’s Northrop Grumman Commercial Resupply Services 25 Rendezvous and Capture",
@@ -13,10 +69,10 @@
     "language": "en",
     "extent": "1:51:18",
     "format": "Video (YouTube)",
-    "views": 66430,
-    "likes": 1103,
+    "views": 82358,
+    "likes": 1215,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -41,10 +97,10 @@
     "language": "en",
     "extent": "0:44:33",
     "format": "Video (YouTube)",
-    "views": 95586,
-    "likes": 1582,
-    "comments": 65,
-    "stats_date": "2026-12-02",
+    "views": 102750,
+    "likes": 1627,
+    "comments": 70,
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -69,10 +125,10 @@
     "language": "en",
     "extent": "0:46:31",
     "format": "Video (YouTube)",
-    "views": 69464,
-    "likes": 1139,
+    "views": 71632,
+    "likes": 1158,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -97,10 +153,10 @@
     "language": "en",
     "extent": "0:33:09",
     "format": "Video (YouTube)",
-    "views": 71631,
-    "likes": 1212,
+    "views": 73506,
+    "likes": 1228,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -125,10 +181,10 @@
     "language": "en",
     "extent": "0:02:46",
     "format": "Video (YouTube)",
-    "views": 80495,
-    "likes": 1621,
+    "views": 88632,
+    "likes": 1715,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -143,7 +199,7 @@
     "identifier": "youtube-224QFgY9PTM",
     "class": "dctype:MovingImage",
     "title": "The Europa Concept (Official NASA+ Trailer)",
-    "description": "What mysteries await on Europa?\n\nThis moon of Jupiter has long been thought to potentially hold life beneath its icy surface. A new mission, Europa Clipper, is on its way to look for answers — but getting it there has required relentless innovation and overcoming extraordinary challenges.\n\nThe Europa Concept is coming to YouTube in December. Watch it now on NASA+: https://plus.nasa.gov/video/the-europa-concept/ \nLearn more about this documentary: https://nasa.gov/europaconcept\n\nDownload this video: https://images.nasa.gov/details/The%20Europa%20Concept",
+    "description": "What mysteries await on Europa?\n\nThis moon of Jupiter has long been thought to potentially hold life beneath its icy surface. A new mission, Europa Clipper, is on its way to look for answers — but getting it there has required relentless innovation and overcoming extraordinary challenges.\n\nWatch The Europa Concept on YouTube: https://youtu.be/Lbnb_HZP9io\nLearn more about this documentary: https://nasa.gov/europaconcept\n\nDownload this video: https://images.nasa.gov/details/The%20Europa%20Concept",
     "date_issued": "2026-11-23",
     "date_created": null,
     "creator": "NASA",
@@ -153,10 +209,10 @@
     "language": "en",
     "extent": "0:01:28",
     "format": "Video (YouTube)",
-    "views": 1628373,
-    "likes": 28470,
+    "views": 1750589,
+    "likes": 29926,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -181,10 +237,10 @@
     "language": "en",
     "extent": "0:45:16",
     "format": "Video (YouTube)",
-    "views": 81074,
-    "likes": 1154,
+    "views": 82198,
+    "likes": 1165,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -209,10 +265,10 @@
     "language": "en",
     "extent": "1:01:45",
     "format": "Video (YouTube)",
-    "views": 126947,
-    "likes": 2976,
+    "views": 129217,
+    "likes": 3003,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -237,10 +293,10 @@
     "language": "en",
     "extent": "0:01:04",
     "format": "Video (YouTube)",
-    "views": 93661,
-    "likes": 1941,
+    "views": 97818,
+    "likes": 2003,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -265,10 +321,10 @@
     "language": "en",
     "extent": "0:01:27",
     "format": "Video (YouTube)",
-    "views": 87973,
-    "likes": 1161,
+    "views": 89417,
+    "likes": 1173,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [],
     "source": "https://www.youtube.com/watch?v=eXrd5sNdacA",
     "subjects": [],
@@ -291,10 +347,10 @@
     "language": "en",
     "extent": "1:36:00",
     "format": "Video (YouTube)",
-    "views": 183960,
-    "likes": 3237,
+    "views": 189043,
+    "likes": 3292,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -319,10 +375,10 @@
     "language": "en",
     "extent": "0:01:35",
     "format": "Video (YouTube)",
-    "views": 71196,
-    "likes": 1164,
+    "views": 73209,
+    "likes": 1189,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -347,10 +403,10 @@
     "language": "en",
     "extent": "0:01:04",
     "format": "Video (YouTube)",
-    "views": 79480,
-    "likes": 3554,
+    "views": 90819,
+    "likes": 3812,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Knowledge"
     ],
@@ -375,10 +431,10 @@
     "language": "en",
     "extent": "0:01:05",
     "format": "Video (YouTube)",
-    "views": 467257,
-    "likes": 11369,
+    "views": 476389,
+    "likes": 11438,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [],
     "source": "https://www.youtube.com/watch?v=61S764A-TKo",
     "subjects": [],
@@ -401,10 +457,10 @@
     "language": "en",
     "extent": "9:09:18",
     "format": "Video (YouTube)",
-    "views": 223144,
-    "likes": 3730,
+    "views": 225046,
+    "likes": 3742,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -429,10 +485,10 @@
     "language": "en",
     "extent": "0:33:51",
     "format": "Video (YouTube)",
-    "views": 64679,
-    "likes": 1102,
+    "views": 65035,
+    "likes": 1108,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -457,10 +513,10 @@
     "language": "en",
     "extent": "9:08:26",
     "format": "Video (YouTube)",
-    "views": 263129,
-    "likes": 4691,
+    "views": 264590,
+    "likes": 4703,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -485,10 +541,10 @@
     "language": "en",
     "extent": "2:05:15",
     "format": "Video (YouTube)",
-    "views": 253744,
-    "likes": 4063,
+    "views": 256407,
+    "likes": 4074,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -513,10 +569,10 @@
     "language": "en",
     "extent": "0:28:10",
     "format": "Video (YouTube)",
-    "views": 86864,
-    "likes": 1052,
+    "views": 87394,
+    "likes": 1058,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Politics",
       "https://en.wikipedia.org/wiki/Society"
@@ -542,10 +598,10 @@
     "language": "en",
     "extent": "0:09:18",
     "format": "Video (YouTube)",
-    "views": 1081629,
-    "likes": 12526,
+    "views": 1085195,
+    "likes": 12584,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -570,10 +626,10 @@
     "language": "en",
     "extent": "0:39:56",
     "format": "Video (YouTube)",
-    "views": 97373,
-    "likes": 1007,
+    "views": 97557,
+    "likes": 1008,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -598,10 +654,10 @@
     "language": "en",
     "extent": "1:42:26",
     "format": "Video (YouTube)",
-    "views": 129091,
-    "likes": 2005,
+    "views": 129287,
+    "likes": 2006,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -626,10 +682,10 @@
     "language": "en",
     "extent": "0:20:15",
     "format": "Video (YouTube)",
-    "views": 702963,
-    "likes": 12130,
+    "views": 704261,
+    "likes": 12148,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Knowledge"
     ],
@@ -654,10 +710,10 @@
     "language": "en",
     "extent": "0:49:17",
     "format": "Video (YouTube)",
-    "views": 172459,
+    "views": 172735,
     "likes": 2391,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -682,10 +738,10 @@
     "language": "en",
     "extent": "0:42:07",
     "format": "Video (YouTube)",
-    "views": 118048,
-    "likes": 1458,
+    "views": 118126,
+    "likes": 1462,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -710,10 +766,10 @@
     "language": "en",
     "extent": "2:19:07",
     "format": "Video (YouTube)",
-    "views": 518920,
-    "likes": 7659,
+    "views": 519670,
+    "likes": 7660,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -738,10 +794,10 @@
     "language": "en",
     "extent": "0:45:14",
     "format": "Video (YouTube)",
-    "views": 217554,
-    "likes": 2296,
+    "views": 217693,
+    "likes": 2299,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -766,10 +822,10 @@
     "language": "en",
     "extent": "0:38:44",
     "format": "Video (YouTube)",
-    "views": 124062,
-    "likes": 1588,
+    "views": 124202,
+    "likes": 1593,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -794,10 +850,10 @@
     "language": "en",
     "extent": "0:00:39",
     "format": "Video (YouTube)",
-    "views": 68253,
-    "likes": 1236,
+    "views": 72488,
+    "likes": 1271,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Sport"
     ],
@@ -822,10 +878,10 @@
     "language": "en",
     "extent": "0:12:07",
     "format": "Video (YouTube)",
-    "views": 111714,
-    "likes": 1833,
+    "views": 111782,
+    "likes": 1836,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -850,10 +906,10 @@
     "language": "en",
     "extent": "4:32:18",
     "format": "Video (YouTube)",
-    "views": 344195,
-    "likes": 4490,
+    "views": 344616,
+    "likes": 4492,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -878,10 +934,10 @@
     "language": "en",
     "extent": "0:50:43",
     "format": "Video (YouTube)",
-    "views": 80474,
-    "likes": 583,
+    "views": 80557,
+    "likes": 588,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Politics",
       "https://en.wikipedia.org/wiki/Society"
@@ -907,10 +963,10 @@
     "language": "en",
     "extent": "2:23:32",
     "format": "Video (YouTube)",
-    "views": 659636,
-    "likes": 9215,
+    "views": 661282,
+    "likes": 9220,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -935,10 +991,10 @@
     "language": "en",
     "extent": "0:56:30",
     "format": "Video (YouTube)",
-    "views": 89618,
-    "likes": 1005,
+    "views": 89668,
+    "likes": 1009,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Politics",
       "https://en.wikipedia.org/wiki/Society"
@@ -964,10 +1020,10 @@
     "language": "en",
     "extent": "0:01:02",
     "format": "Video (YouTube)",
-    "views": 109196,
+    "views": 109869,
     "likes": 1347,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -992,10 +1048,10 @@
     "language": "en",
     "extent": "1:00:11",
     "format": "Video (YouTube)",
-    "views": 104146,
-    "likes": 1525,
+    "views": 104223,
+    "likes": 1526,
     "comments": null,
-    "stats_date": "2026-12-02",
+    "stats_date": "2026-12-09",
     "topics": [
       "https://en.wikipedia.org/wiki/Society"
     ],
@@ -1004,90 +1060,6 @@
     "media": {
       "ingester": "youtube",
       "url": "https://www.youtube.com/watch?v=j9epFget1W8"
-    }
-  },
-  {
-    "identifier": "youtube-v03RjDNwG1o",
-    "class": "dctype:MovingImage",
-    "title": "Progress 96 Cargo Ship Docking",
-    "description": "Watch live as the unpiloted Progress 96 resupply spacecraft docks autonomously to the International Space Station. Docking is set to happen around 9:46 a.m. EDT (1346 UTC).\n\nProgress 96 began its three-day journey to the Space Station on Wednesday, Sept. 16, when it lifted off aboard a Soyuz rocket from the Baikonur Cosmodrome in Kazakhstan. The spacecraft will remain docked for about five months before departing for a reentry into Earth's atmosphere to dispose of trash loaded by the space station crew.\n\nFor more than 25 years, people have lived and worked continuously aboard the International Space Station, advancing scientific knowledge and making research breakthroughs that aren’t possible on Earth. \n\nThe space station helps NASA understand and overcome the challenges of human spaceflight, expand commercial opportunities in low Earth orbit, and build on the foundation for long-duration missions to the Moon, as part of the Artemis program, and to Mars. \n \nLearn more about the International Space Station, its research, and crew at: https://www.nasa.gov/station",
-    "date_issued": "2026-09-19",
-    "date_created": "2026-09-19",
-    "creator": "NASA",
-    "publisher": "NASA (YouTube)",
-    "publisher_uri": "https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ",
-    "rights": "Standard YouTube License – Credit: NASA",
-    "language": "en",
-    "extent": "0:52:21",
-    "format": "Video (YouTube)",
-    "views": 256197,
-    "likes": 1968,
-    "comments": null,
-    "stats_date": "2026-12-02",
-    "topics": [
-      "https://en.wikipedia.org/wiki/Society"
-    ],
-    "source": "https://www.youtube.com/watch?v=v03RjDNwG1o",
-    "subjects": [],
-    "media": {
-      "ingester": "youtube",
-      "url": "https://www.youtube.com/watch?v=v03RjDNwG1o"
-    }
-  },
-  {
-    "identifier": "youtube-aujP8wuMTMI",
-    "class": "dctype:MovingImage",
-    "title": "NASA’s SpaceX Crew-12 Pre-Departure News Conference (Sept. 16, 2026)",
-    "description": "Tune in as the four members of NASA's SpaceX Crew-12 — NASA astronauts Jessica Meir and Jack Hathaway, ESA (European Space Agency) astronaut Sophie Adenot, and Roscosmos cosmonaut Andrey Fedyaev — join us from orbit to recap their mission ahead of their upcoming return to Earth.\n\nDuring their time aboard the International Space Station, the members of Crew-12 conducted various science experiments and technology demonstrations to benefit life on Earth and in orbit, furthering our journey back to the Moon, to Mars, and beyond.\n\nLearn more about the Crew-12 mission: https://www.nasa.gov/mission/nasas-spacex-crew-12/\nFollow the latest Crew-12 updates: https://www.nasa.gov/blogs/crew-12/\n\nCredit: NASA",
-    "date_issued": "2026-09-16",
-    "date_created": "2026-09-16",
-    "creator": "NASA",
-    "publisher": "NASA (YouTube)",
-    "publisher_uri": "https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ",
-    "rights": "Standard YouTube License – Credit: NASA",
-    "language": "en",
-    "extent": "0:30:40",
-    "format": "Video (YouTube)",
-    "views": 105449,
-    "likes": 1526,
-    "comments": null,
-    "stats_date": "2026-12-02",
-    "topics": [
-      "https://en.wikipedia.org/wiki/Society"
-    ],
-    "source": "https://www.youtube.com/watch?v=aujP8wuMTMI",
-    "subjects": [],
-    "media": {
-      "ingester": "youtube",
-      "url": "https://www.youtube.com/watch?v=aujP8wuMTMI"
-    }
-  },
-  {
-    "identifier": "youtube-cCpf0BOjlLE",
-    "class": "dctype:MovingImage",
-    "title": "Progress 96 Cargo Ship Launch",
-    "description": "A spacecraft carrying food, fuel, and supplies is launching to the International Space Station. Watch along with us.\n\nThe unpiloted Progress 96 resupply spacecraft is scheduled to lift off at 9:33 a.m. EDT (1333 UTC) on Wednesday, Sept. 16, on a Soyuz rocket from the Baikonur Cosmodrome in Kazakhstan. After liftoff, Progress 96 will travel to the station, a trip that is scheduled to take two days. Once there, it will dock autonomously to the orbiting laboratory. \n\nFor more than 25 years, people have lived and worked continuously aboard the International Space Station, advancing scientific knowledge and making research breakthroughs that aren’t possible on Earth. \n\nThe space station helps NASA understand and overcome the challenges of human spaceflight, expand commercial opportunities in low Earth orbit, and build on the foundation for long-duration missions to the Moon, as part of the Artemis program, and to Mars. \n \nLearn more about the International Space Station, its research, and crew at: https://www.nasa.gov/station\n\nCredit: NASA",
-    "date_issued": "2026-09-16",
-    "date_created": "2026-09-16",
-    "creator": "NASA",
-    "publisher": "NASA (YouTube)",
-    "publisher_uri": "https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ",
-    "rights": "Standard YouTube License – Credit: NASA",
-    "language": "en",
-    "extent": "0:32:00",
-    "format": "Video (YouTube)",
-    "views": 137998,
-    "likes": 2582,
-    "comments": null,
-    "stats_date": "2026-12-02",
-    "topics": [
-      "https://en.wikipedia.org/wiki/Society"
-    ],
-    "source": "https://www.youtube.com/watch?v=cCpf0BOjlLE",
-    "subjects": [],
-    "media": {
-      "ingester": "youtube",
-      "url": "https://www.youtube.com/watch?v=cCpf0BOjlLE"
     }
   }
 ]
