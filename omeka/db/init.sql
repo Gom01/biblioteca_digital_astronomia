@@ -1,7 +1,7 @@
 /*M!999999\- enable the sandbox mode */ 
 -- MariaDB dump 10.19  Distrib 10.11.20-MariaDB, for debian-linux-gnu (x86_64)
 --
--- Host: localhost    Database: omeka
+-- Host: localhost    Database: omeka_export
 -- ------------------------------------------------------
 -- Server version	10.11.20-MariaDB-ubu2204
 
@@ -44,7 +44,7 @@ CREATE TABLE `api_key` (
 LOCK TABLES `api_key` WRITE;
 /*!40000 ALTER TABLE `api_key` DISABLE KEYS */;
 INSERT INTO `api_key` VALUES
-('VVnUxUBYBaZJg5G4wpr9ZgZKPhAgFXdS',1,'admin','$2y$10$Gn4iap7PUW9jkIO332FT2uR8NPqdhcK5arbxfyZaelvfxlT2uOt3S','¬\0','2026-12-09 17:55:15','2026-12-09 16:13:23');
+('VVnUxUBYBaZJg5G4wpr9ZgZKPhAgFXdS',1,'admin','$2y$10$Gn4iap7PUW9jkIO332FT2uR8NPqdhcK5arbxfyZaelvfxlT2uOt3S','¬\0','2026-12-15 15:29:41','2026-12-09 16:13:23');
 /*!40000 ALTER TABLE `api_key` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -67,7 +67,7 @@ CREATE TABLE `asset` (
   UNIQUE KEY `UNIQ_2AF5A5C5CC5DB90` (`storage_id`),
   KEY `IDX_2AF5A5C7E3C61F9` (`owner_id`),
   CONSTRAINT `FK_2AF5A5C7E3C61F9` FOREIGN KEY (`owner_id`) REFERENCES `user` (`id`) ON DELETE SET NULL
-) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -110,7 +110,7 @@ CREATE TABLE `faceted_browse_category` (
   CONSTRAINT `FK_3AFD1257E3C61F9` FOREIGN KEY (`owner_id`) REFERENCES `user` (`id`) ON DELETE SET NULL,
   CONSTRAINT `FK_3AFD125C4663E4` FOREIGN KEY (`page_id`) REFERENCES `faceted_browse_page` (`id`) ON DELETE CASCADE,
   CONSTRAINT `FK_3AFD125F6BD1646` FOREIGN KEY (`site_id`) REFERENCES `site` (`id`) ON DELETE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -120,7 +120,7 @@ CREATE TABLE `faceted_browse_category` (
 LOCK TABLES `faceted_browse_category` WRITE;
 /*!40000 ALTER TABLE `faceted_browse_category` DISABLE KEYS */;
 INSERT INTO `faceted_browse_category` VALUES
-(1,1,1,1,'2026-12-09 17:21:25','2026-12-09 17:55:15','All resources','','title','asc','Write some words in the search box, or click on a type, a collection, a subject or a month. You can use several filters at the same time.','How to search','and',1);
+(1,1,1,1,'2026-12-09 17:21:25','2026-12-15 15:29:41','All resources','','title','asc','Write some words in the search box, or click on a type, a collection, a subject or a month. You can use several filters at the same time.','How to search','and',1);
 /*!40000 ALTER TABLE `faceted_browse_category` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -142,7 +142,7 @@ CREATE TABLE `faceted_browse_column` (
   PRIMARY KEY (`id`),
   KEY `IDX_81AF52F612469DE2` (`category_id`),
   CONSTRAINT `FK_81AF52F612469DE2` FOREIGN KEY (`category_id`) REFERENCES `faceted_browse_category` (`id`) ON DELETE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -175,7 +175,7 @@ CREATE TABLE `faceted_browse_facet` (
   PRIMARY KEY (`id`),
   KEY `IDX_13E44E7312469DE2` (`category_id`),
   CONSTRAINT `FK_13E44E7312469DE2` FOREIGN KEY (`category_id`) REFERENCES `faceted_browse_category` (`id`) ON DELETE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -188,8 +188,8 @@ INSERT INTO `faceted_browse_facet` VALUES
 (1,1,'Search','full_text','[]',1),
 (2,1,'Type','resource_class','{\"select_type\":\"single_list\",\"class_ids\":[33,34,31]}',2),
 (3,1,'Collection','item_set','{\"select_type\":\"single_list\",\"item_set_ids\":[1,2,3]}',3),
-(4,1,'Subject (UAT)','value','{\"property_id\":3,\"query_type\":\"eq\",\"select_type\":\"multiple_list\",\"truncate_values\":\"15\",\"values\":\"Solar system\\nMars\\nThe Moon\\nThe Sun\\nMilky Way Galaxy\\nInternational Space Station\\nJames Webb Space Telescope\\nHubble Space Telescope\\nNebulae\\nSpace research\\nThermosphere\\nSolar storm\\nAsteroids\\nEarth (planet)\\nLunar surface\\nStar formation\\nSpace telescopes\\nAndromeda Galaxy\\nStar clusters\\nJupiter\\nPlanetary science\\nInterstellar dust\\nEuropa\\nMicrogravity\\nObservatories\\nGravitational lensing\\nSpiral galaxies\\nNeutron stars\\nSpectroscopy\\nField of view\\nChemical abundances\\nSpace weather\\nSaturn\\nMeteors\\nVolcanoes\\nCalibration\\nUpper atmosphere\\nExoplanets\\nGamma-ray bursts\\nMartian satellites\\nLunar science\\nMagnetic fields\\nInterstellar filaments\\nVenus\\nDark energy\\nCarbon dioxide\\nRegolith\\nInterstellar clouds\\nCosmic rays\\nGalaxy clusters\\nGround telescopes\\nLarge Magellanic Cloud\\nGlobular star clusters\\nSolar wind\\nSurveys\\nMeteor showers\\nOcean tides\\nGravitational waves\\nSupermassive black holes\\nVernal equinox\\nAstrobiology\\nAstronomical techniques\\nDense interstellar clouds\\nApex\\nSpiral arms\\nStellar winds\\nInterstellar medium\\nOrbiters\\nPlanet formation\\nGalactic center\\nExtrasolar rocky planets\\nHeliophysics\\nSolstice\\nConstellations\\nSupernova remnants\\nMolecular clouds\\nLibration\\nCraters\\nStar forming regions\\nStellar populations\\nSurface composition\\nEquinox\\nDetection\\nAstronomical instrumentation\\nWhite dwarf stars\\nOpposition\\nReflection nebulae\\nAstrophotography\\nBinoculars\\nBlack holes\\nAperture\\nWater vapor\\nMercury (planet)\\nMassive stars\\nOccultation\\nDark interstellar clouds\\nDark matter\\nRovers\\nNear-Earth objects\\nTermination shock\\nAzimuth\\nEmission nebulae\\nHerbig-Haro objects\\nRed giant stars\\nActive galactic nuclei\\nGalaxy pairs\\nType Ia supernovae\\nHabitable zone\\nSmall Magellanic Cloud\\nOptical telescopes\\nSolar flares\\nAstronomical methods\\nLight pollution\\nGravitational microlensing\\nAmateur astronomers\\nEcliptic longitude\\nRight ascension\\nPosition angle\\nPulsars\\nGaia\\nGalactic bulge\\nGalaxy evolution\\nZenith\\nGeneral relativity\\nGravitational wave sources\\nAstrophysicists\\nPlanetary mineralogy\\nSolar radiation\\nStratosphere\\nDwarf galaxies\\nComets\\nX-ray telescopes\\nActive galaxies\\nX-ray astronomy\\nMass spectrometry\\nSolar system terrestrial planets\\nStellar jets\\nAmateur astronomy\\nSolar activity\\nGamma-rays\\nMagnitude\\nIonization\\nAccretion\\nRedshifted\\nTrojan asteroids\\nAtmospheric dynamics\\nSolar eclipses\\nSolar physics\\nSolar corona\\nLunar eclipses\\nConjunction\\nLight year\\nElliptical orbits\\nEnceladus\\nZodiacal cloud\\nEclipses\\nAsteroid belt\\nInterstellar magnetic fields\\nLanders\\nInterstellar medium wind\\nFast solar wind\\nSlow solar wind\\nPlanetary nebulae\\nAsteroseismology\\nLarge-scale structure of the universe\\nInteracting galaxies\\nGalactic archaeology\\nCompanion galaxies\\nDirect imaging\\nSolar analogs\\nStellar distance\\nRR Lyrae variable stars\\nStellar evolution\\nStellar activity\\nWinter solstice\\nApparent magnitude\\nLimiting magnitude\\nNight vision\\nLIGO\\nSurface processes\\nBarred spiral galaxies\\nCircular orbits\\nDust composition\\nGamma-ray sources\\nAsteroid satellites\\nBrown dwarfs\\nCommon envelope evolution\\nStellar mergers\\nStarburst galaxies\\nSpace observatories\\nElliptical galaxies\\nSolar granules\\nPlate tectonics\\nTectonics\\nOptical bursts\\nX-ray point sources\\nMagnetotail\\nChlorofluorocarbons\\nPolar vortex\\nOzone layer\\nFireballs\\nCircumgalactic medium\\nIntergalactic medium\\nPlanetary alignment\\nSolar system gas giant planets\\nHeliosphere\\nStellar feedback\\nFree floating planets\\nDynamical evolution\\nGalaxy mergers\\nTheoretical models\\nMagellanic Clouds\\nCosmological models\\nSecondary mirror\\nReionization\\nPhotometer\\nRadio telescopes\\nBiosignatures\\nRadio transient sources\\nNitrous oxide\\nMultiple stars\\nPhotometry\\nLow mass stars\\nLightning\\nPopulation III stars\\nAperture synthesis\\nBrightness temperature\\nHubble constant\\nExobiology\\nX-ray binary stars\\nLine positions\\nExoplanet detection methods\\nVery Large Telescope\\nHot Jupiters\\nCore-collapse supernovae\\nGeological processes\\nCompanion stars\\nTrans-Neptunian objects\\nEarly universe\\nAlgorithms\\nMethane\\nAtmospheric structure\\nSolar system planets\\nInfrared telescopes\\nPrimary mirror\\nExoplanet atmospheres\\nStellar surfaces\\nGravitational interaction\\nDwarf irregular galaxies\\nSpace plasmas\\nTransits\\nSolar prominences\\nDark adaption\\nSaros cycle\\nGalactic cosmic rays\\nMetallicity\\nSolar interior\\nSolar surface\\nMeridian\\nO stars\\nMolecular gas\\nPerigee\\nNeptune\\nTriton\\nCelestial mechanics\\nSupernovae\\nLocal Group\\nSpace debris\\nNoctilucent clouds\\nProplyds\\nDwarf stars\\nGalilean satellites\\nGanymede\\nCallisto\\nLunar maria\\nSurface gravity\\nSpokes\\nAuroral oval\\nH II regions\\nLunar phase\\nTides\\nSunspots\\nAnalemma\\nOblateness\\nInterplanetary dust\\nTriangulum Galaxy\\nVariable stars\\nNuclear fusion\\nPluto\\nGalaxy collisions\"}',4),
-(5,1,'Month','value','{\"property_id\":7,\"query_type\":\"in\",\"select_type\":\"single_list\",\"truncate_values\":\"\",\"values\":\"2026-12\\n2026-11\\n2026-10\\n2026-09\\n2026-08\"}',5);
+(4,1,'Subject (UAT)','value','{\"property_id\":3,\"query_type\":\"eq\",\"select_type\":\"multiple_list\",\"truncate_values\":\"15\",\"values\":\"Mars\\nThe Sun\\nMilky Way Galaxy\\nThe Moon\\nInternational Space Station\\nJames Webb Space Telescope\\nAsteroids\\nHubble Space Telescope\\nStar formation\\nNebulae\\nSolar system\\nSpace research\\nEarth (planet)\\nLunar surface\\nJupiter\\nSpace telescopes\\nSpace probes\\nInterstellar dust\\nAndromeda Galaxy\\nMicrogravity\\nGravitational lensing\\nNeutron stars\\nVolcanoes\\nEuropa\\nMagnetic fields\\nGamma-ray bursts\\nField of view\\nSpace weather\\nExoplanets\\nSaturn\\nStar clusters\\nInterstellar filaments\\nDark energy\\nGalactic center\\nMartian satellites\\nRegolith\\nDetection\\nSupermassive black holes\\nSpectroscopy\\nChemical abundances\\nUpper atmosphere\\nInterstellar clouds\\nHeliophysics\\nDark interstellar clouds\\nCarbon dioxide\\nGalaxy clusters\\nLarge Magellanic Cloud\\nThermosphere\\nSolar wind\\nMeteor showers\\nOcean tides\\nVernal equinox\\nWhite dwarf stars\\nObservatories\\nMeteors\\nSpiral arms\\nStellar winds\\nVenus\\nDense interstellar clouds\\nAzimuth\\nCalibration\\nInterstellar medium\\nOrbiters\\nPlanet formation\\nGround telescopes\\nExtrasolar rocky planets\\nGlobular star clusters\\nSurveys\\nConstellations\\nGravitational waves\\nSupernova remnants\\nMolecular clouds\\nLibration\\nAstrobiology\\nCraters\\nStar forming regions\\nAstronomical techniques\\nStellar populations\\nSurface composition\\nEnceladus\\nMagnitude\\nAstronomical instrumentation\\nOpposition\\nReflection nebulae\\nAstrophotography\\nIonization\\nAccretion\\nAperture\\nMercury (planet)\\nMassive stars\\nOccultation\\nDark matter\\nPlanetary science\\nRovers\\nNear-Earth objects\\nInterstellar magnetic fields\\nHeliosphere\\nAtmospheric clouds\\nBrown dwarfs\\nVery Large Telescope\\nDynamical evolution\\nTermination shock\\nCosmic rays\\nEmission nebulae\\nHerbig-Haro objects\\nRed giant stars\\nActive galactic nuclei\\nGalaxy pairs\\nSpiral galaxies\\nType Ia supernovae\\nHabitable zone\\nSmall Magellanic Cloud\\nOptical telescopes\\nSolar flares\\nTides\\nLight pollution\\nGravitational microlensing\\nAmateur astronomers\\nEcliptic longitude\\nRight ascension\\nPosition angle\\nPulsars\\nGalactic bulge\\nGalaxy evolution\\nZenith\\nGravitational wave sources\\nSolar system gas giant planets\\nMagnetotail\\nDwarf galaxies\\nComets\\nX-ray telescopes\\nActive galaxies\\nX-ray astronomy\\nSolar storm\\nGlaciers\\nMass spectrometry\\nStellar jets\\nAmateur astronomy\\nBinoculars\\nSolar activity\\nBlack holes\\nSolstice\\nRedshifted\\nLight year\\nElliptical orbits\\nZodiacal cloud\\nEvaporating gaseous globules\\nInfrared astronomy\\nPre-biotic astrochemistry\\nMeteorites\\nHydrosphere\\nAsteroid belt\\nLanders\\nInterstellar medium wind\\nFast solar wind\\nSlow solar wind\\nPlanetary nebulae\\nAsteroseismology\\nLarge-scale structure of the universe\\nInteracting galaxies\\nGalactic archaeology\\nCompanion galaxies\\nDirect imaging\\nSolar analogs\\nStellar distance\\nRR Lyrae variable stars\\nStellar evolution\\nStellar activity\\nWinter solstice\\nLimiting magnitude\\nNight vision\\nLIGO\\nSurface processes\\nBarred spiral galaxies\\nCircular orbits\\nDust composition\\nGamma-ray sources\\nAsteroid satellites\\nGaia\\nCommon envelope evolution\\nStellar mergers\\nStarburst galaxies\\nElliptical galaxies\\nAstrophysicists\\nRadial velocity\\nClose binary stars\\nDoppler shift\\nSolar granules\\nPlanetary mineralogy\\nPlate tectonics\\nOptical bursts\\nX-ray point sources\\nFireballs\\nCircumgalactic medium\\nIntergalactic medium\\nPlanetary alignment\\nStellar feedback\\nFree floating planets\\nGalaxy mergers\\nCosmology\\nTheoretical models\\nMagellanic Clouds\\nAtmospheric circulation\\nAstronomical methods\\nCosmological models\\nSecondary mirror\\nReionization\\nPhotometer\\nRadio telescopes\\nBiosignatures\\nRadio transient sources\\nNitrous oxide\\nMultiple stars\\nPhotometry\\nLow mass stars\\nStratosphere\\nLightning\\nPopulation III stars\\nKuiper belt\\nSolar system terrestrial planets\\nAperture synthesis\\nSolar radiation\\nBrightness temperature\\nHubble constant\\nX-ray binary stars\\nLine positions\\nTrojan asteroids\\nExoplanet detection methods\\nHot Jupiters\\nCore-collapse supernovae\\nGeological processes\\nCompanion stars\\nTrans-Neptunian objects\\nEarly universe\\nAlgorithms\\nMethane\\nAtmospheric structure\\nSolar system planets\\nAtmospheric dynamics\\nLunar science\\nInfrared telescopes\\nPrimary mirror\\nExoplanet atmospheres\\nStellar surfaces\\nGravitational interaction\\nDwarf irregular galaxies\\nSpace plasmas\\nGamma-ray observatories\\nMeteor streams\\nPerihelion\\nRadio sources\\nMeridian\\nO stars\\nConjunction\\nMolecular gas\\nPerigee\\nNeptune\\nTriton\\nCelestial mechanics\\nSupernovae\\nSpace debris\\nProplyds\\nDwarf stars\\nGanymede\\nCallisto\\nLunar maria\\nSurface gravity\\nSpokes\\nAuroral oval\\nH II regions\\nLunar phase\\nSunspots\\nAnalemma\\nOblateness\\nEquinox\\nTriangulum Galaxy\\nVariable stars\\nNuclear fusion\"}',5),
+(5,1,'Month','value','{\"property_id\":7,\"query_type\":\"in\",\"select_type\":\"single_list\",\"truncate_values\":\"\",\"values\":\"2026-12\\n2026-11\\n2026-10\\n2026-09\\n2026-08\"}',6);
 /*!40000 ALTER TABLE `faceted_browse_facet` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -214,7 +214,7 @@ CREATE TABLE `faceted_browse_page` (
   KEY `IDX_96A2980DF6BD1646` (`site_id`),
   CONSTRAINT `FK_96A2980D7E3C61F9` FOREIGN KEY (`owner_id`) REFERENCES `user` (`id`) ON DELETE SET NULL,
   CONSTRAINT `FK_96A2980DF6BD1646` FOREIGN KEY (`site_id`) REFERENCES `site` (`id`) ON DELETE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -582,7 +582,7 @@ CREATE TABLE `property` (
   KEY `IDX_8BF21CDEAD0E05F6` (`vocabulary_id`),
   CONSTRAINT `FK_8BF21CDE7E3C61F9` FOREIGN KEY (`owner_id`) REFERENCES `user` (`id`) ON DELETE SET NULL,
   CONSTRAINT `FK_8BF21CDEAD0E05F6` FOREIGN KEY (`vocabulary_id`) REFERENCES `vocabulary` (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=185 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -808,7 +808,7 @@ CREATE TABLE `resource` (
   CONSTRAINT `FK_BC91F416448CC1BD` FOREIGN KEY (`resource_class_id`) REFERENCES `resource_class` (`id`) ON DELETE SET NULL,
   CONSTRAINT `FK_BC91F4167E3C61F9` FOREIGN KEY (`owner_id`) REFERENCES `user` (`id`) ON DELETE SET NULL,
   CONSTRAINT `FK_BC91F416FDFF2E92` FOREIGN KEY (`thumbnail_id`) REFERENCES `asset` (`id`) ON DELETE SET NULL
-) ENGINE=InnoDB AUTO_INCREMENT=600 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -844,7 +844,7 @@ CREATE TABLE `resource_class` (
   KEY `IDX_C6F063ADAD0E05F6` (`vocabulary_id`),
   CONSTRAINT `FK_C6F063AD7E3C61F9` FOREIGN KEY (`owner_id`) REFERENCES `user` (`id`) ON DELETE SET NULL,
   CONSTRAINT `FK_C6F063ADAD0E05F6` FOREIGN KEY (`vocabulary_id`) REFERENCES `vocabulary` (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=106 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -986,7 +986,7 @@ CREATE TABLE `resource_template` (
   CONSTRAINT `FK_39ECD52E724734A3` FOREIGN KEY (`title_property_id`) REFERENCES `property` (`id`) ON DELETE SET NULL,
   CONSTRAINT `FK_39ECD52E7E3C61F9` FOREIGN KEY (`owner_id`) REFERENCES `user` (`id`) ON DELETE SET NULL,
   CONSTRAINT `FK_39ECD52EB84E0D1D` FOREIGN KEY (`description_property_id`) REFERENCES `property` (`id`) ON DELETE SET NULL
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -1026,7 +1026,7 @@ CREATE TABLE `resource_template_property` (
   KEY `IDX_4689E2F1549213EC` (`property_id`),
   CONSTRAINT `FK_4689E2F116131EA` FOREIGN KEY (`resource_template_id`) REFERENCES `resource_template` (`id`),
   CONSTRAINT `FK_4689E2F1549213EC` FOREIGN KEY (`property_id`) REFERENCES `property` (`id`) ON DELETE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=49 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -1155,7 +1155,7 @@ CREATE TABLE `site` (
   CONSTRAINT `FK_694309E4571EDDA` FOREIGN KEY (`homepage_id`) REFERENCES `site_page` (`id`) ON DELETE SET NULL,
   CONSTRAINT `FK_694309E47E3C61F9` FOREIGN KEY (`owner_id`) REFERENCES `user` (`id`) ON DELETE SET NULL,
   CONSTRAINT `FK_694309E4FDFF2E92` FOREIGN KEY (`thumbnail_id`) REFERENCES `asset` (`id`) ON DELETE SET NULL
-) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -1165,7 +1165,7 @@ CREATE TABLE `site` (
 LOCK TABLES `site` WRITE;
 /*!40000 ALTER TABLE `site` DISABLE KEYS */;
 INSERT INTO `site` VALUES
-(1,NULL,2,1,'astronomia','foundation','Astronomy Digital Library','A free library about astronomy, with space pictures, articles and videos from NASA in one place.','[{\"type\":\"page\",\"data\":{\"label\":\"Home\",\"id\":2,\"is_public\":true},\"links\":[]},{\"type\":\"browse\",\"data\":{\"label\":\"Browse\",\"query\":\"\"},\"links\":[]},{\"type\":\"facetedBrowse\",\"data\":{\"label\":\"Search\",\"page_id\":1},\"links\":[]},{\"type\":\"browseItemSets\",\"data\":{\"label\":\"Collections\",\"query\":\"\"},\"links\":[]},{\"type\":\"page\",\"data\":{\"label\":\"About\",\"id\":3,\"is_public\":true},\"links\":[]},{\"type\":\"page\",\"data\":{\"label\":\"Tutorial\",\"id\":4,\"is_public\":true},\"links\":[]}]','[]','2026-12-09 16:09:47','2026-12-09 19:12:32',1,1);
+(1,NULL,2,1,'astronomia','foundation','Astronomy Digital Library','A free library about astronomy, with space pictures, articles and videos from NASA in one place.','[{\"type\":\"page\",\"data\":{\"label\":\"Home\",\"id\":2,\"is_public\":true},\"links\":[]},{\"type\":\"browse\",\"data\":{\"label\":\"Browse\",\"query\":\"\"},\"links\":[]},{\"type\":\"facetedBrowse\",\"data\":{\"label\":\"Search\",\"page_id\":\"1\"},\"links\":[]},{\"type\":\"browseItemSets\",\"data\":{\"label\":\"Collections\",\"query\":\"\"},\"links\":[]},{\"type\":\"page\",\"data\":{\"label\":\"About\",\"id\":3,\"is_public\":true},\"links\":[]},{\"type\":\"page\",\"data\":{\"label\":\"Tutorial\",\"id\":4,\"is_public\":true},\"links\":[]},{\"type\":\"url\",\"data\":{\"label\":\"Curators access\",\"url\":\"\\/login\",\"target_blank\":\"0\"},\"links\":[]}]','[]','2026-12-09 16:09:47','2026-12-15 16:12:52',1,1);
 /*!40000 ALTER TABLE `site` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -1222,7 +1222,7 @@ CREATE TABLE `site_item_set` (
   KEY `position` (`position`),
   CONSTRAINT `FK_D4CE134960278D7` FOREIGN KEY (`item_set_id`) REFERENCES `item_set` (`id`) ON DELETE CASCADE,
   CONSTRAINT `FK_D4CE134F6BD1646` FOREIGN KEY (`site_id`) REFERENCES `site` (`id`) ON DELETE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -1260,7 +1260,7 @@ CREATE TABLE `site_page` (
   KEY `is_public` (`is_public`),
   KEY `IDX_2F900BD9F6BD1646` (`site_id`),
   CONSTRAINT `FK_2F900BD9F6BD1646` FOREIGN KEY (`site_id`) REFERENCES `site` (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -1270,7 +1270,7 @@ CREATE TABLE `site_page` (
 LOCK TABLES `site_page` WRITE;
 /*!40000 ALTER TABLE `site_page` DISABLE KEYS */;
 INSERT INTO `site_page` VALUES
-(2,1,'home','Welcome',1,'','{\"grid_columns\":\"12\",\"template_name\":\"\",\"class\":\"\",\"grid_column_gap\":\"10\",\"grid_row_gap\":\"10\"}','2026-12-09 16:43:08','2026-12-09 19:03:15'),
+(2,1,'home','Welcome',1,'','{\"grid_columns\":\"12\",\"template_name\":\"\",\"class\":\"\",\"grid_column_gap\":\"10\",\"grid_row_gap\":\"10\"}','2026-12-09 16:43:08','2026-12-15 16:31:19'),
 (3,1,'about','About',1,'','{\"grid_columns\":\"12\",\"template_name\":\"\",\"class\":\"\",\"grid_column_gap\":\"10\",\"grid_row_gap\":\"10\"}','2026-12-09 17:21:25','2026-12-09 19:14:58'),
 (4,1,'tutorial','Tutorial',1,'','{\"grid_columns\":\"12\",\"template_name\":\"\",\"class\":\"\",\"grid_column_gap\":\"10\",\"grid_row_gap\":\"10\"}','2026-12-09 17:21:25','2026-12-09 19:17:36');
 /*!40000 ALTER TABLE `site_page` ENABLE KEYS */;
@@ -1294,7 +1294,7 @@ CREATE TABLE `site_page_block` (
   KEY `IDX_C593E731C4663E4` (`page_id`),
   KEY `page_position` (`page_id`,`position`),
   CONSTRAINT `FK_C593E731C4663E4` FOREIGN KEY (`page_id`) REFERENCES `site_page` (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=11 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -1332,7 +1332,7 @@ CREATE TABLE `site_permission` (
   KEY `IDX_C0401D6FA76ED395` (`user_id`),
   CONSTRAINT `FK_C0401D6FA76ED395` FOREIGN KEY (`user_id`) REFERENCES `user` (`id`) ON DELETE CASCADE,
   CONSTRAINT `FK_C0401D6FF6BD1646` FOREIGN KEY (`site_id`) REFERENCES `site` (`id`) ON DELETE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -1342,7 +1342,9 @@ CREATE TABLE `site_permission` (
 LOCK TABLES `site_permission` WRITE;
 /*!40000 ALTER TABLE `site_permission` DISABLE KEYS */;
 INSERT INTO `site_permission` VALUES
-(1,1,1,'admin');
+(1,1,1,'admin'),
+(2,1,2,'viewer'),
+(3,1,3,'editor');
 /*!40000 ALTER TABLE `site_permission` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -1375,7 +1377,7 @@ INSERT INTO `site_setting` VALUES
 ('browse_body_property_term',1,'\"dcterms:description\"'),
 ('browse_defaults_public_items',1,'{\"sort_by\":\"created\",\"sort_order\":\"desc\"}'),
 ('browse_heading_property_term',1,'\"\"'),
-('css_editor_css',1,'\"\\/* Fonts: Space Grotesk for the titles, Inter for the text *\\/\\r\\n@import url(\\\"https:\\/\\/fonts.googleapis.com\\/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap\\\");\\r\\n\\r\\n\\/* Our colors (change them here only) *\\/\\r\\n:root {\\r\\n    --gold: #C9A000;       \\/* buttons and colored areas *\\/\\r\\n    --gold-dark: #A67C00;  \\/* buttons when the mouse is on them *\\/\\r\\n    --gold-text: #8A6500;  \\/* links on the white background *\\/\\r\\n}\\r\\n\\r\\n\\/* Fonts *\\/\\r\\nbody {\\r\\n    font-family: \\\"Inter\\\", sans-serif;\\r\\n}\\r\\nh1, h2, h3, h4, h5, h6, .site-title {\\r\\n    font-family: \\\"Space Grotesk\\\", sans-serif;\\r\\n}\\r\\n\\r\\n\\/* Links *\\/\\r\\na, .breadcrumbs a {\\r\\n    color: var(--gold-text);\\r\\n}\\r\\na:hover, a:focus {\\r\\n    color: var(--gold-dark);\\r\\n}\\r\\n\\r\\n\\/* Buttons *\\/\\r\\n.button, #search-submit, .browse-controls .sorting button,\\r\\n.site-page-pagination > a, #advanced-search [type=submit] {\\r\\n    background-color: var(--gold);\\r\\n    color: #0A0A0A;\\r\\n}\\r\\n.button:hover, #search-submit:hover, .browse-controls .sorting button:hover,\\r\\n.site-page-pagination > a:hover, #advanced-search [type=submit]:hover {\\r\\n    background-color: var(--gold-dark);\\r\\n    color: #0A0A0A;\\r\\n}\\r\\n\\r\\n\\/* Other yellow parts of the theme *\\/\\r\\n.pagination .current, .menu .active > a, .menu .is-active > a,\\r\\n.label.primary, .badge.primary, input:checked ~ .switch-paddle {\\r\\n    background: var(--gold);\\r\\n    color: #0A0A0A;\\r\\n}\\r\\nheader {\\r\\n    border-top-color: var(--gold);\\r\\n}\"'),
+('css_editor_css',1,'\"\\/* Fonts: Space Grotesk for the titles, Inter for the text *\\/\\r\\n@import url(\\\"https:\\/\\/fonts.googleapis.com\\/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap\\\");\\r\\n\\r\\n\\/* Our colors (change them here only) *\\/\\r\\n:root {\\r\\n    --gold: #C9A000;       \\/* buttons and colored areas *\\/\\r\\n    --gold-dark: #A67C00;  \\/* buttons when the mouse is on them *\\/\\r\\n    --gold-text: #8A6500;  \\/* links on the white background *\\/\\r\\n}\\r\\n\\r\\n\\/* Fonts *\\/\\r\\nbody {\\r\\n    font-family: \\\"Inter\\\", sans-serif;\\r\\n}\\r\\nh1, h2, h3, h4, h5, h6, .site-title {\\r\\n    font-family: \\\"Space Grotesk\\\", sans-serif;\\r\\n}\\r\\n\\r\\n\\/* Links *\\/\\r\\na, .breadcrumbs a {\\r\\n    color: var(--gold-text);\\r\\n}\\r\\na:hover, a:focus {\\r\\n    color: var(--gold-dark);\\r\\n}\\r\\n\\r\\n\\/* Buttons *\\/\\r\\n.button, #search-submit, .browse-controls .sorting button,\\r\\n.site-page-pagination > a, #advanced-search [type=submit] {\\r\\n    background-color: var(--gold);\\r\\n    color: #0A0A0A;\\r\\n}\\r\\n.button:hover, #search-submit:hover, .browse-controls .sorting button:hover,\\r\\n.site-page-pagination > a:hover, #advanced-search [type=submit]:hover {\\r\\n    background-color: var(--gold-dark);\\r\\n    color: #0A0A0A;\\r\\n}\\r\\n\\r\\n\\/* Other yellow parts of the theme *\\/\\r\\n.pagination .current, .menu .active > a, .menu .is-active > a,\\r\\n.label.primary, .badge.primary, input:checked ~ .switch-paddle {\\r\\n    background: var(--gold);\\r\\n    color: #0A0A0A;\\r\\n}\\r\\nheader {\\r\\n    border-top-color: var(--gold);\\r\\n}\\r\\n.acceso-anotadores {\\r\\n  border: 1px solid #ccc;\\r\\n  border-radius: 6px;\\r\\n  padding: 1.25rem 1.5rem;\\r\\n  margin: 2rem 0;\\r\\n  max-width: 520px;\\r\\n}\\r\\n.acceso-anotadores h3 {\\r\\n  margin-top: 0;\\r\\n}\\r\\n.acceso-anotadores .button {\\r\\n  display: inline-block;\\r\\n  padding: 0.5rem 1.25rem;\\r\\n  border-radius: 4px;\\r\\n  text-decoration: none;\\r\\n}\"'),
 ('css_editor_external_css',1,'[]'),
 ('disable_jsonld_embed',1,'\"0\"'),
 ('exclude_resources_not_in_site',1,'\"0\"'),
@@ -1419,7 +1421,7 @@ CREATE TABLE `user` (
   `is_active` tinyint(1) NOT NULL,
   PRIMARY KEY (`id`),
   UNIQUE KEY `UNIQ_8D93D649E7927C74` (`email`)
-) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -1429,7 +1431,9 @@ CREATE TABLE `user` (
 LOCK TABLES `user` WRITE;
 /*!40000 ALTER TABLE `user` DISABLE KEYS */;
 INSERT INTO `user` VALUES
-(1,'admin@admin.com','admin','2026-12-09 16:06:33','2026-12-09 16:06:34','$2y$10$7/s1LGtMT90RRCqtfx/85OLSMhBbSuvdhd5bqDxPxCUsBNv08xk.e','global_admin',1);
+(1,'admin@admin.com','admin','2026-12-09 16:06:33','2026-12-15 15:52:49','$2y$10$pOpSopcQTU78iolb9wn8NOu092CObEOj/VXtsKq7Cafk1uhyeH.0G','global_admin',1),
+(2,'curator@curator.com','curator1234','2026-12-15 16:00:23','2026-12-15 16:07:14','$2y$10$w31KBn5QgVtR9p5C9e5s/..Pg3./VJRD1sdk2C9RVzq1TjUBzrAfO','reviewer',1),
+(3,'admincurator@admincurator.com','admincurator1234','2026-12-15 16:08:14','2026-12-15 16:08:25','$2y$10$l7msLZLTL/5cT2s5s96HHOpg04OLMGzYmZXjH899hYDmW8dGmnLCC','editor',1);
 /*!40000 ALTER TABLE `user` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -1458,15 +1462,35 @@ LOCK TABLES `user_setting` WRITE;
 /*!40000 ALTER TABLE `user_setting` DISABLE KEYS */;
 INSERT INTO `user_setting` VALUES
 ('browse_defaults_admin_item_sets',1,'{\"sort_by\":\"id\",\"sort_order\":\"desc\"}'),
+('browse_defaults_admin_item_sets',2,'{\"sort_by\":\"id\",\"sort_order\":\"desc\"}'),
+('browse_defaults_admin_item_sets',3,'{\"sort_by\":\"id\",\"sort_order\":\"desc\"}'),
 ('browse_defaults_admin_items',1,'{\"sort_by\":\"id\",\"sort_order\":\"desc\"}'),
+('browse_defaults_admin_items',2,'{\"sort_by\":\"id\",\"sort_order\":\"desc\"}'),
+('browse_defaults_admin_items',3,'{\"sort_by\":\"id\",\"sort_order\":\"desc\"}'),
 ('browse_defaults_admin_media',1,'{\"sort_by\":\"id\",\"sort_order\":\"desc\"}'),
+('browse_defaults_admin_media',2,'{\"sort_by\":\"id\",\"sort_order\":\"desc\"}'),
+('browse_defaults_admin_media',3,'{\"sort_by\":\"id\",\"sort_order\":\"desc\"}'),
 ('browse_defaults_admin_sites',1,'{\"sort_by\":\"title\",\"sort_order\":\"asc\"}'),
+('browse_defaults_admin_sites',2,'{\"sort_by\":\"title\",\"sort_order\":\"asc\"}'),
+('browse_defaults_admin_sites',3,'{\"sort_by\":\"title\",\"sort_order\":\"asc\"}'),
 ('columns_admin_item_sets',1,'[{\"type\":\"resource_class\",\"default\":null,\"header\":null},{\"type\":\"owner\",\"default\":null,\"header\":null},{\"type\":\"created\",\"default\":null,\"header\":null}]'),
+('columns_admin_item_sets',2,'[{\"type\":\"resource_class\",\"default\":null,\"header\":null},{\"type\":\"owner\",\"default\":null,\"header\":null},{\"type\":\"created\",\"default\":null,\"header\":null}]'),
+('columns_admin_item_sets',3,'[{\"type\":\"resource_class\",\"default\":null,\"header\":null},{\"type\":\"owner\",\"default\":null,\"header\":null},{\"type\":\"created\",\"default\":null,\"header\":null}]'),
 ('columns_admin_items',1,'[{\"type\":\"resource_class\",\"default\":null,\"header\":null},{\"type\":\"owner\",\"default\":null,\"header\":null},{\"type\":\"created\",\"default\":null,\"header\":null}]'),
+('columns_admin_items',2,'[{\"type\":\"resource_class\",\"default\":null,\"header\":null},{\"type\":\"owner\",\"default\":null,\"header\":null},{\"type\":\"created\",\"default\":null,\"header\":null}]'),
+('columns_admin_items',3,'[{\"type\":\"resource_class\",\"default\":null,\"header\":null},{\"type\":\"owner\",\"default\":null,\"header\":null},{\"type\":\"created\",\"default\":null,\"header\":null}]'),
 ('columns_admin_media',1,'[{\"type\":\"resource_class\",\"default\":null,\"header\":null},{\"type\":\"owner\",\"default\":null,\"header\":null},{\"type\":\"created\",\"default\":null,\"header\":null}]'),
+('columns_admin_media',2,'[{\"type\":\"resource_class\",\"default\":null,\"header\":null},{\"type\":\"owner\",\"default\":null,\"header\":null},{\"type\":\"created\",\"default\":null,\"header\":null}]'),
+('columns_admin_media',3,'[{\"type\":\"resource_class\",\"default\":null,\"header\":null},{\"type\":\"owner\",\"default\":null,\"header\":null},{\"type\":\"created\",\"default\":null,\"header\":null}]'),
 ('columns_admin_sites',1,'[{\"type\":\"slug\",\"default\":null,\"header\":null},{\"type\":\"owner\",\"default\":null,\"header\":null},{\"type\":\"created\",\"default\":null,\"header\":null}]'),
+('columns_admin_sites',2,'[{\"type\":\"slug\",\"default\":null,\"header\":null},{\"type\":\"owner\",\"default\":null,\"header\":null},{\"type\":\"created\",\"default\":null,\"header\":null}]'),
+('columns_admin_sites',3,'[{\"type\":\"slug\",\"default\":null,\"header\":null},{\"type\":\"owner\",\"default\":null,\"header\":null},{\"type\":\"created\",\"default\":null,\"header\":null}]'),
 ('default_resource_template',1,'\"\"'),
-('locale',1,'\"\"');
+('default_resource_template',2,'\"\"'),
+('default_resource_template',3,'\"\"'),
+('locale',1,'\"\"'),
+('locale',2,'\"\"'),
+('locale',3,'\"\"');
 /*!40000 ALTER TABLE `user_setting` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -1500,7 +1524,7 @@ CREATE TABLE `value` (
   CONSTRAINT `FK_1D775834549213EC` FOREIGN KEY (`property_id`) REFERENCES `property` (`id`) ON DELETE CASCADE,
   CONSTRAINT `FK_1D77583489329D25` FOREIGN KEY (`resource_id`) REFERENCES `resource` (`id`),
   CONSTRAINT `FK_1D7758349B66727E` FOREIGN KEY (`value_annotation_id`) REFERENCES `value_annotation` (`id`) ON DELETE SET NULL
-) ENGINE=InnoDB AUTO_INCREMENT=3657 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -1561,7 +1585,7 @@ CREATE TABLE `vocabulary` (
   UNIQUE KEY `UNIQ_9099C97B93B1868E` (`prefix`),
   KEY `IDX_9099C97B7E3C61F9` (`owner_id`),
   CONSTRAINT `FK_9099C97B7E3C61F9` FOREIGN KEY (`owner_id`) REFERENCES `user` (`id`) ON DELETE SET NULL
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -1587,4 +1611,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-09 19:30:15
+-- Dump completed on 2026-12-15 16:42:36

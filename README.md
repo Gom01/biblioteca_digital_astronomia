@@ -150,25 +150,32 @@ If `data/uat/UAT_list.json` is updated to a new UAT version, change `UAT_VERSION
 
 ## Changing the configuration of omeka
 
-The configuration (site, pages, templates, theme) is saved in the database, not in the
-code. All the modifications should be done directly in the UI of Omeka. 
-If you change it then you should export the database so the team gets it too:
+The configuration (users, site, pages, theme, CSS, templates, Search page...) is saved in the
+database, not in the code. All the modifications should be done directly in the UI of Omeka.
+If you change it, export it so the team gets it too (Omeka must be running):
 
 ```bash
-docker compose exec db mariadb-dump --no-tablespaces -u omeka -pomeka omeka > omeka/db/init.sql
+bash scripts/export_omeka_config.sh
 ```
-This command copy the omeka configuration to the init.sql of the project.
 
+The script copies the database, removes from the copy what the ETL makes (items, media and
+their values, the category item sets and the "Category (UAT)" filter), and writes the rest
+to `omeka/db/init.sql`. So you can export at any moment, even with items in Omeka.
+
+`init.sql` is only read when the database is empty. To start from zero with the exported
+configuration, then load the resources again:
+
+```bash
+docker compose down -v
+docker compose up -d --build
+uv run src/main.py
+```
 
 Warnings:
 
-- Export when Omeka has no items, because it could corrupt the data. The easiest way is to start from zero
-  (below), change the configuration, export, then run the ETL.
-
-  ```bash
-  docker compose down -v
-  docker compose up -d --build
-  ```
+- `init.sql` has the users (with their password hash) and the API keys of the team.
+- `down -v` deletes everything that is not in `init.sql`: export first if you changed the
+  configuration.
 
 ## Check the code
 

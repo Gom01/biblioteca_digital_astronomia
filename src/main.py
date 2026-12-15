@@ -60,7 +60,8 @@ if __name__ == "__main__":
     print(f"  {len(images)} APOD images kept")
 
     # Errors in the subjects stop the ETL before Omeka, warnings are only printed
-    print("Checking the UAT subjects...")
+    # flush: so that our messages are printed before the ones of the check script
+    print("Checking the UAT subjects...", flush=True)
     if subprocess.run([sys.executable, UAT_CHECK_SCRIPT], check=False).returncode:
         sys.exit("The UAT check found errors: nothing was loaded into Omeka.")
 
