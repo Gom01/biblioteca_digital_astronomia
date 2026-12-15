@@ -39,7 +39,7 @@ flowchart LR
    another one ("Solar system" + "Neptune"), only the specific one is kept. Each resource
    also gets its thematic categories (see below). Result in `data/final/`.
 4. **Load**: we send the final files to Omeka with its API. Only the new resources are
-   added; for the resources already in Omeka, only their category item sets are updated.
+   added; for the resources already in Omeka, only their categories are updated.
    Images are copied into Omeka, videos stay on YouTube. At the end, the subject list
    and the category filter of the Search page are updated.
 
@@ -54,6 +54,12 @@ Each category is an Omeka item set, with its UAT label in `dcterms:title` and it
 in `dcterms:subject`. The ETL creates the missing item sets, puts each item in the item
 sets of its categories, and adds the "Category (UAT)" filter to the Search page. The
 subjects that are also categories stay in `dcterms:subject`.
+
+Each item also links to its category item sets in `dcterms:isPartOf`. The "Category (UAT)"
+filter uses these values and not the item sets: Omeka joins item sets with OR, but the
+values of the Search page are joined with AND, so choosing "The Sun" and "Solar system
+planets" shows only the resources that are in both categories (and the "Collection" filter
+still narrows the results).
 
 A source has the same file name at every step (`data/raw/youtube.json`,
 `data/intermediate/youtube.json`, `data/final/youtube.json`). The three sources end in

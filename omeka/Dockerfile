@@ -32,5 +32,8 @@ RUN sed -i -e 's/#fc0\b/#a67c00/g' \
     -e 's/rgba(255,204,0,.5)/rgba(166,124,0,.5)/g' \
     /var/www/html/themes/foundation/asset/css/inkwell.css
 
+# Our changes to the theme templates (no small search box, Log in / Log out button)
+COPY theme/ /var/www/html/themes/foundation/view/
+
 # Adding the banner image to the files folder
 COPY --chown=www-data:www-data assets/banner.jpg /var/www/html/files/asset/5d25518e2f6881956ac572813c84bb9d93f8ce4c.jpg

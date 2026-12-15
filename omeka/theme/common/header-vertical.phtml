@@ -1,0 +1,40 @@
+<?php
+// Copy of themes/foundation/view/common/header-vertical.phtml with two changes:
+// - the small search box under the menu is removed (the "Search" page is the search)
+// - a "Log in" / "Log out" button is added (log out goes back to the home page)
+$siteLogo = ($this->themeSetting('logo')) ? '<img src="' . $this->themeSettingAssetUrl('logo') . '" title="Logo" alt="">' : '';
+$siteTitle = $this->escapeHtml($site->title());
+$isLoggedIn = (bool) $this->identity();
+$accountButton = $isLoggedIn
+    ? sprintf('<a class="button account-button" href="%s">%s</a>', $this->escapeHtml($this->url('logout')), $this->translate('Log out'))
+    : sprintf('<a class="button account-button" href="%s">%s</a>', $this->escapeHtml($this->url('login')), $this->translate('Log in'));
+?>
+<div class="title-bar" data-responsive-toggle="responsive-menu" data-hide-for="large">
+    <button class="menu-toggle" type="button" data-toggle="offCanvas" aria-label="<?php echo $this->translate('Menu'); ?>"><i class="fas fa-bars"></i></button>
+    <h1 class="site-title"><a href="<?php echo $site->url(); ?>"><?php echo $siteLogo; ?><span class="site-title-label <?php echo ($siteLogo !== '') ? 'sr-only' : ''; ?>"><?php echo $siteTitle; ?></span></a></h1>
+    <?php echo $accountButton; ?>
+</div>
+<div class="desktop">
+  <h1 class="site-title"><a href="<?php echo $site->url(); ?>"><?php echo $siteLogo; ?><span class="site-title-label <?php echo ($siteLogo !== '') ? 'sr-only' : ''; ?>"><?php echo $siteTitle; ?></span></a></h1>
+  <?php echo $site->publicNav()->menu()->setPartial('common/foundation-navigation.phtml')->renderPartialWithParams(['layout' => 'vertical', 'navId' => 'main-nav']); ?>
+  <?php echo $accountButton; ?>
+</div>
+<style>
+  .account-button { margin: 1rem 0 0; }
+  .title-bar .account-button { margin: 0 0 0 auto; }
+</style>
+<script>
+  // Omeka always sends you to the login page after logging out.
+  // Every "Log out" link of the site (also the one of the top user bar) logs out
+  // in the background and then opens the home page of the site.
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest('a[href$="/logout"]');
+    if (!link) {
+      return;
+    }
+    event.preventDefault();
+    fetch(link.href, {credentials: 'same-origin'}).finally(function () {
+      window.location.href = <?php echo json_encode($site->url()); ?>;
+    });
+  });
+</script>

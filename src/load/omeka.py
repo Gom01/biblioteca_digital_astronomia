@@ -20,6 +20,7 @@ CLASS_IDS = {"dctype:StillImage": 33, "dctype:MovingImage": 34, "dctype:Text": 3
 TEMPLATE_IDS = {"dctype:StillImage": 2, "dctype:MovingImage": 3, "dctype:Text": 4}
 ITEM_SET_IDS = {"dctype:StillImage": 1, "dctype:MovingImage": 2, "dctype:Text": 3}
 SUBJECT_ID = 3
+IS_PART_OF_ID = 33  # dcterms:isPartOf, links an item to the item sets of its categories
 CATEGORY_FACET = "Category (UAT)"  # name of the category filter of the Search page
 
 
@@ -33,15 +34,30 @@ def link(property_id: int, url: str, label: str = "") -> dict:
     return {"type": "uri", "property_id": property_id, "@id": url, "o:label": label}
 
 
+def part_of(item_set_ids: list[int]) -> list[dict]:
+    """Return the dcterms:isPartOf values of an item (links to its category item sets).
+
+    The "Category" filter of the Search page uses these values and not the item sets,
+    because Omeka joins item sets with OR, and the values can be joined with AND.
+    """
+    return [
+        {
+            "type": "resource:itemset",
+            "property_id": IS_PART_OF_ID,
+            "value_resource_id": item_set_id,
+        }
+        for item_set_id in item_set_ids
+    ]
+
+
 def to_omeka_item(resource: dict, category_ids: dict[str, int]) -> dict:
     """Turn a resource of the final format into an Omeka item.
 
     The item is in the item set of its type and in the item sets of its categories.
     """
     media_url = resource["media"]["url"]
-    item_sets = [ITEM_SET_IDS[resource["class"]]] + [
-        category_ids[category["uri"]] for category in resource["categories"]
-    ]
+    categories = [category_ids[category["uri"]] for category in resource["categories"]]
+    item_sets = [ITEM_SET_IDS[resource["class"]], *categories]
     return {
         "o:resource_class": {"o:id": CLASS_IDS[resource["class"]]},
         "o:resource_template": {"o:id": TEMPLATE_IDS[resource["class"]]},
@@ -58,6 +74,7 @@ def to_omeka_item(resource: dict, category_ids: dict[str, int]) -> dict:
         "dcterms:source": [link(11, resource["source"])],
         "dcterms:language": [text(12, resource["language"])],
         "dcterms:rights": [text(15, resource["rights"])],
+        "dcterms:isPartOf": part_of(categories),
         "bibo:content": [text(91, resource["content"])],  # full text of the articles
         "o:media": [
             {
@@ -133,6 +150,9 @@ def add_to_omeka(filename: str, category_ids: dict[str, int]) -> tuple[int, int]
         current = {item_set["o:id"] for item_set in item.get("o:item_set", [])}
         categories = {category_ids[c["uri"]] for c in resource["categories"]}
         wanted = (current - all_categories) | categories
+        current_parts = {
+            value.get("value_resource_id") for value in item.get("dcterms:isPartOf", [])
+        }
         if wanted != current:
             # PATCH only changes the fields that are sent: the values stay the same
             response = requests.patch(
@@ -142,6 +162,25 @@ def add_to_omeka(filename: str, category_ids: dict[str, int]) -> tuple[int, int]
                 timeout=120,
             )
             response.raise_for_status()
+        if categories != current_parts:
+            # A PATCH with values replaces ALL the values of the item (and the template
+            # needs the title, date...), so all the current values are sent again
+            values = {
+                term: item_values
+                for term, item_values in item.items()
+                if ":" in term
+                and isinstance(item_values, list)
+                and all(isinstance(v, dict) and "property_id" in v for v in item_values)
+            }
+            values["dcterms:isPartOf"] = part_of(sorted(categories))
+            response = requests.patch(
+                f"{OMEKA_API_URL}/items/{item['o:id']}",
+                params=AUTH,
+                json=values,
+                timeout=120,
+            )
+            response.raise_for_status()
+        if wanted != current or categories != current_parts:
             updated += 1
     return added, updated
 
@@ -176,27 +215,42 @@ def update_subject() -> int:
 
 
 def update_category_filter(category_ids: dict[str, int]) -> None:
-    """Put the category item sets in the "Category" filter of the Search page (added if missing)."""
+    """Put the categories in the "Category" filter of the Search page (added if missing).
+
+    It is a filter of dcterms:isPartOf values ("res": the item links to the item set),
+    so choosing several categories shows the items that are in ALL of them (AND),
+    because the Search page joins the values with "and".
+    """
+    labels = {category["uri"]: category["label"] for category in CATEGORIES}
     data = {
+        "property_id": IS_PART_OF_ID,
+        "query_type": "res",
         "select_type": "multiple_list",
-        "truncate_item_sets": "",
-        "item_set_ids": list(category_ids.values()),
+        "truncate_values": "",
+        # "Is resource with ID" filter: one "id label" per line
+        "values": "\n".join(
+            f"{item_set_id} {labels[uri]}" for uri, item_set_id in category_ids.items()
+        ),
     }
     url = f"{OMEKA_API_URL}/faceted_browse_categories"
     for page in requests.get(url, params=AUTH, timeout=60).json():
         filters = page["o-module-faceted_browse:facet"]
         names = [search_filter["o:name"] for search_filter in filters]
-        if CATEGORY_FACET in names:
+        new_filter = {  # a filter without "o:id" is created
+            "o:name": CATEGORY_FACET,
+            "o-module-faceted_browse:type": "value",
+            "o:data": data,
+        }
+        if CATEGORY_FACET not in names:
+            # It goes after the "Collection" filter
+            position = names.index("Collection") + 1 if "Collection" in names else 0
+            filters.insert(position, new_filter)
+        elif filters[names.index(CATEGORY_FACET)]["o-module-faceted_browse:type"] == "value":
             filters[names.index(CATEGORY_FACET)]["o:data"] = data
         else:
-            # A filter without "o:id" is created, it goes after the "Collection" filter
-            position = names.index("Collection") + 1 if "Collection" in names else 0
-            new_filter = {
-                "o:name": CATEGORY_FACET,
-                "o-module-faceted_browse:type": "item_set",
-                "o:data": data,
-            }
-            filters.insert(position, new_filter)
+            # Old "item set" filter (joined with OR): the type of a filter cannot change,
+            # so it is created again in the same place
+            filters[names.index(CATEGORY_FACET)] = new_filter
         # All the filters are sent: the ones that are not sent are deleted
         response = requests.patch(
             f"{url}/{page['o:id']}",
