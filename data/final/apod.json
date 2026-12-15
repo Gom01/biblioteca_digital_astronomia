@@ -1,5 +1,189 @@
 [
   {
+    "identifier": "apod-2026-12-15",
+    "class": "dctype:StillImage",
+    "title": "Filaments on the Rotating Sun",
+    "description": "Why does the Sun look like a fuzzy tennis ball? Today’s hydrogen-light image is a 12-day composite from May 2026, inverted in brightness to highlight cooler, typically dark filaments of plasma in the Sun’s magnetically active chromosphere. As the Sun rotates from left to right, a pattern emerges: the fuzzy, ribbon-like filaments near the equator stretch. Why? Because the Sun isn’t solid. Earth’s crust keeps every piece moving at the same rate. Unlike Earth, the Sun is a huge ball of fluid-like plasma subject to “ differential rotation ”, meaning different parts rotate at different speeds. The Sun’s equator spins every 25 days, faster than its poles spinning every 35 days. The uneven spinning shears the plasma and twists the Sun’s magnetic fields, powering flares and eruptions. By comparing how filaments and other magnetic features move, we learn more about how these structures connect to each other and shape the Sun’s complex magnetic field.",
+    "content": "",
+    "date": "2026-12-15",
+    "creator": "Alessandro Ravagnin (Unione Astrofili Italiani)",
+    "rights": "© Alessandro Ravagnin (Unione Astrofili Italiani)",
+    "language": "en",
+    "subjects": [
+      {
+        "label": "Interstellar filaments",
+        "uri": "http://astrothesaurus.org/uat/842"
+      },
+      {
+        "label": "Magnetic fields",
+        "uri": "http://astrothesaurus.org/uat/994"
+      },
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      }
+    ],
+    "source": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg?w=1280"
+    }
+  },
+  {
+    "identifier": "apod-2026-12-14",
+    "class": "dctype:StillImage",
+    "title": "Wings of the Seagull Nebula",
+    "description": "This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula. Dubbed Sh2-296, these wings are thought to be part of a star-forming collision between a wall of existing gas and an expanding shockwave driven by supernovas that occurred only millions of years ago. But the featured deep and wide exposure brings up much more expansive wings that extend to over 10 times the diameter of the full Moon. They are colored red from the glow of hydrogen gas. These wings were likely caused by an older and now fading shockwave driven by supernova s that occurred perhaps millions of years earlier. On the lower right, in blue, is another famous nebula that is, perhaps surprisingly, much smaller: Thor’s Helmet.",
+    "content": "",
+    "date": "2026-12-14",
+    "creator": "Yaguang Wan",
+    "rights": "© Yaguang Wan",
+    "language": "en",
+    "subjects": [
+      {
+        "label": "Nebulae",
+        "uri": "http://astrothesaurus.org/uat/1095"
+      }
+    ],
+    "source": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg?w=1280"
+    }
+  },
+  {
+    "identifier": "apod-2026-12-13",
+    "class": "dctype:StillImage",
+    "title": "Geminid Meteors over MAGIC Telescopes",
+    "description": "What’s crashing into Earth’s atmosphere? Last December it was gamma rays from across the universe and asteroid dust from across our Solar System. The dust grains originated from asteroid 3200 Phaethon, which produced last year’s remarkably active Geminid meteor shower. This week, this year’s Geminids should also be quite active. The featured composite wide-angle image collected meteors from thousands of exposures over five mid-December nights last year. The flashing meteor streak s can be traced back to the shower’s sky radiant in the constellation Gemini. Also visible are the central band of our Milky Way Galaxy and iconic nebulas in the adjacent constellation Orion. Conversely, traveling at the speed of light, cosmic gamma rays impacting Earth’s atmosphere generated showers too, but showers of high-energy particles. Like with meteors, these even briefer flashes of light can also be traced back to the direction of the initial incoming gamma ray. Tracking these faster flashes are the foreground dishes of the LST-1 and MAGIC telescope s, Earth-based gamma-ray observatories on the Canary Island of La Palma, Spain.",
+    "content": "",
+    "date": "2026-12-13",
+    "creator": "Marcin Rosadziński",
+    "rights": "© Marcin Rosadziński",
+    "language": "en",
+    "subjects": [
+      {
+        "label": "Meteors",
+        "uri": "http://astrothesaurus.org/uat/1041"
+      },
+      {
+        "label": "Gamma-ray observatories",
+        "uri": "http://astrothesaurus.org/uat/632"
+      },
+      {
+        "label": "Milky Way Galaxy",
+        "uri": "http://astrothesaurus.org/uat/1054"
+      },
+      {
+        "label": "Observatories",
+        "uri": "http://astrothesaurus.org/uat/1147"
+      },
+      {
+        "label": "Solar system",
+        "uri": "http://astrothesaurus.org/uat/1528"
+      },
+      {
+        "label": "Interstellar dust",
+        "uri": "http://astrothesaurus.org/uat/836"
+      }
+    ],
+    "source": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1280"
+    }
+  },
+  {
+    "identifier": "apod-2026-12-12",
+    "class": "dctype:StillImage",
+    "title": "Phaethon’s Brood",
+    "description": "Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower. Even though most meteor shower parents are comets, 3200 Phaethon is a known and closely tracked near-Earth asteroid with a 1.4 year orbital period. Rocky and sun-baked, its perihelion or closest approach to the Sun is well within the orbit of innermost planet Mercury. In this telescopic field of view, the asteroid’s rapid motion against background stars of the heroic constellation Perseus left a short trail during the two minute total exposure time. The faint parallel streaks of its meteoric children flashed much more quickly across the scene. The family portrait was recorded near the Geminid meteor shower’s very active peak on 2017 December 13. That was just three days before 3200 Phaethon’s historic close approach to planet Earth. This year, the night of December 13/14 should again see the peak of the Geminid Meteor Shower. But the next similar close approach of 3200 Phaethon to our fair planet isn’t expected until 2093. Watch: Geminid Meteor Shower",
+    "content": "",
+    "date": "2026-12-12",
+    "creator": "Mikiya Sato (Nippon Meteor Society)",
+    "rights": "© Mikiya Sato (Nippon Meteor Society)",
+    "language": "en",
+    "subjects": [
+      {
+        "label": "Meteor streams",
+        "uri": "http://astrothesaurus.org/uat/1035"
+      },
+      {
+        "label": "Field of view",
+        "uri": "http://astrothesaurus.org/uat/534"
+      },
+      {
+        "label": "Earth (planet)",
+        "uri": "http://astrothesaurus.org/uat/439"
+      },
+      {
+        "label": "Perihelion",
+        "uri": "http://astrothesaurus.org/uat/1210"
+      },
+      {
+        "label": "Asteroids",
+        "uri": "http://astrothesaurus.org/uat/72"
+      },
+      {
+        "label": "Mercury (planet)",
+        "uri": "http://astrothesaurus.org/uat/1024"
+      }
+    ],
+    "source": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1280"
+    }
+  },
+  {
+    "identifier": "apod-2026-12-11",
+    "class": "dctype:StillImage",
+    "title": "Galaxies in the Furnace",
+    "description": "An example of violence on a cosmic scale, enormous lenticular galaxy NGC 1316 lies about 60 million light-years away toward Fornax, the southern constellation of the Furnace. Captured here in exquisite detail by the Nancy Grace Roman Space Telescope, astronomers suspect the giant galaxy of colliding with smaller neighbor NGC 1317 just above and left of the large galaxy’s center, and producing far flung star streams in loops and shells. Light from their close encounter would have reached Earth some 100 million years ago. In the sharp Roman image, the central regions of NGC 1316 and NGC 1317 appear separated by over 100,000 light-years. Complex dust lanes visible within also indicate that NGC 1316 is itself the result of a merger of galaxies in the distant past. Found on the outskirts of the Fornax galaxy cluster, NGC 1316 is known as Fornax A. One of the visually brightest of the Fornax cluster galaxies it is one of the strongest and largest celestial radio sources with radio emission extending well beyond this nearly one degree wide field-of-view. Brighter, foreground stars in the field are marked by Roman’s characteristic 12 spike diffraction pattern.",
+    "content": "",
+    "date": "2026-12-11",
+    "creator": "Image: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
+    "rights": "Credit: Image: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
+    "language": "en",
+    "subjects": [
+      {
+        "label": "Radio sources",
+        "uri": "http://astrothesaurus.org/uat/1358"
+      }
+    ],
+    "source": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg?w=1280"
+    }
+  },
+  {
+    "identifier": "apod-2026-12-10",
+    "class": "dctype:StillImage",
+    "title": "Toward the Galactic Center Roman",
+    "description": "There are 300 million stars in the full resolution version of this image from the Galactic Center. It is one of the first seven images from NASA ‘s Roman Space Telescope released this week. After its launch in August 30, 2026, Roman completed its three-month journey to L2, an Earth-Sun Lagrange point. The first images, obtained during its commissioning phase, showcase its remarkable capabilities. For example, Roman will search for exoplanets in two main ways. One is studying how detected stellar light is affected by a planet transiting in front of the star. Another is using a foreground star as a lens to magnify a more distant star, and looking for a planet signature in the lens. The best way to discover new planets is to survey many stars, and the Galactic Center is the most crowded stellar field in the sky. One of Roman’s programs is to repeatedly image this field, where it is expected to discover around 100 thousand new worlds. Tomorrow’s image: galaxies in the furnace",
+    "content": "",
+    "date": "2026-12-10",
+    "creator": "Image: NASA, STScI, Caltech / IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech / IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA – GSFC)",
+    "rights": "Credit: Image: NASA, STScI, Caltech / IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech / IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA – GSFC)",
+    "language": "en",
+    "subjects": [
+      {
+        "label": "Galactic center",
+        "uri": "http://astrothesaurus.org/uat/565"
+      },
+      {
+        "label": "Exoplanets",
+        "uri": "http://astrothesaurus.org/uat/498"
+      }
+    ],
+    "source": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+    "media": {
+      "ingester": "url",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=1280"
+    }
+  },
+  {
     "identifier": "apod-2026-12-08",
     "class": "dctype:StillImage",
     "title": "Carina Nebula Complex from Roman Space Telescope",
@@ -2634,193 +2818,6 @@
     "media": {
       "ingester": "url",
       "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/Pelican_Killion_4800.jpg?w=1280"
-    }
-  },
-  {
-    "identifier": "apod-2026-09-06",
-    "class": "dctype:StillImage",
-    "title": "Pluto in Enhanced Color",
-    "description": "Pluto is more colorful than we can see. Color data and high-resolution images of our Solar System’s most famous dwarf planet, taken by the robotic New Horizons spacecraft during its flyby in 2015 July, have been digitally combined to give an enhanced-color view of this ancient world sporting an unexpectedly young surface. The featured enhanced color image is not only esthetically pretty but scientifically useful, making surface regions of differing chemical composition visually distinct. For example, the light-colored heart-shaped Tombaugh Regio on the lower right is clearly shown here to be divisible into two regions that are geologically different, with the leftmost lobe, Sputnik Planitia, also appearing unusually smooth. After Pluto, New Horizons continued on, shooting past asteroid Arrokoth in 2019 with enough speed to escape our Solar System completely.",
-    "content": "",
-    "date": "2026-09-06",
-    "creator": "NASA, Johns Hopkins Univ./APL, Southwest Research Inst.",
-    "rights": "Credit: NASA, Johns Hopkins Univ./APL, Southwest Research Inst.",
-    "language": "en",
-    "subjects": [
-      {
-        "label": "Pluto",
-        "uri": "http://astrothesaurus.org/uat/1267"
-      },
-      {
-        "label": "Chemical abundances",
-        "uri": "http://astrothesaurus.org/uat/224"
-      },
-      {
-        "label": "Solar system",
-        "uri": "http://astrothesaurus.org/uat/1528"
-      },
-      {
-        "label": "Asteroids",
-        "uri": "http://astrothesaurus.org/uat/72"
-      }
-    ],
-    "source": "https://science.nasa.gov/image-article/apod-2026-september-6-pluto-in-enhanced-color/",
-    "media": {
-      "ingester": "url",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2021/august/PlutoEnhancedHiRes_NewHorizons_5000.jpg?w=1280"
-    }
-  },
-  {
-    "identifier": "apod-2026-09-05",
-    "class": "dctype:StillImage",
-    "title": "Chasing the Moon’s Shadow",
-    "description": "Chasing the shadow of a New Moon, NASA’s WB-57F high altitude research aircraft took to the skies off the coast of Iceland on August 12 to observe a total solar eclipse. At 50,000 feet the aircraft was piloted along the precisely determined path of totality to maximize its time in the Moon’s shadow. A suite of high-resolution cameras on board was able to record eclipse data from above the clouds, dust, and atmospheric water vapor that interfere with observations made closer to the ground. This view from the cockpit, taken from an inflight video, captures the solar corona emerging at the beginning of totality. The sky appears dark in the shadow of the Moon. Venus is shining left of center in the video frame, while Jupiter and Mercury are just visible to the right of the eclipsed Sun. But the sky is bright along the distant horizon below, beyond the reach of the Moon’s shadow.",
-    "content": "",
-    "date": "2026-09-05",
-    "creator": "NASA",
-    "rights": "Credit: NASA",
-    "language": "en",
-    "subjects": [
-      {
-        "label": "The Moon",
-        "uri": "http://astrothesaurus.org/uat/1692"
-      },
-      {
-        "label": "Solar corona",
-        "uri": "http://astrothesaurus.org/uat/1483"
-      },
-      {
-        "label": "Water vapor",
-        "uri": "http://astrothesaurus.org/uat/1791"
-      },
-      {
-        "label": "Mercury (planet)",
-        "uri": "http://astrothesaurus.org/uat/1024"
-      },
-      {
-        "label": "Jupiter",
-        "uri": "http://astrothesaurus.org/uat/873"
-      },
-      {
-        "label": "Venus",
-        "uri": "http://astrothesaurus.org/uat/1763"
-      }
-    ],
-    "source": "https://science.nasa.gov/image-article/apod-2026-september-5-chasing-the-moons-shadow/",
-    "media": {
-      "ingester": "url",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/2026Eclipse_WB57GoPro_Totality_H264_Abridged.jpg?w=1280"
-    }
-  },
-  {
-    "identifier": "apod-2026-09-04",
-    "class": "dctype:StillImage",
-    "title": "Na Uhane Mahoe Huki Pu i ke Ola",
-    "description": "Nā ʻUhane Māhoe Huki Pū i ke Ola, is the Hawaiian name given to this image of a pair of spiral galaxies locked in a mutual gravitational embrace. Some 200 million light-years distant toward the high flying constellation Pegasus their spectacular, galactic scale merger is captured in sharp detail in the image from the 8.1 meter Gemini North telescope on Maunakea, Hawai‘i. The galaxy pair, known as NGC 7253 and Arp 278, was chosen as a target, researched, and given a Hawaiian name by high school students in the joint Gemini Observatory and University of Hawaiʻi Project Hōkūlani internship program. The name translates to “The Twin Spirits Pulling Together Creating Life”. That’s both culturally and astronomically appropriate for galaxy collisions that trigger a cosmic maelstrom of star formation from galactic reservoirs of elemental building blocks of life. These merging galaxies are found within a region of Pegasus identified as the Hawaiian navigational constellation Ka Lupe o Kawelo.",
-    "content": "",
-    "date": "2026-09-04",
-    "creator": "International Gemini Observatory / NOIRLab/NSF/AURA Image Processing: J. Miller & M. Rodriguez (International Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)",
-    "rights": "Credit: International Gemini Observatory / NOIRLab/NSF/AURA Image Processing: J. Miller & M. Rodriguez (International Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)",
-    "language": "en",
-    "subjects": [
-      {
-        "label": "Galaxy collisions",
-        "uri": "http://astrothesaurus.org/uat/585"
-      },
-      {
-        "label": "Spiral galaxies",
-        "uri": "http://astrothesaurus.org/uat/1560"
-      },
-      {
-        "label": "Star formation",
-        "uri": "http://astrothesaurus.org/uat/1569"
-      },
-      {
-        "label": "Milky Way Galaxy",
-        "uri": "http://astrothesaurus.org/uat/1054"
-      }
-    ],
-    "source": "https://science.nasa.gov/image-article/apod-2026-september-4-na-uhane-mahoe-huki-pu-i-ke-ola/",
-    "media": {
-      "ingester": "url",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/noirlab2621a.jpg?w=1280"
-    }
-  },
-  {
-    "identifier": "apod-2026-09-03",
-    "class": "dctype:StillImage",
-    "title": "The Eclipse and the Stork",
-    "description": "How do animals react to a total solar eclipse? The featured image shows a stork roosting on her nest in Poland at a partial phase of the recent total solar eclipse. If you are lucky enough to experience a total eclipse somewhere quiet and close to nature, you may be able to notice unusual daytime animal behaviors. During totality, you may hear nighttime sounds like crickets and frogs and see fireflies. In the dark, most birds are quiet. Thinking that it is time to go to bed, ducks and other waterfowl prepare to sleep on one leg, with their heads turned around and their beaks tucked into their back feathers (they don’t really sleep with their heads tucked under one wing). When sunlight returns at the end of totality, songbirds greet the new “morning” with their dawn songs. The crickets and frogs go quiet again. Animals and people resume their lives, only briefly disturbed by the chance alignment of our Sun and Moon.",
-    "content": "",
-    "date": "2026-09-03",
-    "creator": "Włodzimierz Bubak",
-    "rights": "© Włodzimierz Bubak",
-    "language": "en",
-    "subjects": [],
-    "source": "https://science.nasa.gov/image-article/apod-2026-september-3-the-eclipse-and-the-stork/",
-    "media": {
-      "ingester": "url",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/september/eclipse_stork.jpg?w=1280"
-    }
-  },
-  {
-    "identifier": "apod-2026-09-02",
-    "class": "dctype:StillImage",
-    "title": "Solar Eclipses and Culture",
-    "description": "Pretend you have never heard of a solar eclipse. The Sun’s behavior has been predictable your whole life. One day, you witness the sky transform as it does in today’s spliced image spanning two hours of the August 12, 2026 solar eclipse. The Sun disappears, leaving behind a bright, empty ring. What would you think had happened? Humans have interpreted eclipses in countless ways throughout history, embedding beliefs about connection, rebirth, or danger into culture. “Eclipse” comes from the Greek word “ ékleipsis ” meaning “abandonment”. In ancient Greece, the solar eclipse marked the anger of the gods and the Sun abandoning humanity. To the Diné people, this celestial alignment is a time of renewal. Out of respect and to avoid the danger of sunlight, the Diné stay inside until the Sun and Moon separate. The Batammariba people of Benin and Togo believe that the Sun and Moon fight during an eclipse, so the community encourages peace among themselves. Eclipses are an example of the longstanding connection between astronomy and society. Gallery: Solar Eclipse of 2026 August 12",
-    "content": "",
-    "date": "2026-09-02",
-    "creator": "Javier Castro",
-    "rights": "© Javier Castro",
-    "language": "en",
-    "subjects": [
-      {
-        "label": "Solar eclipses",
-        "uri": "http://astrothesaurus.org/uat/1489"
-      },
-      {
-        "label": "Eclipses",
-        "uri": "http://astrothesaurus.org/uat/442"
-      },
-      {
-        "label": "The Sun",
-        "uri": "http://astrothesaurus.org/uat/1693"
-      }
-    ],
-    "source": "https://science.nasa.gov/image-article/apod-2026-september-2-solar-eclipses-and-culture/",
-    "media": {
-      "ingester": "url",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/august/Escalera_XT30-Eclipse-total-sol_v2.jpg?w=1280"
-    }
-  },
-  {
-    "identifier": "apod-2026-09-01",
-    "class": "dctype:StillImage",
-    "title": "A Plane Lunar Eclipse",
-    "description": "Did you need to be on the right side of this airplane to see this eclipse? No. Lunar eclipses are routinely seen from the half of the Earth facing the Moon when the eclipse occurs, making them some of the most commonly witnessed astronomical events. You don’t even need any special equipment to see one — just your unaided eyes. Lunar eclipses are also some of the most photographed astronomical events because, unlike with a solar eclipse, your eyes and camera do not have to look toward the bright Sun. However, considering the featured image taken last week from Portugal, if you were on the left side of that airplane during takeoff, you might have trouble seeing it — at first. But even then, after takeoff, since lunar eclipses typically last for hours, you might soon be able to safely cross the aisle(s) to see it. Gallery: Lunar Eclipse of 2026 August",
-    "content": "",
-    "date": "2026-09-01",
-    "creator": "Paulo Ferreira",
-    "rights": "Credit: Paulo Ferreira",
-    "language": "en",
-    "subjects": [
-      {
-        "label": "Lunar eclipses",
-        "uri": "http://astrothesaurus.org/uat/951"
-      },
-      {
-        "label": "The Moon",
-        "uri": "http://astrothesaurus.org/uat/1692"
-      },
-      {
-        "label": "Eclipses",
-        "uri": "http://astrothesaurus.org/uat/442"
-      }
-    ],
-    "source": "https://science.nasa.gov/image-article/apod-2026-september-1-a-plane-lunar-eclipse/",
-    "media": {
-      "ingester": "url",
-      "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/september/PlaneEclipse_Ferreira_1059.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg"
     }
   }
 ]
