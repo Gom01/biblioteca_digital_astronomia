@@ -2,7 +2,7 @@ import html
 
 from bs4 import BeautifulSoup
 
-from transform.uat import find_uat_subjects
+from transform.uat import find_categories, find_uat_subjects, keep_specific
 from utils import read_json, small_image, write_json
 
 RIGHTS = "Credit: NASA"
@@ -64,9 +64,13 @@ def to_intermediate(post: dict) -> dict:
     }
 
 
-def to_final(article: dict, uat_terms: dict[str, dict]) -> dict:
+def to_final(
+    article: dict, uat_terms: dict[str, dict], uat_broader: dict[str, set[str]]
+) -> dict:
     """Put an article in the final format shared by the 3 sources."""
     text = f"{article['summary']} {article['content']}"
+    found = find_uat_subjects(article["title"], text, uat_terms)
+    subjects = keep_specific(found, uat_broader)
     return {
         "identifier": f"nasa-science-{article['id']}",
         "class": "dctype:Text",
@@ -77,18 +81,23 @@ def to_final(article: dict, uat_terms: dict[str, dict]) -> dict:
         "creator": article["author"],
         "rights": RIGHTS,
         "language": article["language"].split("-")[0],  # "en-US" -> "en"
-        "subjects": find_uat_subjects(article["title"], text, uat_terms),
+        "subjects": subjects,
+        "categories": find_categories(subjects, uat_broader),
         "source": article["url"],
         "media": {"ingester": "url", "url": small_image(article["image_url"])},
     }
 
 
 def transform_nasa_science(
-    raw_file: str, intermediate_file: str, final_file: str, uat_terms: dict[str, dict]
+    raw_file: str,
+    intermediate_file: str,
+    final_file: str,
+    uat_terms: dict[str, dict],
+    uat_broader: dict[str, set[str]],
 ) -> list[dict]:
     """Clean the raw posts, then put them in the final format (both steps are saved)."""
     articles = [to_intermediate(post) for post in read_json(raw_file) if is_valid(post)]
     write_json(articles, intermediate_file)
-    final = [to_final(article, uat_terms) for article in articles]
+    final = [to_final(article, uat_terms, uat_broader) for article in articles]
     write_json(final, final_file)
     return final

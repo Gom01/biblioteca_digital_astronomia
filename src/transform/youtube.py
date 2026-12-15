@@ -1,8 +1,20 @@
-from transform.uat import find_uat_subjects
+import re
+
+from transform.uat import find_categories, find_uat_subjects, keep_specific
 from utils import read_json, write_json
 
 WATCH_URL = "https://www.youtube.com/watch?v="
 RIGHTS = "Standard YouTube License – Credit: NASA"
+# End of sentence that NASA adds to many videos ("...in orbit, furthering our journey back to the
+# Moon, to Mars, and beyond."). It says nothing about the video, so it is not used to find the
+# subjects. Only the part from these words to the end of the sentence is removed.
+MISSION_STATEMENT_RE = re.compile(
+    r"(?:furthering \S+ journey back to the Moon"
+    r"|build on [^.!?\n]*?foundation for"
+    r"|prepare for (?:humanity to explore Mars|the first crewed missions? to Mars)"
+    r"|expand the frontiers of discovery)[^.!?\n]*",
+    re.IGNORECASE,
+)
 
 
 def is_valid(video: dict) -> bool:
@@ -47,8 +59,19 @@ def to_intermediate(video: dict) -> dict:
     }
 
 
-def to_final(video: dict, uat_terms: dict[str, dict]) -> dict:
+def text_for_subjects(description: str) -> str:
+    """Return the description without the NASA mission statements."""
+    return MISSION_STATEMENT_RE.sub("", description)
+
+
+def to_final(
+    video: dict, uat_terms: dict[str, dict], uat_broader: dict[str, set[str]]
+) -> dict:
     """Put a video in the final format shared by the 3 sources."""
+    found = find_uat_subjects(
+        video["title"], text_for_subjects(video["description"]), uat_terms
+    )
+    subjects = keep_specific(found, uat_broader)
     return {
         "identifier": video["identifier"],
         "class": video["class"],
@@ -59,20 +82,25 @@ def to_final(video: dict, uat_terms: dict[str, dict]) -> dict:
         "creator": video["creator"],
         "rights": video["rights"],
         "language": video["language"].split("-")[0],  # "en-US" -> "en"
-        "subjects": find_uat_subjects(video["title"], video["description"], uat_terms),
+        "subjects": subjects,
+        "categories": find_categories(subjects, uat_broader),
         "source": video["source"],
         "media": video["media"],
     }
 
 
 def transform_youtube(
-    raw_file: str, intermediate_file: str, final_file: str, uat_terms: dict[str, dict]
+    raw_file: str,
+    intermediate_file: str,
+    final_file: str,
+    uat_terms: dict[str, dict],
+    uat_broader: dict[str, set[str]],
 ) -> list[dict]:
     """Clean the raw videos, then put them in the final format (both steps are saved)."""
     videos = [
         to_intermediate(video) for video in read_json(raw_file) if is_valid(video)
     ]
     write_json(videos, intermediate_file)
-    final = [to_final(video, uat_terms) for video in videos]
+    final = [to_final(video, uat_terms, uat_broader) for video in videos]
     write_json(final, final_file)
     return final

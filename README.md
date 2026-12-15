@@ -35,10 +35,25 @@ flowchart LR
    NASA Science, live streams on YouTube...) and clean the text. Result in
    `data/intermediate/`.
 3. **Transform Final**: we put the three sources in the same format and look for UAT terms
-   in the title and the text to get the subjects. Result in `data/final/`.
+   in the title and the text to get the subjects. When a subject is a broader term of
+   another one ("Solar system" + "Neptune"), only the specific one is kept. Each resource
+   also gets its thematic categories (see below). Result in `data/final/`.
 4. **Load**: we send the final files to Omeka with its API. Only the new resources are
-   added. Images are copied into Omeka, videos stay on YouTube. At the end, the subject
-   list of the Search page is updated.
+   added; for the resources already in Omeka, only their category item sets are updated.
+   Images are copied into Omeka, videos stay on YouTube. At the end, the subject list
+   and the category filter of the Search page are updated.
+
+### Thematic categories
+
+`CATEGORIES` in `src/transform/uat.py` is a closed list of 14 broad UAT terms ("The Sun",
+"Solar system planets", "Cosmology"...). A resource is in a category if one of its subjects
+is the category or a narrower term of it (the category "The Sun" also takes the terms
+under "Solar physics"). A resource can be in several categories.
+
+Each category is an Omeka item set, with its UAT label in `dcterms:title` and its UAT URI
+in `dcterms:subject`. The ETL creates the missing item sets, puts each item in the item
+sets of its categories, and adds the "Category (UAT)" filter to the Search page. The
+subjects that are also categories stay in `dcterms:subject`.
 
 A source has the same file name at every step (`data/raw/youtube.json`,
 `data/intermediate/youtube.json`, `data/final/youtube.json`). The three sources end in
@@ -49,13 +64,18 @@ src/
 ├── main.py         # runs the whole ETL (all the file paths are here)
 ├── utils.py        # read and write JSON files
 ├── extract/        # one file per source
-├── transform/      # one file per source + uat.py to find the subjects
+├── transform/      # one file per source + uat.py (subjects and categories)
 └── load/omeka.py   # sends the items to Omeka
 data/
 ├── raw/
 ├── intermediate/
 ├── final/
-└── uat/UAT_list.json   # the UAT thesaurus
+└── uat/
+    ├── UAT_list.json        # the UAT thesaurus (v6.0.0)
+    └── UAT_deprecated.json  # deprecated UAT terms -> term to use instead
+scripts/
+├── check_uat.py             # checks the subjects of data/final (run by main.py)
+└── build_uat_deprecated.py  # makes UAT_deprecated.json (only for a new UAT version)
 omeka/
 ├── Dockerfile      # Omeka S 4.2.1 + Faceted Browse module + Foundation theme
 ├── database.ini    # database connection of Omeka
@@ -116,6 +136,17 @@ docker-compose.yml  # starts Omeka and its MariaDB database
 
 With this command you will add the new videos on the website. To remove a resource, delete it in the
 Omeka admin.
+
+Before loading into Omeka, the ETL checks the UAT subjects of `data/final` (exact UAT
+label, URI, no deprecated term, same label in the three sources). If there are errors, it
+stops and nothing is loaded; warnings are only printed. You can also run the check alone:
+
+```bash
+uv run scripts/check_uat.py
+```
+
+If `data/uat/UAT_list.json` is updated to a new UAT version, change `UAT_VERSION` in
+`scripts/build_uat_deprecated.py` and run it to make `UAT_deprecated.json` again.
 
 ## Changing the configuration of omeka
 

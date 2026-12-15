@@ -23,6 +23,16 @@
         "uri": "http://astrothesaurus.org/uat/1693"
       }
     ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
     "media": {
       "ingester": "url",
@@ -43,6 +53,12 @@
       {
         "label": "Nebulae",
         "uri": "http://astrothesaurus.org/uat/1095"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
@@ -75,16 +91,26 @@
         "uri": "http://astrothesaurus.org/uat/1054"
       },
       {
-        "label": "Observatories",
-        "uri": "http://astrothesaurus.org/uat/1147"
-      },
-      {
-        "label": "Solar system",
-        "uri": "http://astrothesaurus.org/uat/1528"
-      },
-      {
         "label": "Interstellar dust",
         "uri": "http://astrothesaurus.org/uat/836"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Meteoroids",
+        "uri": "http://astrothesaurus.org/uat/1040"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      },
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      },
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
@@ -129,6 +155,24 @@
         "uri": "http://astrothesaurus.org/uat/1024"
       }
     ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Small Solar System bodies",
+        "uri": "http://astrothesaurus.org/uat/1469"
+      },
+      {
+        "label": "Meteoroids",
+        "uri": "http://astrothesaurus.org/uat/1040"
+      },
+      {
+        "label": "Astronomical techniques",
+        "uri": "http://astrothesaurus.org/uat/1684"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
     "media": {
       "ingester": "url",
@@ -149,6 +193,12 @@
       {
         "label": "Radio sources",
         "uri": "http://astrothesaurus.org/uat/1358"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Cosmology",
+        "uri": "http://astrothesaurus.org/uat/343"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
@@ -177,6 +227,16 @@
         "uri": "http://astrothesaurus.org/uat/498"
       }
     ],
+    "categories": [
+      {
+        "label": "Exoplanet astronomy",
+        "uri": "http://astrothesaurus.org/uat/486"
+      },
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
     "media": {
       "ingester": "url",
@@ -187,7 +247,7 @@
     "identifier": "apod-2026-12-08",
     "class": "dctype:StillImage",
     "title": "Carina Nebula Complex from Roman Space Telescope",
-    "description": "How do stars form and die? To help answer this question, NASA ‘s new Nancy Grace Roman Space Telescope was deployed to image one of the busiest stellar neighborhoods visible from Earth: the Carina Nebula Complex. The featured image is one of the first taken by the new Roman telescope and reveals previously unseen details in glowing gas and dark dust near young stars. Roman’s image captures a wide field that includes Carina’s Cosmic Cliffs of star formation on the lower right of the central bubble, imaged in 2022 by the James Webb Space Telescope. This mostly infrared picture has been mapped to different visible colors, including the blue-colored circular arcs of gas visible on the upper left. Generally, Roman will frequently return to its wide fields to allow the exploration of the variability of our universe, being projected to reveal evidence of thousands of extrasolar planets and discover multitudes of universe-calibrating supernovas. Tomorrow: Gaia planets",
+    "description": "How do stars form and die? To help answer this question, NASA ‘s new Nancy Grace Roman Space Telescope was deployed to image one of the busiest stellar neighborhoods visible from Earth: the Carina Nebula Complex. The featured image is one of the first taken by the new Roman telescope and reveals previously unseen details in glowing gas and dark dust near young stars. Roman’s image captures a wide field that includes Carina’s Cosmic Cliffs of star formation on the lower right of the central bubble, imaged in 2022 by the James Webb Space Telescope. This mostly infrared picture has been mapped to different visible colors, including the blue-colored circular arcs of gas visible on the upper left. Generally, Roman will frequently return to its wide fields to allow the exploration of the variability of our universe, being projected to reveal evidence of thousands of extrasolar planets and discover multitudes of universe-calibrating supernovas.",
     "content": "",
     "date": "2026-12-08",
     "creator": "NASA, STScI, Caltech/IPAC; Processing: J. DePasquale (STScI), A. Pagan (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA-GSFC)",
@@ -209,10 +269,24 @@
       {
         "label": "Star formation",
         "uri": "http://astrothesaurus.org/uat/1569"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Exoplanet astronomy",
+        "uri": "http://astrothesaurus.org/uat/486"
       },
       {
-        "label": "Gaia",
-        "uri": "http://astrothesaurus.org/uat/2360"
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      },
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
@@ -257,6 +331,20 @@
         "uri": "http://astrothesaurus.org/uat/842"
       }
     ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      },
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
     "media": {
       "ingester": "url",
@@ -287,6 +375,16 @@
         "uri": "http://astrothesaurus.org/uat/1024"
       }
     ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Astronomical techniques",
+        "uri": "http://astrothesaurus.org/uat/1684"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-december-5-messengers-first-day/",
     "media": {
       "ingester": "url",
@@ -309,10 +407,6 @@
         "uri": "http://astrothesaurus.org/uat/1024"
       },
       {
-        "label": "Solar system",
-        "uri": "http://astrothesaurus.org/uat/1528"
-      },
-      {
         "label": "Orbiters",
         "uri": "http://astrothesaurus.org/uat/1183"
       },
@@ -323,6 +417,20 @@
       {
         "label": "Craters",
         "uri": "http://astrothesaurus.org/uat/2282"
+      }
+    ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
@@ -359,6 +467,20 @@
         "uri": "http://astrothesaurus.org/uat/1095"
       }
     ],
+    "categories": [
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      },
+      {
+        "label": "Astronomical techniques",
+        "uri": "http://astrothesaurus.org/uat/1684"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
     "media": {
       "ingester": "url",
@@ -381,6 +503,12 @@
         "uri": "http://astrothesaurus.org/uat/1095"
       }
     ],
+    "categories": [
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
     "media": {
       "ingester": "url",
@@ -401,6 +529,12 @@
       {
         "label": "Asteroids",
         "uri": "http://astrothesaurus.org/uat/72"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Small Solar System bodies",
+        "uri": "http://astrothesaurus.org/uat/1469"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
@@ -431,6 +565,16 @@
       {
         "label": "The Moon",
         "uri": "http://astrothesaurus.org/uat/1692"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
+      },
+      {
+        "label": "Astronomical techniques",
+        "uri": "http://astrothesaurus.org/uat/1684"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
@@ -465,10 +609,16 @@
       {
         "label": "Light year",
         "uri": "http://astrothesaurus.org/uat/919"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
       },
       {
-        "label": "Nebulae",
-        "uri": "http://astrothesaurus.org/uat/1095"
+        "label": "Astronomical techniques",
+        "uri": "http://astrothesaurus.org/uat/1684"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
@@ -491,6 +641,12 @@
       {
         "label": "The Moon",
         "uri": "http://astrothesaurus.org/uat/1692"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
@@ -527,6 +683,16 @@
         "uri": "http://astrothesaurus.org/uat/1209"
       }
     ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
     "media": {
       "ingester": "url",
@@ -547,6 +713,12 @@
       {
         "label": "Milky Way Galaxy",
         "uri": "http://astrothesaurus.org/uat/1054"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
@@ -575,6 +747,16 @@
         "uri": "http://astrothesaurus.org/uat/1054"
       }
     ],
+    "categories": [
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      },
+      {
+        "label": "Cosmology",
+        "uri": "http://astrothesaurus.org/uat/343"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-24-galaxies-battle-in-the-ngc-7771-group/",
     "media": {
       "ingester": "url",
@@ -597,16 +779,22 @@
         "uri": "http://astrothesaurus.org/uat/352"
       },
       {
-        "label": "Nebulae",
-        "uri": "http://astrothesaurus.org/uat/1095"
-      },
-      {
         "label": "Interstellar dust",
         "uri": "http://astrothesaurus.org/uat/836"
       },
       {
         "label": "Stellar winds",
         "uri": "http://astrothesaurus.org/uat/1636"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-23-the-emergence-of-dark-nebula-lynds-1251/",
@@ -635,6 +823,12 @@
         "uri": "http://astrothesaurus.org/uat/457"
       }
     ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno/",
     "media": {
       "ingester": "url",
@@ -657,16 +851,26 @@
         "uri": "http://astrothesaurus.org/uat/1096"
       },
       {
-        "label": "Solar system",
-        "uri": "http://astrothesaurus.org/uat/1528"
-      },
-      {
         "label": "The Sun",
         "uri": "http://astrothesaurus.org/uat/1693"
       },
       {
         "label": "Triton",
         "uri": "http://astrothesaurus.org/uat/2187"
+      }
+    ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/",
@@ -693,6 +897,16 @@
       {
         "label": "Light year",
         "uri": "http://astrothesaurus.org/uat/919"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Astronomical techniques",
+        "uri": "http://astrothesaurus.org/uat/1684"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-20-v-g-r/",
@@ -723,10 +937,16 @@
       {
         "label": "Interstellar filaments",
         "uri": "http://astrothesaurus.org/uat/842"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
       },
       {
-        "label": "Nebulae",
-        "uri": "http://astrothesaurus.org/uat/1095"
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-19-the-horsehead-and-flame-nebulas/",
@@ -750,6 +970,12 @@
         "label": "Magnetic fields",
         "uri": "http://astrothesaurus.org/uat/994"
       },
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      }
+    ],
+    "categories": [
       {
         "label": "The Sun",
         "uri": "http://astrothesaurus.org/uat/1693"
@@ -785,6 +1011,16 @@
         "uri": "http://astrothesaurus.org/uat/39"
       }
     ],
+    "categories": [
+      {
+        "label": "Planetary atmospheres",
+        "uri": "http://astrothesaurus.org/uat/1244"
+      },
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-17-milky-way-versus-aurora/",
     "media": {
       "ingester": "url",
@@ -809,6 +1045,16 @@
       {
         "label": "James Webb Space Telescope",
         "uri": "http://astrothesaurus.org/uat/2291"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-16-ngc-7129-star-formation-with-jets-from-webb/",
@@ -837,6 +1083,16 @@
         "uri": "http://astrothesaurus.org/uat/1007"
       }
     ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Meteoroids",
+        "uri": "http://astrothesaurus.org/uat/1040"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-15-leonid-meteors-through-orion/",
     "media": {
       "ingester": "url",
@@ -861,6 +1117,12 @@
       {
         "label": "The Moon",
         "uri": "http://astrothesaurus.org/uat/1692"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-14-apollo-12-and-surveyor-3/",
@@ -905,6 +1167,20 @@
         "uri": "http://astrothesaurus.org/uat/1095"
       }
     ],
+    "categories": [
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      },
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-13-ngc-206-and-the-star-clouds-of-andromeda/",
     "media": {
       "ingester": "url",
@@ -929,6 +1205,12 @@
       {
         "label": "Celestial mechanics",
         "uri": "http://astrothesaurus.org/uat/211"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-12-moon-venus-and-spica-meet/",
@@ -969,6 +1251,24 @@
         "uri": "http://astrothesaurus.org/uat/1054"
       }
     ],
+    "categories": [
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      },
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      },
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-11-ngc-4449-small-galaxy-big-impact/",
     "media": {
       "ingester": "url",
@@ -997,6 +1297,20 @@
       {
         "label": "Occultation",
         "uri": "http://astrothesaurus.org/uat/1148"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
+      },
+      {
+        "label": "Astronomical techniques",
+        "uri": "http://astrothesaurus.org/uat/1684"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-10-saturn-behind-the-moon/",
@@ -1029,6 +1343,16 @@
         "uri": "http://astrothesaurus.org/uat/836"
       }
     ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-9-rigel-and-the-witch-head-nebula/",
     "media": {
       "ingester": "url",
@@ -1049,6 +1373,12 @@
       {
         "label": "Earth (planet)",
         "uri": "http://astrothesaurus.org/uat/439"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-8-major-fireball-meteor/",
@@ -1077,6 +1407,12 @@
         "uri": "http://astrothesaurus.org/uat/1692"
       }
     ],
+    "categories": [
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-7-de-gerlache-kocher-massif/",
     "media": {
       "ingester": "url",
@@ -1094,6 +1430,7 @@
     "rights": "Credit: NASA / Swift and AndreaMosaic",
     "language": "en",
     "subjects": [],
+    "categories": [],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-6-a-farewell-to-swift/",
     "media": {
       "ingester": "url",
@@ -1116,16 +1453,26 @@
         "uri": "http://astrothesaurus.org/uat/2280"
       },
       {
-        "label": "Solar system",
-        "uri": "http://astrothesaurus.org/uat/1528"
-      },
-      {
         "label": "The Sun",
         "uri": "http://astrothesaurus.org/uat/1693"
       },
       {
         "label": "Saturn",
         "uri": "http://astrothesaurus.org/uat/1426"
+      }
+    ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-5-enceladus-in-silhouette/",
@@ -1154,12 +1501,14 @@
         "uri": "http://astrothesaurus.org/uat/1559"
       },
       {
-        "label": "Local Group",
-        "uri": "http://astrothesaurus.org/uat/929"
-      },
-      {
         "label": "Milky Way Galaxy",
         "uri": "http://astrothesaurus.org/uat/1054"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-4-the-not-so-hidden-galaxy-ic-342/",
@@ -1184,24 +1533,26 @@
         "uri": "http://astrothesaurus.org/uat/1034"
       },
       {
-        "label": "Solar system",
-        "uri": "http://astrothesaurus.org/uat/1528"
-      },
-      {
-        "label": "Meteors",
-        "uri": "http://astrothesaurus.org/uat/1041"
-      },
-      {
         "label": "Space debris",
         "uri": "http://astrothesaurus.org/uat/1542"
       },
       {
         "label": "Comets",
         "uri": "http://astrothesaurus.org/uat/280"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Small Solar System bodies",
+        "uri": "http://astrothesaurus.org/uat/1469"
       },
       {
-        "label": "Apex",
-        "uri": "http://astrothesaurus.org/uat/54"
+        "label": "Meteoroids",
+        "uri": "http://astrothesaurus.org/uat/1040"
+      },
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-3-comet-panstarrs-and-rainbow-meteor/",
@@ -1230,6 +1581,12 @@
         "uri": "http://astrothesaurus.org/uat/1780"
       }
     ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-2-a-long-cloud-on-mars/",
     "media": {
       "ingester": "url",
@@ -1250,6 +1607,12 @@
       {
         "label": "The Moon",
         "uri": "http://astrothesaurus.org/uat/1692"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-november-1-colors-of-the-moon/",
@@ -1284,6 +1647,20 @@
       {
         "label": "The Sun",
         "uri": "http://astrothesaurus.org/uat/1693"
+      }
+    ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Planetary atmospheres",
+        "uri": "http://astrothesaurus.org/uat/1244"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-31-night-on-a-spooky-planet/",
@@ -1324,6 +1701,24 @@
         "uri": "http://astrothesaurus.org/uat/1095"
       }
     ],
+    "categories": [
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      },
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      },
+      {
+        "label": "Astronomical techniques",
+        "uri": "http://astrothesaurus.org/uat/1684"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-30-haunting-the-cepheus-flare/",
     "media": {
       "ingester": "url",
@@ -1354,6 +1749,20 @@
         "uri": "http://astrothesaurus.org/uat/1693"
       }
     ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-29-october-2026-the-horns-of-venus/",
     "media": {
       "ingester": "url",
@@ -1372,12 +1781,22 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Noctilucent clouds",
-        "uri": "http://astrothesaurus.org/uat/1115"
+        "label": "Atmospheric clouds",
+        "uri": "http://astrothesaurus.org/uat/2180"
       },
       {
         "label": "The Sun",
         "uri": "http://astrothesaurus.org/uat/1693"
+      }
+    ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Planetary atmospheres",
+        "uri": "http://astrothesaurus.org/uat/1244"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-27-noctilucent-clouds-over-sweden/",
@@ -1422,6 +1841,28 @@
         "uri": "http://astrothesaurus.org/uat/1693"
       }
     ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      },
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      },
+      {
+        "label": "High energy astrophysics",
+        "uri": "http://astrothesaurus.org/uat/739"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod/2026-october-26-m42-the-great-nebula-in-orion/",
     "media": {
       "ingester": "url",
@@ -1452,6 +1893,24 @@
         "uri": "http://astrothesaurus.org/uat/842"
       }
     ],
+    "categories": [
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      },
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      },
+      {
+        "label": "Cosmology",
+        "uri": "http://astrothesaurus.org/uat/343"
+      },
+      {
+        "label": "High energy astrophysics",
+        "uri": "http://astrothesaurus.org/uat/739"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-25-dark-matter-in-a-simulated-universe/",
     "media": {
       "ingester": "url",
@@ -1472,6 +1931,12 @@
       {
         "label": "Earth (planet)",
         "uri": "http://astrothesaurus.org/uat/439"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-24-rosettas-selfie/",
@@ -1502,6 +1967,16 @@
       {
         "label": "Milky Way Galaxy",
         "uri": "http://astrothesaurus.org/uat/1054"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-23-andromeda-in-southern-spring/",
@@ -1538,6 +2013,16 @@
         "uri": "http://astrothesaurus.org/uat/1693"
       }
     ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-22-the-first-green-star-wd-j13306435/",
     "media": {
       "ingester": "url",
@@ -1560,6 +2045,12 @@
         "uri": "http://astrothesaurus.org/uat/1095"
       }
     ],
+    "categories": [
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-21-new-ghosts-revealed-in-cassiopeia/",
     "media": {
       "ingester": "url",
@@ -1577,6 +2068,12 @@
     "rights": "© Aurelia Degli Esposti",
     "language": "en",
     "subjects": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      }
+    ],
+    "categories": [
       {
         "label": "The Sun",
         "uri": "http://astrothesaurus.org/uat/1693"
@@ -1604,6 +2101,12 @@
         "uri": "http://astrothesaurus.org/uat/1054"
       }
     ],
+    "categories": [
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-19-treble-clef-unusual-x-ray-hot-radio-source/",
     "media": {
       "ingester": "url",
@@ -1622,9 +2125,11 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Solar system",
-        "uri": "http://astrothesaurus.org/uat/1528"
-      },
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      }
+    ],
+    "categories": [
       {
         "label": "The Sun",
         "uri": "http://astrothesaurus.org/uat/1693"
@@ -1656,6 +2161,12 @@
         "uri": "http://astrothesaurus.org/uat/2318"
       }
     ],
+    "categories": [
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-15-the-milky-way-over-manhattan/",
     "media": {
       "ingester": "url",
@@ -1684,6 +2195,24 @@
       {
         "label": "The Sun",
         "uri": "http://astrothesaurus.org/uat/1693"
+      }
+    ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-14-mars-and-the-beehive-under-an-aurora/",
@@ -1720,6 +2249,12 @@
         "uri": "http://astrothesaurus.org/uat/1780"
       }
     ],
+    "categories": [
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-13-desert-stairway-to-heaven/",
     "media": {
       "ingester": "url",
@@ -1742,10 +2277,6 @@
         "uri": "http://astrothesaurus.org/uat/873"
       },
       {
-        "label": "Galilean satellites",
-        "uri": "http://astrothesaurus.org/uat/627"
-      },
-      {
         "label": "The Moon",
         "uri": "http://astrothesaurus.org/uat/1692"
       },
@@ -1760,6 +2291,16 @@
       {
         "label": "Europa",
         "uri": "http://astrothesaurus.org/uat/2189"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-12-jupiter-and-the-moons/",
@@ -1779,6 +2320,7 @@
     "rights": "Credit: NSF, B. Gudbjartsson, IceCube Collaboration",
     "language": "en",
     "subjects": [],
+    "categories": [],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-11-ice-fishing-for-cosmic-neutrinos/",
     "media": {
       "ingester": "url",
@@ -1807,6 +2349,16 @@
       {
         "label": "The Moon",
         "uri": "http://astrothesaurus.org/uat/1692"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-10-lunar-farside/",
@@ -1841,6 +2393,20 @@
       {
         "label": "Mars",
         "uri": "http://astrothesaurus.org/uat/1007"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
+      },
+      {
+        "label": "Small Solar System bodies",
+        "uri": "http://astrothesaurus.org/uat/1469"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-9-stickney-crater/",
@@ -1881,6 +2447,24 @@
         "uri": "http://astrothesaurus.org/uat/1562"
       }
     ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
+      },
+      {
+        "label": "Astronomical techniques",
+        "uri": "http://astrothesaurus.org/uat/1684"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-8-the-saturn-system-smorgasbord/",
     "media": {
       "ingester": "url",
@@ -1911,6 +2495,16 @@
         "uri": "http://astrothesaurus.org/uat/1095"
       }
     ],
+    "categories": [
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-7-supernova-remnant-pa-30/",
     "media": {
       "ingester": "url",
@@ -1937,6 +2531,12 @@
         "uri": "http://astrothesaurus.org/uat/1693"
       }
     ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-6-a-complete-auroral-oval-from-smile/",
     "media": {
       "ingester": "url",
@@ -1954,6 +2554,7 @@
     "rights": "© Engelbert Vollmer",
     "language": "en",
     "subjects": [],
+    "categories": [],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-5-m104-the-sombrero-galaxys-tidal-streams/",
     "media": {
       "ingester": "url",
@@ -1971,6 +2572,12 @@
     "rights": "© John Entwistle",
     "language": "en",
     "subjects": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      }
+    ],
+    "categories": [
       {
         "label": "The Sun",
         "uri": "http://astrothesaurus.org/uat/1693"
@@ -1998,6 +2605,12 @@
         "uri": "http://astrothesaurus.org/uat/1007"
       }
     ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-3-selfie-at-vera-rubin-ridge/",
     "media": {
       "ingester": "url",
@@ -2022,10 +2635,12 @@
       {
         "label": "H II regions",
         "uri": "http://astrothesaurus.org/uat/694"
-      },
+      }
+    ],
+    "categories": [
       {
-        "label": "Nebulae",
-        "uri": "http://astrothesaurus.org/uat/1095"
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-2-the-complete-sharpless-catalog-313-nebulae/",
@@ -2066,6 +2681,24 @@
         "uri": "http://astrothesaurus.org/uat/1763"
       }
     ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
+      },
+      {
+        "label": "Astronomical techniques",
+        "uri": "http://astrothesaurus.org/uat/1684"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-october-1-harvest-moon-with-belt-of-venus-and-erupting-mount-etna/",
     "media": {
       "ingester": "url",
@@ -2100,6 +2733,20 @@
         "uri": "http://astrothesaurus.org/uat/1702"
       }
     ],
+    "categories": [
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      },
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-30-arp-78-peculiar-galaxy-in-aries/",
     "media": {
       "ingester": "url",
@@ -2130,6 +2777,20 @@
         "uri": "http://astrothesaurus.org/uat/1693"
       }
     ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-29-sh2-188-the-shrimp-nebula/",
     "media": {
       "ingester": "url",
@@ -2140,7 +2801,7 @@
     "identifier": "apod-2026-09-28",
     "class": "dctype:StillImage",
     "title": "Cosmic Latte: The Average Color of the Universe",
-    "description": "What color is the universe? More precisely, if the entire sky were smeared out, what color would the final mix be? This whimsical question came up when trying to determine what stars are commonplace in nearby galaxies. The answer, depicted here, is a conditionally perceived shade of beige. In computer parlance: # FFF8E7. To determine this, astronomers computationally averaged the light emitted by one of the larger samples of galaxies analyzed: the 200,000 galaxies of the 2dF Galaxy Redshift Survey. The resulting cosmic spectrum has some emission in all parts of the electromagnetic spectrum, but a single perceived composite color. This color has become much less blue over the past 10 billion years, indicating that redder stars are becoming more prevalent. In a contest to better name the color, notable entries included skyvory, univeige, and the winner: cosmic latte. APOD’s email for image submissions has changed. Please see: APOD Submissions Tomorrow:",
+    "description": "What color is the universe? More precisely, if the entire sky were smeared out, what color would the final mix be? This whimsical question came up when trying to determine what stars are commonplace in nearby galaxies. The answer, depicted here, is a conditionally perceived shade of beige. In computer parlance: # FFF8E7. To determine this, astronomers computationally averaged the light emitted by one of the larger samples of galaxies analyzed: the 200,000 galaxies of the 2dF Galaxy Redshift Survey. The resulting cosmic spectrum has some emission in all parts of the electromagnetic spectrum, but a single perceived composite color. This color has become much less blue over the past 10 billion years, indicating that redder stars are becoming more prevalent. In a contest to better name the color, notable entries included skyvory, univeige, and the winner: cosmic latte. APOD’s email for image submissions has changed. Please see: APOD Submissions",
     "content": "",
     "date": "2026-09-28",
     "creator": "Karl Glazebrook & Ivan Baldry (JHU)",
@@ -2150,6 +2811,16 @@
       {
         "label": "Redshifted",
         "uri": "http://astrothesaurus.org/uat/1379"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Cosmology",
+        "uri": "http://astrothesaurus.org/uat/343"
+      },
+      {
+        "label": "Astronomical techniques",
+        "uri": "http://astrothesaurus.org/uat/1684"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-28-cosmic-latte-the-average-color-of-the-universe/",
@@ -2176,6 +2847,12 @@
       {
         "label": "Andromeda Galaxy",
         "uri": "http://astrothesaurus.org/uat/39"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-27-andromeda-before-photoshop/",
@@ -2210,10 +2887,28 @@
       {
         "label": "Active galaxies",
         "uri": "http://astrothesaurus.org/uat/17"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
       },
       {
-        "label": "Gamma-rays",
-        "uri": "http://astrothesaurus.org/uat/637"
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      },
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      },
+      {
+        "label": "Cosmology",
+        "uri": "http://astrothesaurus.org/uat/343"
+      },
+      {
+        "label": "High energy astrophysics",
+        "uri": "http://astrothesaurus.org/uat/739"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-26-mirrored-meteor-and-milky-way/",
@@ -2258,6 +2953,20 @@
         "uri": "http://astrothesaurus.org/uat/1372"
       }
     ],
+    "categories": [
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      },
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-25-globular-star-cluster-omega-centauri/",
     "media": {
       "ingester": "url",
@@ -2278,10 +2987,12 @@
       {
         "label": "Supernova remnants",
         "uri": "http://astrothesaurus.org/uat/1667"
-      },
+      }
+    ],
+    "categories": [
       {
-        "label": "Nebulae",
-        "uri": "http://astrothesaurus.org/uat/1095"
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-24-the-ghosts-of-five-supernovas/",
@@ -2322,6 +3033,16 @@
         "uri": "http://astrothesaurus.org/uat/2282"
       }
     ],
+    "categories": [
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
+      },
+      {
+        "label": "Small Solar System bodies",
+        "uri": "http://astrothesaurus.org/uat/1469"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-23-the-mcgetchin-crater/",
     "media": {
       "ingester": "url",
@@ -2352,6 +3073,16 @@
         "uri": "http://astrothesaurus.org/uat/1693"
       }
     ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-22-chance-triple-alignment-plane-space-station-sun/",
     "media": {
       "ingester": "url",
@@ -2380,6 +3111,12 @@
       {
         "label": "Interstellar filaments",
         "uri": "http://astrothesaurus.org/uat/842"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-21-cocoon-nebula-wide-field/",
@@ -2424,6 +3161,20 @@
         "uri": "http://astrothesaurus.org/uat/470"
       }
     ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Astronomical techniques",
+        "uri": "http://astrothesaurus.org/uat/1684"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-20-analemma-over-the-callanish-stones/",
     "media": {
       "ingester": "url",
@@ -2441,10 +3192,6 @@
     "rights": "© Neelam and Ajay Talwar (TWAN)",
     "language": "en",
     "subjects": [
-      {
-        "label": "Interplanetary dust",
-        "uri": "http://astrothesaurus.org/uat/821"
-      },
       {
         "label": "Astrophotography",
         "uri": "http://astrothesaurus.org/uat/97"
@@ -2464,6 +3211,16 @@
       {
         "label": "Meteors",
         "uri": "http://astrothesaurus.org/uat/1041"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Meteoroids",
+        "uri": "http://astrothesaurus.org/uat/1040"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-19-a-zodiacal-night/",
@@ -2508,6 +3265,16 @@
         "uri": "http://astrothesaurus.org/uat/1559"
       }
     ],
+    "categories": [
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-18-messier-33-the-triangulum-galaxy/",
     "media": {
       "ingester": "url",
@@ -2550,6 +3317,24 @@
         "uri": "http://astrothesaurus.org/uat/1054"
       }
     ],
+    "categories": [
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      },
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      },
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-17-a-treasure-chest-in-the-carina-nebula/",
     "media": {
       "ingester": "url",
@@ -2568,16 +3353,22 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Spiral galaxies",
-        "uri": "http://astrothesaurus.org/uat/1560"
-      },
-      {
         "label": "Star formation",
         "uri": "http://astrothesaurus.org/uat/1569"
       },
       {
         "label": "Milky Way Galaxy",
         "uri": "http://astrothesaurus.org/uat/1054"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-16-webbs-view-of-m64/",
@@ -2618,6 +3409,24 @@
         "uri": "http://astrothesaurus.org/uat/1693"
       }
     ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
+      },
+      {
+        "label": "Astronomical techniques",
+        "uri": "http://astrothesaurus.org/uat/1684"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-15-a-daytime-eclipse-moon-occults-venus/",
     "media": {
       "ingester": "url",
@@ -2646,6 +3455,20 @@
       {
         "label": "Neutron stars",
         "uri": "http://astrothesaurus.org/uat/1108"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Cosmology",
+        "uri": "http://astrothesaurus.org/uat/343"
+      },
+      {
+        "label": "High energy astrophysics",
+        "uri": "http://astrothesaurus.org/uat/739"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-14-where-your-elements-came-from/",
@@ -2682,6 +3505,16 @@
         "uri": "http://astrothesaurus.org/uat/1693"
       }
     ],
+    "categories": [
+      {
+        "label": "The Sun",
+        "uri": "http://astrothesaurus.org/uat/1693"
+      },
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-12-apollo-11-catching-some-sun/",
     "media": {
       "ingester": "url",
@@ -2704,10 +3537,6 @@
         "uri": "http://astrothesaurus.org/uat/1565"
       },
       {
-        "label": "Star formation",
-        "uri": "http://astrothesaurus.org/uat/1569"
-      },
-      {
         "label": "Neutron stars",
         "uri": "http://astrothesaurus.org/uat/1108"
       },
@@ -2722,6 +3551,20 @@
       {
         "label": "Black holes",
         "uri": "http://astrothesaurus.org/uat/162"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      },
+      {
+        "label": "High energy astrophysics",
+        "uri": "http://astrothesaurus.org/uat/739"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-11-m83-the-southern-pinwheel/",
@@ -2754,6 +3597,12 @@
         "uri": "http://astrothesaurus.org/uat/97"
       }
     ],
+    "categories": [
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-10-ldn-1295-the-giraffe-nebula/",
     "media": {
       "ingester": "url",
@@ -2780,6 +3629,16 @@
         "uri": "http://astrothesaurus.org/uat/761"
       }
     ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://science.nasa.gov/image-article/apod-2026-september-8-hubble-decagon-around-saturns-south-pole/",
     "media": {
       "ingester": "url",
@@ -2798,10 +3657,6 @@
     "language": "en",
     "subjects": [
       {
-        "label": "Nebulae",
-        "uri": "http://astrothesaurus.org/uat/1095"
-      },
-      {
         "label": "Star formation",
         "uri": "http://astrothesaurus.org/uat/1569"
       },
@@ -2812,6 +3667,16 @@
       {
         "label": "Ionization",
         "uri": "http://astrothesaurus.org/uat/2068"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Stellar astronomy",
+        "uri": "http://astrothesaurus.org/uat/1583"
+      },
+      {
+        "label": "Interstellar medium",
+        "uri": "http://astrothesaurus.org/uat/847"
       }
     ],
     "source": "https://science.nasa.gov/image-article/apod/apod-2026-september-7-the-pelican-nebula-in-gas-dust-and-stars/",

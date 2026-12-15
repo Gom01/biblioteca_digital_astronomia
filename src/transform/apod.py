@@ -3,14 +3,15 @@ import re
 
 from bs4 import BeautifulSoup, Tag
 
-from transform.uat import find_uat_subjects
+from transform.uat import find_categories, find_uat_subjects, keep_specific
 from utils import read_json, small_image, write_json
 
 # An APOD post is one block of text: title, "Explanation:", date, credit, "Authors & editors:".
 # The labels change a bit between years ("Date:" or "Date", "Credit:" or "Credit & Copyright:"),
 # so we cut the text with these regular expressions.
 DATE = r"Date:?\s+\w+ \d{1,2}, \d{4}"
-EXPLANATION_END = rf"(?:Tomorrow.s picture:|{DATE}|Authors & editors:|$)"
+# "Tomorrow's picture: ..." or "Tomorrow: ..." announces the next APOD, it is not part of this one
+EXPLANATION_END = rf"(?:Tomorrow(?:.s picture)?:|{DATE}|Authors & editors:|$)"
 EXPLANATION_RE = re.compile(rf"Explanation:\s*(.*?)\s*{EXPLANATION_END}", re.DOTALL)
 CREDIT_RE = re.compile(rf"{DATE}\s*(.*?)\s*Authors & editors:", re.DOTALL)
 CREDIT_LABEL_RE = re.compile(
@@ -116,8 +117,12 @@ def to_intermediate(post: dict) -> dict:
     }
 
 
-def to_final(image: dict, uat_terms: dict[str, dict]) -> dict:
+def to_final(
+    image: dict, uat_terms: dict[str, dict], uat_broader: dict[str, set[str]]
+) -> dict:
     """Put an APOD image in the final format shared by the 3 sources."""
+    found = find_uat_subjects(image["title"], image["explanation"], uat_terms)
+    subjects = keep_specific(found, uat_broader)
     return {
         "identifier": f"apod-{image['date']}",  # one APOD per day
         "class": image["class"],
@@ -128,18 +133,23 @@ def to_final(image: dict, uat_terms: dict[str, dict]) -> dict:
         "creator": image["creator"],
         "rights": image["rights"],
         "language": image["language"].split("-")[0],  # "en-US" -> "en"
-        "subjects": find_uat_subjects(image["title"], image["explanation"], uat_terms),
+        "subjects": subjects,
+        "categories": find_categories(subjects, uat_broader),
         "source": image["url"],
         "media": {"ingester": "url", "url": small_image(image["image_url"])},
     }
 
 
 def transform_apod(
-    raw_file: str, intermediate_file: str, final_file: str, uat_terms: dict[str, dict]
+    raw_file: str,
+    intermediate_file: str,
+    final_file: str,
+    uat_terms: dict[str, dict],
+    uat_broader: dict[str, set[str]],
 ) -> list[dict]:
     """Clean the raw posts, then put them in the final format (both steps are saved)."""
     images = [to_intermediate(post) for post in read_json(raw_file) if is_image(post)]
     write_json(images, intermediate_file)
-    final = [to_final(image, uat_terms) for image in images]
+    final = [to_final(image, uat_terms, uat_broader) for image in images]
     write_json(final, final_file)
     return final

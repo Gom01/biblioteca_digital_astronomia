@@ -1,0 +1,776 @@
+[
+  {
+    "label": "Accreting binary stars",
+    "uri": "http://astrothesaurus.org/uat/13",
+    "replaced_by": {
+      "label": "Close binary stars",
+      "uri": "http://astrothesaurus.org/uat/254"
+    }
+  },
+  {
+    "label": "Bailey type stars",
+    "uri": "http://astrothesaurus.org/uat/132",
+    "replaced_by": {
+      "label": "RR Lyrae variable stars",
+      "uri": "http://astrothesaurus.org/uat/1410"
+    }
+  },
+  {
+    "label": "Be type stars",
+    "uri": "http://astrothesaurus.org/uat/143",
+    "replaced_by": {
+      "label": "Be stars",
+      "uri": "http://astrothesaurus.org/uat/142"
+    }
+  },
+  {
+    "label": "Beryllium abundance",
+    "uri": "http://astrothesaurus.org/uat/146",
+    "replaced_by": {
+      "label": "Chemical abundances",
+      "uri": "http://astrothesaurus.org/uat/224"
+    }
+  },
+  {
+    "label": "Borasisi",
+    "uri": "http://astrothesaurus.org/uat/175",
+    "replaced_by": {
+      "label": "Classical Kuiper belt objects",
+      "uri": "http://astrothesaurus.org/uat/250"
+    }
+  },
+  {
+    "label": "Boron abundance",
+    "uri": "http://astrothesaurus.org/uat/176",
+    "replaced_by": {
+      "label": "Chemical abundances",
+      "uri": "http://astrothesaurus.org/uat/224"
+    }
+  },
+  {
+    "label": "19521 Chaos (Kuiper Belt object)",
+    "uri": "http://astrothesaurus.org/uat/222",
+    "replaced_by": {
+      "label": "Classical Kuiper belt objects",
+      "uri": "http://astrothesaurus.org/uat/250"
+    }
+  },
+  {
+    "label": "Cirrus castellanus",
+    "uri": "http://astrothesaurus.org/uat/243",
+    "replaced_by": {
+      "label": "Atmospheric clouds",
+      "uri": "http://astrothesaurus.org/uat/2180"
+    }
+  },
+  {
+    "label": "Cirrus fibratus",
+    "uri": "http://astrothesaurus.org/uat/244",
+    "replaced_by": {
+      "label": "Atmospheric clouds",
+      "uri": "http://astrothesaurus.org/uat/2180"
+    }
+  },
+  {
+    "label": "Cirrus floccus",
+    "uri": "http://astrothesaurus.org/uat/245",
+    "replaced_by": {
+      "label": "Atmospheric clouds",
+      "uri": "http://astrothesaurus.org/uat/2180"
+    }
+  },
+  {
+    "label": "Cirrus spissatus",
+    "uri": "http://astrothesaurus.org/uat/246",
+    "replaced_by": {
+      "label": "Atmospheric clouds",
+      "uri": "http://astrothesaurus.org/uat/2180"
+    }
+  },
+  {
+    "label": "Cirrus uncinus",
+    "uri": "http://astrothesaurus.org/uat/247",
+    "replaced_by": {
+      "label": "Atmospheric clouds",
+      "uri": "http://astrothesaurus.org/uat/2180"
+    }
+  },
+  {
+    "label": "Cirrus vertebratus",
+    "uri": "http://astrothesaurus.org/uat/248",
+    "replaced_by": {
+      "label": "Atmospheric clouds",
+      "uri": "http://astrothesaurus.org/uat/2180"
+    }
+  },
+  {
+    "label": "Cometary atmospheres",
+    "uri": "http://astrothesaurus.org/uat/275",
+    "replaced_by": {
+      "label": "Comae",
+      "uri": "http://astrothesaurus.org/uat/271"
+    }
+  },
+  {
+    "label": "Cometary studies",
+    "uri": "http://astrothesaurus.org/uat/279",
+    "replaced_by": {
+      "label": "Comets",
+      "uri": "http://astrothesaurus.org/uat/280"
+    }
+  },
+  {
+    "label": "Compact binary components",
+    "uri": "http://astrothesaurus.org/uat/282",
+    "replaced_by": {
+      "label": "Compact binary stars",
+      "uri": "http://astrothesaurus.org/uat/283"
+    }
+  },
+  {
+    "label": "Compact binary systems",
+    "uri": "http://astrothesaurus.org/uat/284",
+    "replaced_by": {
+      "label": "Compact binary stars",
+      "uri": "http://astrothesaurus.org/uat/283"
+    }
+  },
+  {
+    "label": "Continuum radio emission",
+    "uri": "http://astrothesaurus.org/uat/298",
+    "replaced_by": {
+      "label": "Radio continuum emission",
+      "uri": "http://astrothesaurus.org/uat/1340"
+    }
+  },
+  {
+    "label": "Darkrooms",
+    "uri": "http://astrothesaurus.org/uat/357",
+    "replaced_by": {
+      "label": "Astrophotography",
+      "uri": "http://astrothesaurus.org/uat/97"
+    }
+  },
+  {
+    "label": "Deucalion",
+    "uri": "http://astrothesaurus.org/uat/377",
+    "replaced_by": {
+      "label": "Classical Kuiper belt objects",
+      "uri": "http://astrothesaurus.org/uat/250"
+    }
+  },
+  {
+    "label": "Disk population",
+    "uri": "http://astrothesaurus.org/uat/392",
+    "replaced_by": {
+      "label": "Population II stars",
+      "uri": "http://astrothesaurus.org/uat/1284"
+    }
+  },
+  {
+    "label": "Disk stars",
+    "uri": "http://astrothesaurus.org/uat/393",
+    "replaced_by": {
+      "label": "Population II stars",
+      "uri": "http://astrothesaurus.org/uat/1284"
+    }
+  },
+  {
+    "label": "Elemental abundance",
+    "uri": "http://astrothesaurus.org/uat/454",
+    "replaced_by": {
+      "label": "Chemical abundances",
+      "uri": "http://astrothesaurus.org/uat/224"
+    }
+  },
+  {
+    "label": "English mounts",
+    "uri": "http://astrothesaurus.org/uat/462",
+    "replaced_by": {
+      "label": "Equatorial mounts",
+      "uri": "http://astrothesaurus.org/uat/468"
+    }
+  },
+  {
+    "label": "Equinox correction",
+    "uri": "http://astrothesaurus.org/uat/471",
+    "replaced_by": {
+      "label": "Equatorial coordinate system",
+      "uri": "http://astrothesaurus.org/uat/467"
+    }
+  },
+  {
+    "label": "Eris",
+    "uri": "http://astrothesaurus.org/uat/473",
+    "replaced_by": {
+      "label": "Dwarf planets",
+      "uri": "http://astrothesaurus.org/uat/419"
+    }
+  },
+  {
+    "label": "Eruptive binary stars",
+    "uri": "http://astrothesaurus.org/uat/474",
+    "replaced_by": {
+      "label": "Close binary stars",
+      "uri": "http://astrothesaurus.org/uat/254"
+    }
+  },
+  {
+    "label": "Exobiology",
+    "uri": "http://astrothesaurus.org/uat/482",
+    "replaced_by": {
+      "label": "Astrobiology",
+      "uri": "http://astrothesaurus.org/uat/74"
+    }
+  },
+  {
+    "label": "Exoplanet astrometry",
+    "uri": "http://astrothesaurus.org/uat/485",
+    "replaced_by": {
+      "label": "Astrometry",
+      "uri": "http://astrothesaurus.org/uat/80"
+    }
+  },
+  {
+    "label": "Far-infrared astronomy",
+    "uri": "http://astrothesaurus.org/uat/527",
+    "replaced_by": {
+      "label": "Far infrared astronomy",
+      "uri": "http://astrothesaurus.org/uat/529"
+    }
+  },
+  {
+    "label": "Fork mounts",
+    "uri": "http://astrothesaurus.org/uat/547",
+    "replaced_by": {
+      "label": "Equatorial mounts",
+      "uri": "http://astrothesaurus.org/uat/468"
+    }
+  },
+  {
+    "label": "FU Orionis stars",
+    "uri": "http://astrothesaurus.org/uat/554",
+    "replaced_by": {
+      "label": "FU Orionis stars",
+      "uri": "http://astrothesaurus.org/uat/553"
+    }
+  },
+  {
+    "label": "Galaxy chemical composition",
+    "uri": "http://astrothesaurus.org/uat/579",
+    "replaced_by": {
+      "label": "Galaxy abundances",
+      "uri": "http://astrothesaurus.org/uat/574"
+    }
+  },
+  {
+    "label": "Galaxy components",
+    "uri": "http://astrothesaurus.org/uat/587",
+    "replaced_by": {
+      "label": "Galaxy structure",
+      "uri": "http://astrothesaurus.org/uat/622"
+    }
+  },
+  {
+    "label": "Galaxy voids",
+    "uri": "http://astrothesaurus.org/uat/625",
+    "replaced_by": {
+      "label": "Voids",
+      "uri": "http://astrothesaurus.org/uat/1779"
+    }
+  },
+  {
+    "label": "Gamma-ray telescopes",
+    "uri": "http://astrothesaurus.org/uat/636",
+    "replaced_by": {
+      "label": "Gamma-ray telescopes",
+      "uri": "http://astrothesaurus.org/uat/634"
+    }
+  },
+  {
+    "label": "German equatorial mounts",
+    "uri": "http://astrothesaurus.org/uat/649",
+    "replaced_by": {
+      "label": "Equatorial mounts",
+      "uri": "http://astrothesaurus.org/uat/468"
+    }
+  },
+  {
+    "label": "Gravitational microlensing [Exoplanets]",
+    "uri": "http://astrothesaurus.org/uat/673",
+    "replaced_by": {
+      "label": "Gravitational microlensing",
+      "uri": "http://astrothesaurus.org/uat/672"
+    }
+  },
+  {
+    "label": "Haumea",
+    "uri": "http://astrothesaurus.org/uat/702",
+    "replaced_by": {
+      "label": "Dwarf planets",
+      "uri": "http://astrothesaurus.org/uat/419"
+    }
+  },
+  {
+    "label": "Helium abundance",
+    "uri": "http://astrothesaurus.org/uat/713",
+    "replaced_by": {
+      "label": "Chemical abundances",
+      "uri": "http://astrothesaurus.org/uat/224"
+    }
+  },
+  {
+    "label": "Helium-poor stars",
+    "uri": "http://astrothesaurus.org/uat/714",
+    "replaced_by": {
+      "label": "Helium-weak stars",
+      "uri": "http://astrothesaurus.org/uat/717"
+    }
+  },
+  {
+    "label": "Henry Draper Catalogue",
+    "uri": "http://astrothesaurus.org/uat/720",
+    "replaced_by": {
+      "label": "Henry Draper catalog",
+      "uri": "http://astrothesaurus.org/uat/719"
+    }
+  },
+  {
+    "label": "Horseshoe mounts",
+    "uri": "http://astrothesaurus.org/uat/749",
+    "replaced_by": {
+      "label": "Equatorial mounts",
+      "uri": "http://astrothesaurus.org/uat/468"
+    }
+  },
+  {
+    "label": "Huya",
+    "uri": "http://astrothesaurus.org/uat/766",
+    "replaced_by": {
+      "label": "Classical Kuiper belt objects",
+      "uri": "http://astrothesaurus.org/uat/250"
+    }
+  },
+  {
+    "label": "I galaxies",
+    "uri": "http://astrothesaurus.org/uat/778",
+    "replaced_by": {
+      "label": "Irregular galaxies",
+      "uri": "http://astrothesaurus.org/uat/864"
+    }
+  },
+  {
+    "label": "Individual planetary nebulae",
+    "uri": "http://astrothesaurus.org/uat/781",
+    "replaced_by": {
+      "label": "Planetary nebulae",
+      "uri": "http://astrothesaurus.org/uat/1249"
+    }
+  },
+  {
+    "label": "Individual quasars",
+    "uri": "http://astrothesaurus.org/uat/782",
+    "replaced_by": {
+      "label": "Quasars",
+      "uri": "http://astrothesaurus.org/uat/1319"
+    }
+  },
+  {
+    "label": "Intergalactic voids",
+    "uri": "http://astrothesaurus.org/uat/815",
+    "replaced_by": {
+      "label": "Voids",
+      "uri": "http://astrothesaurus.org/uat/1779"
+    }
+  },
+  {
+    "label": "Intermediate population stars",
+    "uri": "http://astrothesaurus.org/uat/817",
+    "replaced_by": {
+      "label": "Stellar populations",
+      "uri": "http://astrothesaurus.org/uat/1622"
+    }
+  },
+  {
+    "label": "IRAS galaxies",
+    "uri": "http://astrothesaurus.org/uat/862",
+    "replaced_by": {
+      "label": "Luminous infrared galaxies",
+      "uri": "http://astrothesaurus.org/uat/946"
+    }
+  },
+  {
+    "label": "Ixion",
+    "uri": "http://astrothesaurus.org/uat/868",
+    "replaced_by": {
+      "label": "Plutinos",
+      "uri": "http://astrothesaurus.org/uat/1266"
+    }
+  },
+  {
+    "label": "Lithium abundance",
+    "uri": "http://astrothesaurus.org/uat/926",
+    "replaced_by": {
+      "label": "Chemical abundances",
+      "uri": "http://astrothesaurus.org/uat/224"
+    }
+  },
+  {
+    "label": "Logos",
+    "uri": "http://astrothesaurus.org/uat/930",
+    "replaced_by": {
+      "label": "Classical Kuiper belt objects",
+      "uri": "http://astrothesaurus.org/uat/250"
+    }
+  },
+  {
+    "label": "Long period variable stars",
+    "uri": "http://astrothesaurus.org/uat/934",
+    "replaced_by": {
+      "label": "Long period variable stars",
+      "uri": "http://astrothesaurus.org/uat/935"
+    }
+  },
+  {
+    "label": "Luminous blue variables",
+    "uri": "http://astrothesaurus.org/uat/945",
+    "replaced_by": {
+      "label": "Luminous blue variable stars",
+      "uri": "http://astrothesaurus.org/uat/944"
+    }
+  },
+  {
+    "label": "Solar M coronal region",
+    "uri": "http://astrothesaurus.org/uat/984",
+    "replaced_by": {
+      "label": "Solar coronal holes",
+      "uri": "http://astrothesaurus.org/uat/1484"
+    }
+  },
+  {
+    "label": "Makemake",
+    "uri": "http://astrothesaurus.org/uat/1002",
+    "replaced_by": {
+      "label": "Classical Kuiper belt objects",
+      "uri": "http://astrothesaurus.org/uat/250"
+    }
+  },
+  {
+    "label": "Minor planets",
+    "uri": "http://astrothesaurus.org/uat/1065",
+    "replaced_by": {
+      "label": "Asteroids",
+      "uri": "http://astrothesaurus.org/uat/72"
+    }
+  },
+  {
+    "label": "Mira variable stars",
+    "uri": "http://astrothesaurus.org/uat/1067",
+    "replaced_by": {
+      "label": "Mira variable stars",
+      "uri": "http://astrothesaurus.org/uat/1066"
+    }
+  },
+  {
+    "label": "Neutrino oscillation",
+    "uri": "http://astrothesaurus.org/uat/1103",
+    "replaced_by": {
+      "label": "Neutrino oscillations",
+      "uri": "http://astrothesaurus.org/uat/1104"
+    }
+  },
+  {
+    "label": "Noctilucent clouds",
+    "uri": "http://astrothesaurus.org/uat/1115",
+    "replaced_by": {
+      "label": "Atmospheric clouds",
+      "uri": "http://astrothesaurus.org/uat/2180"
+    }
+  },
+  {
+    "label": "Orcus",
+    "uri": "http://astrothesaurus.org/uat/1185",
+    "replaced_by": {
+      "label": "Plutinos",
+      "uri": "http://astrothesaurus.org/uat/1266"
+    }
+  },
+  {
+    "label": "Penumbral filaments",
+    "uri": "http://astrothesaurus.org/uat/1206",
+    "replaced_by": {
+      "label": "Sunspots",
+      "uri": "http://astrothesaurus.org/uat/1653"
+    }
+  },
+  {
+    "label": "Polarimetry [Exoplanets]",
+    "uri": "http://astrothesaurus.org/uat/1279",
+    "replaced_by": {
+      "label": "Polarimetry",
+      "uri": "http://astrothesaurus.org/uat/1278"
+    }
+  },
+  {
+    "label": "Quaoar",
+    "uri": "http://astrothesaurus.org/uat/1315",
+    "replaced_by": {
+      "label": "Classical Kuiper belt objects",
+      "uri": "http://astrothesaurus.org/uat/250"
+    }
+  },
+  {
+    "label": "R Coronae Borealis stars",
+    "uri": "http://astrothesaurus.org/uat/1326",
+    "replaced_by": {
+      "label": "R Coronae Borealis variable stars",
+      "uri": "http://astrothesaurus.org/uat/1327"
+    }
+  },
+  {
+    "label": "Radial velocity methods [Exoplanets]",
+    "uri": "http://astrothesaurus.org/uat/1333",
+    "replaced_by": {
+      "label": "Radial velocity",
+      "uri": "http://astrothesaurus.org/uat/1332"
+    }
+  },
+  {
+    "label": "RC Aurigae stars",
+    "uri": "http://astrothesaurus.org/uat/1364",
+    "replaced_by": {
+      "label": "Emission line stars",
+      "uri": "http://astrothesaurus.org/uat/460"
+    }
+  },
+  {
+    "label": "RR Telescopii stars",
+    "uri": "http://astrothesaurus.org/uat/1411",
+    "replaced_by": {
+      "label": "Symbiotic binary stars",
+      "uri": "http://astrothesaurus.org/uat/1674"
+    }
+  },
+  {
+    "label": "RRA stars",
+    "uri": "http://astrothesaurus.org/uat/1412",
+    "replaced_by": {
+      "label": "RRab variable stars",
+      "uri": "http://astrothesaurus.org/uat/1413"
+    }
+  },
+  {
+    "label": "RRb stars",
+    "uri": "http://astrothesaurus.org/uat/1414",
+    "replaced_by": {
+      "label": "RRab variable stars",
+      "uri": "http://astrothesaurus.org/uat/1413"
+    }
+  },
+  {
+    "label": "S Vulpeculae stars",
+    "uri": "http://astrothesaurus.org/uat/1422",
+    "replaced_by": {
+      "label": "Pulsating variable stars",
+      "uri": "http://astrothesaurus.org/uat/1307"
+    }
+  },
+  {
+    "label": "Sedna",
+    "uri": "http://astrothesaurus.org/uat/1440",
+    "replaced_by": {
+      "label": "Scattered disk objects",
+      "uri": "http://astrothesaurus.org/uat/1430"
+    }
+  },
+  {
+    "label": "Seyfert's sextet",
+    "uri": "http://astrothesaurus.org/uat/1448",
+    "replaced_by": {
+      "label": "Galaxy groups",
+      "uri": "http://astrothesaurus.org/uat/597"
+    }
+  },
+  {
+    "label": "Sociology of astronomy",
+    "uri": "http://astrothesaurus.org/uat/1470",
+    "replaced_by": {
+      "label": "Ethnoastronomy",
+      "uri": "http://astrothesaurus.org/uat/477"
+    }
+  },
+  {
+    "label": "Solar composition",
+    "uri": "http://astrothesaurus.org/uat/1480",
+    "replaced_by": {
+      "label": "Solar abundances",
+      "uri": "http://astrothesaurus.org/uat/1474"
+    }
+  },
+  {
+    "label": "Solar magnetism",
+    "uri": "http://astrothesaurus.org/uat/1505",
+    "replaced_by": {
+      "label": "Solar magnetic fields",
+      "uri": "http://astrothesaurus.org/uat/1503"
+    }
+  },
+  {
+    "label": "Solar properties",
+    "uri": "http://astrothesaurus.org/uat/1520",
+    "replaced_by": {
+      "label": "Solar physics",
+      "uri": "http://astrothesaurus.org/uat/1476"
+    }
+  },
+  {
+    "label": "Stephan's quintet",
+    "uri": "http://astrothesaurus.org/uat/1575",
+    "replaced_by": {
+      "label": "Galaxy groups",
+      "uri": "http://astrothesaurus.org/uat/597"
+    }
+  },
+  {
+    "label": "Stellar chemical composition",
+    "uri": "http://astrothesaurus.org/uat/1588",
+    "replaced_by": {
+      "label": "Stellar abundances",
+      "uri": "http://astrothesaurus.org/uat/1577"
+    }
+  },
+  {
+    "label": "Stellar composition",
+    "uri": "http://astrothesaurus.org/uat/1591",
+    "replaced_by": {
+      "label": "Stellar abundances",
+      "uri": "http://astrothesaurus.org/uat/1577"
+    }
+  },
+  {
+    "label": "Stellar elemental abundances",
+    "uri": "http://astrothesaurus.org/uat/1598",
+    "replaced_by": {
+      "label": "Stellar abundances",
+      "uri": "http://astrothesaurus.org/uat/1577"
+    }
+  },
+  {
+    "label": "Supernova evolution",
+    "uri": "http://astrothesaurus.org/uat/1665",
+    "replaced_by": {
+      "label": "Supernovae",
+      "uri": "http://astrothesaurus.org/uat/1668"
+    }
+  },
+  {
+    "label": "Teharonhiawako",
+    "uri": "http://astrothesaurus.org/uat/1685",
+    "replaced_by": {
+      "label": "Classical Kuiper belt objects",
+      "uri": "http://astrothesaurus.org/uat/250"
+    }
+  },
+  {
+    "label": "Two-spectrum binary stars",
+    "uri": "http://astrothesaurus.org/uat/1726",
+    "replaced_by": {
+      "label": "Spectroscopic binary stars",
+      "uri": "http://astrothesaurus.org/uat/1557"
+    }
+  },
+  {
+    "label": "Varuna",
+    "uri": "http://astrothesaurus.org/uat/1762",
+    "replaced_by": {
+      "label": "Classical Kuiper belt objects",
+      "uri": "http://astrothesaurus.org/uat/250"
+    }
+  },
+  {
+    "label": "Visual observation",
+    "uri": "http://astrothesaurus.org/uat/1778",
+    "replaced_by": {
+      "label": "Optical observation",
+      "uri": "http://astrothesaurus.org/uat/1169"
+    }
+  },
+  {
+    "label": "White dwarf evolution",
+    "uri": "http://astrothesaurus.org/uat/1798",
+    "replaced_by": {
+      "label": "Stellar evolution",
+      "uri": "http://astrothesaurus.org/uat/1599"
+    }
+  },
+  {
+    "label": "Wilson-Bappu Effect",
+    "uri": "http://astrothesaurus.org/uat/1802",
+    "replaced_by": {
+      "label": "Absolute magnitude",
+      "uri": "http://astrothesaurus.org/uat/10"
+    }
+  },
+  {
+    "label": "Yerkes classification",
+    "uri": "http://astrothesaurus.org/uat/1830",
+    "replaced_by": {
+      "label": "Morgan-Keenan classification",
+      "uri": "http://astrothesaurus.org/uat/2044"
+    }
+  },
+  {
+    "label": "Yoke mounts",
+    "uri": "http://astrothesaurus.org/uat/1831",
+    "replaced_by": {
+      "label": "Equatorial mounts",
+      "uri": "http://astrothesaurus.org/uat/468"
+    }
+  },
+  {
+    "label": "Stellar M coronal regions",
+    "uri": "http://astrothesaurus.org/uat/2043",
+    "replaced_by": {
+      "label": "Stellar coronal holes",
+      "uri": "http://astrothesaurus.org/uat/307"
+    }
+  },
+  {
+    "label": "Natural decay",
+    "uri": "http://astrothesaurus.org/uat/2070",
+    "replaced_by": null
+  },
+  {
+    "label": "Radiative processes",
+    "uri": "http://astrothesaurus.org/uat/2071",
+    "replaced_by": {
+      "label": "Radiative processes",
+      "uri": "http://astrothesaurus.org/uat/2055"
+    }
+  },
+  {
+    "label": "Molecule destruction",
+    "uri": "http://astrothesaurus.org/uat/2075",
+    "replaced_by": null
+  },
+  {
+    "label": "Molecule formation",
+    "uri": "http://astrothesaurus.org/uat/2076",
+    "replaced_by": null
+  },
+  {
+    "label": "Experimental models",
+    "uri": "http://astrothesaurus.org/uat/2098",
+    "replaced_by": null
+  },
+  {
+    "label": "Solar wind heating",
+    "uri": "http://astrothesaurus.org/uat/2410",
+    "replaced_by": null
+  },
+  {
+    "label": "Stochastic heating",
+    "uri": "http://astrothesaurus.org/uat/2411",
+    "replaced_by": null
+  }
+]

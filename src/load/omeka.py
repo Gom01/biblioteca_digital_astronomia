@@ -4,6 +4,7 @@ from collections import Counter
 import requests
 from dotenv import load_dotenv
 
+from transform.uat import CATEGORIES
 from utils import read_json
 
 load_dotenv()
@@ -19,6 +20,7 @@ CLASS_IDS = {"dctype:StillImage": 33, "dctype:MovingImage": 34, "dctype:Text": 3
 TEMPLATE_IDS = {"dctype:StillImage": 2, "dctype:MovingImage": 3, "dctype:Text": 4}
 ITEM_SET_IDS = {"dctype:StillImage": 1, "dctype:MovingImage": 2, "dctype:Text": 3}
 SUBJECT_ID = 3
+CATEGORY_FACET = "Category (UAT)"  # name of the category filter of the Search page
 
 
 def text(property_id: int, value: str) -> dict:
@@ -31,13 +33,19 @@ def link(property_id: int, url: str, label: str = "") -> dict:
     return {"type": "uri", "property_id": property_id, "@id": url, "o:label": label}
 
 
-def to_omeka_item(resource: dict) -> dict:
-    """Turn a resource of the final format into an Omeka item."""
+def to_omeka_item(resource: dict, category_ids: dict[str, int]) -> dict:
+    """Turn a resource of the final format into an Omeka item.
+
+    The item is in the item set of its type and in the item sets of its categories.
+    """
     media_url = resource["media"]["url"]
+    item_sets = [ITEM_SET_IDS[resource["class"]]] + [
+        category_ids[category["uri"]] for category in resource["categories"]
+    ]
     return {
         "o:resource_class": {"o:id": CLASS_IDS[resource["class"]]},
         "o:resource_template": {"o:id": TEMPLATE_IDS[resource["class"]]},
-        "o:item_set": [{"o:id": ITEM_SET_IDS[resource["class"]]}],
+        "o:item_set": [{"o:id": item_set_id} for item_set_id in item_sets],
         "dcterms:title": [text(1, resource["title"])],
         "dcterms:creator": [text(2, resource["creator"])],
         "dcterms:subject": [
@@ -61,34 +69,81 @@ def to_omeka_item(resource: dict) -> dict:
     }
 
 
-def get_all_items() -> list[dict]:
-    """Return all the items of Omeka."""
+def get_all(resource_type: str) -> list[dict]:
+    """Return all the resources of a type of Omeka ("items", "item_sets"...)."""
     params = {**AUTH, "per_page": "10000"}
-    response = requests.get(f"{OMEKA_API_URL}/items", params=params, timeout=120)
+    url = f"{OMEKA_API_URL}/{resource_type}"
+    response = requests.get(url, params=params, timeout=120)
     response.raise_for_status()
     return response.json()
 
 
-def add_to_omeka(filename: str) -> int:
-    """Add the resources of a final file that are not in Omeka yet (nothing is deleted)."""
-    identifiers = {
-        value["@value"]
-        for item in get_all_items()
-        for value in item.get("dcterms:identifier", [])
+def create_category_item_sets() -> dict[str, int]:
+    """Return the item set id of every category (UAT URI -> id), creating the missing ones.
+
+    An item set is found by its dcterms:subject, the URI of its UAT category.
+    """
+    ids = {
+        value.get("@id"): item_set["o:id"]
+        for item_set in get_all("item_sets")
+        for value in item_set.get("dcterms:subject", [])
     }
-    added = 0
-    for resource in read_json(filename):
-        if resource["identifier"] in identifiers:
+    for category in CATEGORIES:
+        if category["uri"] in ids:
             continue
+        item_set = {
+            "o:is_public": True,
+            "dcterms:title": [text(1, category["label"])],
+            "dcterms:subject": [link(SUBJECT_ID, category["uri"], category["label"])],
+        }
         response = requests.post(
-            f"{OMEKA_API_URL}/items",
-            params=AUTH,
-            json=to_omeka_item(resource),
-            timeout=120,
+            f"{OMEKA_API_URL}/item_sets", params=AUTH, json=item_set, timeout=60
         )
         response.raise_for_status()
-        added += 1
-    return added
+        ids[category["uri"]] = response.json()["o:id"]
+    return {category["uri"]: ids[category["uri"]] for category in CATEGORIES}
+
+
+def add_to_omeka(filename: str, category_ids: dict[str, int]) -> tuple[int, int]:
+    """Add the resources of a final file that are not in Omeka yet (nothing is deleted).
+
+    For the resources already in Omeka, only their category item sets are updated.
+    Return the number of added items and of updated items.
+    """
+    items = {
+        value["@value"]: item
+        for item in get_all("items")
+        for value in item.get("dcterms:identifier", [])
+    }
+    all_categories = set(category_ids.values())
+    added = updated = 0
+    for resource in read_json(filename):
+        item = items.get(resource["identifier"])
+        if item is None:
+            response = requests.post(
+                f"{OMEKA_API_URL}/items",
+                params=AUTH,
+                json=to_omeka_item(resource, category_ids),
+                timeout=120,
+            )
+            response.raise_for_status()
+            added += 1
+            continue
+        # The other item sets of the item (its type...) do not change
+        current = {item_set["o:id"] for item_set in item.get("o:item_set", [])}
+        categories = {category_ids[c["uri"]] for c in resource["categories"]}
+        wanted = (current - all_categories) | categories
+        if wanted != current:
+            # PATCH only changes the fields that are sent: the values stay the same
+            response = requests.patch(
+                f"{OMEKA_API_URL}/items/{item['o:id']}",
+                params=AUTH,
+                json={"o:item_set": [{"o:id": i} for i in sorted(wanted)]},
+                timeout=120,
+            )
+            response.raise_for_status()
+            updated += 1
+    return added, updated
 
 
 def update_subject() -> int:
@@ -96,7 +151,7 @@ def update_subject() -> int:
     # Counting every subject used in Omeka, to put them in the filter of the Search page
     subjects = Counter(
         value.get("o:label") or value.get("@id")
-        for item in get_all_items()
+        for item in get_all("items")
         for value in item.get("dcterms:subject", [])
     )
     # The subjects are sorted by frequency, so that the most used ones are at the top of the filter
@@ -118,3 +173,35 @@ def update_subject() -> int:
         )
         response.raise_for_status()
     return len(subjects)
+
+
+def update_category_filter(category_ids: dict[str, int]) -> None:
+    """Put the category item sets in the "Category" filter of the Search page (added if missing)."""
+    data = {
+        "select_type": "multiple_list",
+        "truncate_item_sets": "",
+        "item_set_ids": list(category_ids.values()),
+    }
+    url = f"{OMEKA_API_URL}/faceted_browse_categories"
+    for page in requests.get(url, params=AUTH, timeout=60).json():
+        filters = page["o-module-faceted_browse:facet"]
+        names = [search_filter["o:name"] for search_filter in filters]
+        if CATEGORY_FACET in names:
+            filters[names.index(CATEGORY_FACET)]["o:data"] = data
+        else:
+            # A filter without "o:id" is created, it goes after the "Collection" filter
+            position = names.index("Collection") + 1 if "Collection" in names else 0
+            new_filter = {
+                "o:name": CATEGORY_FACET,
+                "o-module-faceted_browse:type": "item_set",
+                "o:data": data,
+            }
+            filters.insert(position, new_filter)
+        # All the filters are sent: the ones that are not sent are deleted
+        response = requests.patch(
+            f"{url}/{page['o:id']}",
+            params=AUTH,
+            json={"o-module-faceted_browse:facet": filters},
+            timeout=60,
+        )
+        response.raise_for_status()
