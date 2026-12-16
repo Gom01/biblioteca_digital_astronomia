@@ -23,6 +23,20 @@
         "uri": "http://astrothesaurus.org/uat/353"
       }
     ],
+    "categories": [
+      {
+        "label": "Galactic and extragalactic astronomy",
+        "uri": "http://astrothesaurus.org/uat/563"
+      },
+      {
+        "label": "Cosmology",
+        "uri": "http://astrothesaurus.org/uat/343"
+      },
+      {
+        "label": "High energy astrophysics",
+        "uri": "http://astrothesaurus.org/uat/739"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4",
     "media": {
       "ingester": "youtube",
@@ -33,7 +47,7 @@
     "identifier": "youtube-Lbnb_HZP9io",
     "class": "dctype:MovingImage",
     "title": "The Europa Concept (Full Documentary)",
-    "description": "What mysteries lie within Jupiter's moon, Europa?\n\nOur Europa Clipper spacecraft is on its way to find out. Europa Clipper lifted off from Earth in 2024 and is scheduled to arrive at the Jupiter system in 2030 — where it will study Europa closely to determine whether it could support life underneath its icy surface. \n\nLearn more about the 30-year journey that led to the launch of NASA's largest planetary mission. Watch The Europa Concept for free on YouTube.\n\nMore info: https://www.nasa.gov/europaconcept/",
+    "description": "What mysteries lie within Jupiter's moon, Europa?\n\nOur Europa Clipper spacecraft is on its way to find out. Europa Clipper lifted off from Earth in 2024 and is scheduled to arrive at the Jupiter system in 2030 — where it will study Europa closely to determine whether it could support life underneath its icy surface. \n\nLearn more about the 30-year journey that led to the launch of NASA's largest planetary mission. Watch The Europa Concept for free on YouTube.\n\nMore info: https://www.nasa.gov/europaconcept/\nDownload this video: https://images.nasa.gov/details/TheEuropaConceptv2",
     "content": "",
     "date": "2026-12-03",
     "creator": "NASA",
@@ -47,6 +61,16 @@
       {
         "label": "Jupiter",
         "uri": "http://astrothesaurus.org/uat/873"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
       }
     ],
     "source": "https://www.youtube.com/watch?v=Lbnb_HZP9io",
@@ -71,6 +95,12 @@
         "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=OcSLIfTf4uY",
     "media": {
       "ingester": "youtube",
@@ -93,6 +123,12 @@
         "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=p60kliiJUTs",
     "media": {
       "ingester": "youtube",
@@ -113,14 +149,12 @@
       {
         "label": "International Space Station",
         "uri": "http://astrothesaurus.org/uat/2349"
-      },
+      }
+    ],
+    "categories": [
       {
-        "label": "The Moon",
-        "uri": "http://astrothesaurus.org/uat/1692"
-      },
-      {
-        "label": "Mars",
-        "uri": "http://astrothesaurus.org/uat/1007"
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://www.youtube.com/watch?v=nCJQZHBkSsU",
@@ -143,14 +177,12 @@
       {
         "label": "International Space Station",
         "uri": "http://astrothesaurus.org/uat/2349"
-      },
+      }
+    ],
+    "categories": [
       {
-        "label": "The Moon",
-        "uri": "http://astrothesaurus.org/uat/1692"
-      },
-      {
-        "label": "Mars",
-        "uri": "http://astrothesaurus.org/uat/1007"
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://www.youtube.com/watch?v=LwQMevphh10",
@@ -175,6 +207,12 @@
         "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=TQUqnOtUC_M",
     "media": {
       "ingester": "youtube",
@@ -185,7 +223,7 @@
     "identifier": "youtube-224QFgY9PTM",
     "class": "dctype:MovingImage",
     "title": "The Europa Concept (Official NASA+ Trailer)",
-    "description": "What mysteries await on Europa?\n\nThis moon of Jupiter has long been thought to potentially hold life beneath its icy surface. A new mission, Europa Clipper, is on its way to look for answers — but getting it there has required relentless innovation and overcoming extraordinary challenges.\n\nWatch The Europa Concept on YouTube: https://youtu.be/Lbnb_HZP9io\nLearn more about this documentary: https://nasa.gov/europaconcept\n\nDownload this video: https://images.nasa.gov/details/The%20Europa%20Concept",
+    "description": "What mysteries await on Europa?\n\nThis moon of Jupiter has long been thought to potentially hold life beneath its icy surface. A new mission, Europa Clipper, is on its way to look for answers — but getting it there has required relentless innovation and overcoming extraordinary challenges.\n\nWatch The Europa Concept on YouTube: https://youtu.be/Lbnb_HZP9io\nLearn more about this documentary: https://nasa.gov/europaconcept\n\nDownload this video: https://images.nasa.gov/details/The%20Europa%20Concept%20Official%20NASAPlus%20Trailer",
     "content": "",
     "date": "2026-11-23",
     "creator": "NASA",
@@ -199,6 +237,16 @@
       {
         "label": "Jupiter",
         "uri": "http://astrothesaurus.org/uat/873"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      },
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
       }
     ],
     "source": "https://www.youtube.com/watch?v=224QFgY9PTM",
@@ -223,6 +271,12 @@
         "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=fTDvp9CBXoQ",
     "media": {
       "ingester": "youtube",
@@ -245,6 +299,7 @@
         "uri": "http://astrothesaurus.org/uat/1255"
       }
     ],
+    "categories": [],
     "source": "https://www.youtube.com/watch?v=oPgE-ECuJEs",
     "media": {
       "ingester": "youtube",
@@ -262,6 +317,7 @@
     "rights": "Standard YouTube License – Credit: NASA",
     "language": "en",
     "subjects": [],
+    "categories": [],
     "source": "https://www.youtube.com/watch?v=K8DG7LUTbaM",
     "media": {
       "ingester": "youtube",
@@ -279,6 +335,7 @@
     "rights": "Standard YouTube License – Credit: NASA",
     "language": "en",
     "subjects": [],
+    "categories": [],
     "source": "https://www.youtube.com/watch?v=eXrd5sNdacA",
     "media": {
       "ingester": "youtube",
@@ -296,6 +353,7 @@
     "rights": "Standard YouTube License – Credit: NASA",
     "language": "en",
     "subjects": [],
+    "categories": [],
     "source": "https://www.youtube.com/watch?v=MRg4uIpJ3xE",
     "media": {
       "ingester": "youtube",
@@ -322,6 +380,12 @@
         "uri": "http://astrothesaurus.org/uat/1692"
       }
     ],
+    "categories": [
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=hQsM8aYR5mw",
     "media": {
       "ingester": "youtube",
@@ -338,12 +402,8 @@
     "creator": "NASA",
     "rights": "Standard YouTube License – Credit: NASA",
     "language": "en",
-    "subjects": [
-      {
-        "label": "The Moon",
-        "uri": "http://astrothesaurus.org/uat/1692"
-      }
-    ],
+    "subjects": [],
+    "categories": [],
     "source": "https://www.youtube.com/watch?v=k5Z7sFwFF7Q",
     "media": {
       "ingester": "youtube",
@@ -360,16 +420,8 @@
     "creator": "NASA",
     "rights": "Standard YouTube License – Credit: NASA",
     "language": "en",
-    "subjects": [
-      {
-        "label": "The Moon",
-        "uri": "http://astrothesaurus.org/uat/1692"
-      },
-      {
-        "label": "Mars",
-        "uri": "http://astrothesaurus.org/uat/1007"
-      }
-    ],
+    "subjects": [],
+    "categories": [],
     "source": "https://www.youtube.com/watch?v=61S764A-TKo",
     "media": {
       "ingester": "youtube",
@@ -390,6 +442,12 @@
       {
         "label": "International Space Station",
         "uri": "http://astrothesaurus.org/uat/2349"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://www.youtube.com/watch?v=25JEQqgv5I4",
@@ -418,6 +476,12 @@
         "uri": "http://astrothesaurus.org/uat/1046"
       }
     ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=IhpBgLB8JUQ",
     "media": {
       "ingester": "youtube",
@@ -438,6 +502,12 @@
       {
         "label": "International Space Station",
         "uri": "http://astrothesaurus.org/uat/2349"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://www.youtube.com/watch?v=hv867HnY4j4",
@@ -464,10 +534,12 @@
       {
         "label": "The Moon",
         "uri": "http://astrothesaurus.org/uat/1692"
-      },
+      }
+    ],
+    "categories": [
       {
-        "label": "Mars",
-        "uri": "http://astrothesaurus.org/uat/1007"
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
       }
     ],
     "source": "https://www.youtube.com/watch?v=pAKqJxuxDgk",
@@ -490,6 +562,12 @@
       {
         "label": "International Space Station",
         "uri": "http://astrothesaurus.org/uat/2349"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://www.youtube.com/watch?v=UleiRdWFG7o",
@@ -518,6 +596,16 @@
         "uri": "http://astrothesaurus.org/uat/1692"
       }
     ],
+    "categories": [
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
+      },
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=Zezt6EsG9WE",
     "media": {
       "ingester": "youtube",
@@ -540,6 +628,12 @@
         "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=ivng4U5xeYM",
     "media": {
       "ingester": "youtube",
@@ -560,6 +654,12 @@
       {
         "label": "International Space Station",
         "uri": "http://astrothesaurus.org/uat/2349"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://www.youtube.com/watch?v=-jPQmjMWy9I",
@@ -588,6 +688,12 @@
         "uri": "http://astrothesaurus.org/uat/72"
       }
     ],
+    "categories": [
+      {
+        "label": "Small Solar System bodies",
+        "uri": "http://astrothesaurus.org/uat/1469"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=5b3n-u_0QAI",
     "media": {
       "ingester": "youtube",
@@ -608,6 +714,12 @@
       {
         "label": "International Space Station",
         "uri": "http://astrothesaurus.org/uat/2349"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://www.youtube.com/watch?v=f8FE2R7esZ0",
@@ -632,6 +744,12 @@
         "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=IoL51xLkMSY",
     "media": {
       "ingester": "youtube",
@@ -652,6 +770,12 @@
       {
         "label": "International Space Station",
         "uri": "http://astrothesaurus.org/uat/2349"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://www.youtube.com/watch?v=x6p9Ri0DlNE",
@@ -676,6 +800,12 @@
         "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=dGSqblvgLIE",
     "media": {
       "ingester": "youtube",
@@ -693,6 +823,7 @@
     "rights": "Standard YouTube License – Credit: NASA",
     "language": "en",
     "subjects": [],
+    "categories": [],
     "source": "https://www.youtube.com/watch?v=JB5HKi8Pxqs",
     "media": {
       "ingester": "youtube",
@@ -713,6 +844,12 @@
       {
         "label": "The Moon",
         "uri": "http://astrothesaurus.org/uat/1692"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
       }
     ],
     "source": "https://www.youtube.com/watch?v=-62C9R_41Sc",
@@ -737,6 +874,12 @@
         "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=RU6gEobXVHA",
     "media": {
       "ingester": "youtube",
@@ -757,14 +900,12 @@
       {
         "label": "International Space Station",
         "uri": "http://astrothesaurus.org/uat/2349"
-      },
+      }
+    ],
+    "categories": [
       {
-        "label": "The Moon",
-        "uri": "http://astrothesaurus.org/uat/1692"
-      },
-      {
-        "label": "Mars",
-        "uri": "http://astrothesaurus.org/uat/1007"
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://www.youtube.com/watch?v=FCCJRyhxZSo",
@@ -787,14 +928,12 @@
       {
         "label": "International Space Station",
         "uri": "http://astrothesaurus.org/uat/2349"
-      },
+      }
+    ],
+    "categories": [
       {
-        "label": "The Moon",
-        "uri": "http://astrothesaurus.org/uat/1692"
-      },
-      {
-        "label": "Mars",
-        "uri": "http://astrothesaurus.org/uat/1007"
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://www.youtube.com/watch?v=QSJVOZOUmek",
@@ -819,6 +958,12 @@
         "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=7ZiUbT1-djA",
     "media": {
       "ingester": "youtube",
@@ -839,6 +984,12 @@
       {
         "label": "International Space Station",
         "uri": "http://astrothesaurus.org/uat/2349"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://www.youtube.com/watch?v=mlfzT_nD6GE",
@@ -863,6 +1014,12 @@
         "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=ErAqN6gXqZQ",
     "media": {
       "ingester": "youtube",
@@ -885,6 +1042,12 @@
         "uri": "http://astrothesaurus.org/uat/2349"
       }
     ],
+    "categories": [
+      {
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=j9epFget1W8",
     "media": {
       "ingester": "youtube",
@@ -905,14 +1068,12 @@
       {
         "label": "International Space Station",
         "uri": "http://astrothesaurus.org/uat/2349"
-      },
+      }
+    ],
+    "categories": [
       {
-        "label": "The Moon",
-        "uri": "http://astrothesaurus.org/uat/1692"
-      },
-      {
-        "label": "Mars",
-        "uri": "http://astrothesaurus.org/uat/1007"
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://www.youtube.com/watch?v=v03RjDNwG1o",
@@ -935,14 +1096,12 @@
       {
         "label": "International Space Station",
         "uri": "http://astrothesaurus.org/uat/2349"
-      },
+      }
+    ],
+    "categories": [
       {
-        "label": "The Moon",
-        "uri": "http://astrothesaurus.org/uat/1692"
-      },
-      {
-        "label": "Mars",
-        "uri": "http://astrothesaurus.org/uat/1007"
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://www.youtube.com/watch?v=aujP8wuMTMI",
@@ -965,14 +1124,12 @@
       {
         "label": "International Space Station",
         "uri": "http://astrothesaurus.org/uat/2349"
-      },
+      }
+    ],
+    "categories": [
       {
-        "label": "The Moon",
-        "uri": "http://astrothesaurus.org/uat/1692"
-      },
-      {
-        "label": "Mars",
-        "uri": "http://astrothesaurus.org/uat/1007"
+        "label": "Astronomical instrumentation",
+        "uri": "http://astrothesaurus.org/uat/799"
       }
     ],
     "source": "https://www.youtube.com/watch?v=cCpf0BOjlLE",
@@ -997,6 +1154,12 @@
         "uri": "http://astrothesaurus.org/uat/1692"
       }
     ],
+    "categories": [
+      {
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=IwZVXmQdX1E",
     "media": {
       "ingester": "youtube",
@@ -1019,6 +1182,12 @@
         "uri": "http://astrothesaurus.org/uat/1007"
       }
     ],
+    "categories": [
+      {
+        "label": "Solar system planets",
+        "uri": "http://astrothesaurus.org/uat/1260"
+      }
+    ],
     "source": "https://www.youtube.com/watch?v=90Kgw_SvK4w",
     "media": {
       "ingester": "youtube",
@@ -1039,10 +1208,12 @@
       {
         "label": "The Moon",
         "uri": "http://astrothesaurus.org/uat/1692"
-      },
+      }
+    ],
+    "categories": [
       {
-        "label": "Mars",
-        "uri": "http://astrothesaurus.org/uat/1007"
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
       }
     ],
     "source": "https://www.youtube.com/watch?v=jHKf1eHp3eQ",
@@ -1065,10 +1236,12 @@
       {
         "label": "The Moon",
         "uri": "http://astrothesaurus.org/uat/1692"
-      },
+      }
+    ],
+    "categories": [
       {
-        "label": "Mars",
-        "uri": "http://astrothesaurus.org/uat/1007"
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
       }
     ],
     "source": "https://www.youtube.com/watch?v=MVt2139voxk",
@@ -1091,14 +1264,12 @@
       {
         "label": "The Moon",
         "uri": "http://astrothesaurus.org/uat/1692"
-      },
+      }
+    ],
+    "categories": [
       {
-        "label": "Solar system",
-        "uri": "http://astrothesaurus.org/uat/1528"
-      },
-      {
-        "label": "Mars",
-        "uri": "http://astrothesaurus.org/uat/1007"
+        "label": "Natural satellites (Solar system)",
+        "uri": "http://astrothesaurus.org/uat/1089"
       }
     ],
     "source": "https://www.youtube.com/watch?v=_oXt3-YDih4",
@@ -1118,6 +1289,7 @@
     "rights": "Standard YouTube License – Credit: NASA",
     "language": "en",
     "subjects": [],
+    "categories": [],
     "source": "https://www.youtube.com/watch?v=-HQOp1-LpU0",
     "media": {
       "ingester": "youtube",
@@ -1135,6 +1307,7 @@
     "rights": "Standard YouTube License – Credit: NASA",
     "language": "en",
     "subjects": [],
+    "categories": [],
     "source": "https://www.youtube.com/watch?v=6o3m9Bw67Os",
     "media": {
       "ingester": "youtube",
